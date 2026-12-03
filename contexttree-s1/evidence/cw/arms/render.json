@@ -1,0 +1,50 @@
+{
+ "roles_sent": [
+  "developer",
+  "developer",
+  "user",
+  "user"
+ ],
+ "function_tools": 10,
+ "tools_not_in_function_form": [
+  "namespace:mcp__codex_tui"
+ ],
+ "rendered_chars": 17148,
+ "blocks": [
+  {
+   "role": "system",
+   "chars": 9903,
+   "skills": false,
+   "tools": true,
+   "starts": "Use concise text for this disposable coding lab. Do not invent test re"
+  },
+  {
+   "role": "system",
+   "chars": 6601,
+   "skills": true,
+   "tools": false,
+   "starts": "<skills_instructions>\n## Skills\nA skill is a set of local instructions"
+  },
+  {
+   "role": "user",
+   "chars": 503,
+   "skills": false,
+   "tools": false,
+   "starts": "<environment_context>\n  <cwd>/work/.sessions/34cae1f2-0790-4c4a-9259-a"
+  },
+  {
+   "role": "user",
+   "chars": 52,
+   "skills": false,
+   "tools": false,
+   "starts": "What does HTTP status code 404 mean?<|im_end|>\n"
+  },
+  {
+   "role": "assistant",
+   "chars": 29,
+   "skills": false,
+   "tools": false,
+   "starts": "<think>\n\n</think>\n\n"
+  }
+ ]
+}

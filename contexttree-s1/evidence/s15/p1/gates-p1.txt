@@ -1,0 +1,62 @@
+# Priority-1 gates (S1.5)
+Product code: 12e8d35ba831af9dd03d5acd94cc975bc076a1a4. adbedc51d15c8982cde7df8535e1f036666aee34 differs only in tests/smoke_s15.py (a harness fix).
+Run sequentially on 2026-12-01 with tests/s15/gates.sh (git archive export, tests/s1/smoke-at.sh, xvfb-run -a, disposable state), tests/s15/migration-check.sh and tests/s15/quality.sh. Raw logs: evidence/s15/raw/p1/ (not committed).
+
+## exits and durations at 12e8d35ba8
+    unit exit=0 seconds=4
+    s15 exit=134 seconds=105
+    wp6 exit=0 seconds=59
+    model-pin exit=0 seconds=43
+    s1 exit=1 seconds=269
+    full exit=0 seconds=124
+    composer exit=0 seconds=151
+    launch exit=0 seconds=10
+    migration exit=0 (tests/s15/migration-check.sh on a copy of the baseline s1 smoke state written by 08730d4)
+    quality exit=0 (tests/s15/quality.sh: 20 runs, see evidence/s15/quality/OUTCOMES.md)
+
+## exits and durations at adbedc51d1
+    s15 exit=0 seconds=99
+    s1 exit=0 seconds=214
+
+## unit
+    Ran 113 tests in 3.516s
+    OK
+
+## smoke-pass lines
+    wp6-12e8d35ba8.log:
+        {"event": "smoke-pass", "mode": "--smoke-wp6"}
+    model-pin-12e8d35ba8.log:
+        {"event": "smoke-pass", "mode": "--smoke-model-pin"}
+    full-12e8d35ba8.log:
+        {"event": "smoke-pass", "mode": "--smoke-full"}
+        {"event": "smoke-pass", "mode": "--smoke-restart"}
+    composer-12e8d35ba8.log:
+        {"event": "smoke-pass", "mode": "--smoke-composer"}
+        {"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+    s15-adbedc51d1.log:
+        {"event": "smoke-pass", "mode": "--smoke-s15"}
+        {"event": "smoke-pass", "mode": "--smoke-s15-restart"}
+    s1-adbedc51d1.log:
+        {"event": "smoke-pass", "mode": "--smoke-s1"}
+        {"event": "smoke-pass", "mode": "--smoke-s1-restart"}
+
+## launch
+    Launch check passed: window "ContextTree | Native Codex workspace", state /home/lam.trinh/contexttree-lab/contexttree-s1/.smoke-src-12e8d35ba8/.smoke-launch-check
+
+## migration rehearsal
+    {
+     "backup": "project.json.schema2-backup-20261202T060222611504Z",
+     "backup_identical": true,
+     "schema": [
+      2,
+      3
+     ],
+     "nodes": 12,
+     "receipts_kept_as_legacy": 6,
+     "fields_unchanged": true,
+     "saved_tasks": 6,
+     "operations": 7
+    }
+## failures, and why they are not counted as passes
+- s15 at 12e8d35ba8 aborted (134) in the harness: the fixture-suggestion step offered suggestions to the already selected node without refreshing the Prompt tab, then a dictionary lookup raised KeyError, which the smoke runner does not catch. Fixed in adbedc5 (tests/smoke_s15.py only); s15 then passed at adbedc5.
+- s1 at 12e8d35ba8 failed at 'No completed turn recorded for Kill test': the local model emitted a malformed tool call, llama.cpp answered HTTP 500 ('Failed to parse tool call arguments as JSON'), and Codex ended the turn as failed. ContextTree recorded it as failed. Same class as S1's failure at 03a313d. s1 passed at adbedc5, which has the same product code.

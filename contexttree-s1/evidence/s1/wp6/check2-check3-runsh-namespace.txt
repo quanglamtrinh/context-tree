@@ -1,0 +1,20 @@
+# WP6 checks 2 and 3 inside the namespace that run.sh creates
+Commit 03a313dc49 · `bash tests/s1/smoke-at.sh 03a313dc49 wp6` · pinned Codex 0.172.0 · local model
+Session: App Server thread/start, sandbox read-only, approvals on-request; no request was answered.
+Persisted view: a fresh App Server after the writer closed, thread/turns/list (complete read).
+
+## Check 3: launcher in the run.sh layout (binary only)
+`codex sandbox -- ls -a` -> exit 101, 'bubblewrap is unavailable' (see wp6-runsh-03a313dc49.json launcher_exit)
+
+## Check 2: model-initiated calls, call by call (from the session's rollout)
+turn | tool call | tool result | command item persisted
+01a2310c-87a5-7412-a270-9430e4c5e871 | exec_command {"cmd": "ls -a", "login": false, "workdir": "/"} | Process exited with code 101, bubblewrap is unavailable | no
+01a2310d-0ed3-78c1-ac4f-b5bea2cd1c63 | exec_command {"cmd": "ls -a", "login": false, "workdir": "/"} | Process exited with code 101, bubblewrap is unavailable | no
+01a2310d-4629-7662-9fd1-b7c133350127 | exec_command {"cmd": "ls -a"} | Process exited with code 101, bubblewrap is unavailable | no
+01a2310d-74ad-78b2-9a50-c3f7a57b282a | none | - | no
+01a2310d-8328-7b52-9804-d5b9ebbf88bc | exec_command {"cmd": "ls -a"} | Process exited with code 101, bubblewrap is unavailable | no
+01a2310d-a440-7cf0-81a4-fe945212273e | exec_command {"cmd": "ls -a"} | Process exited with code 101, bubblewrap is unavailable | yes: source unified_exec_startup, status failed, exit 101
+
+Result: 5 model-initiated calls, all failed in the sandbox launcher with exit 101; 1 left a command item (live and persisted), 4 left none.
+A command that fails to start can therefore appear as a failed item whose exit code is the launcher's, or not at all.
+No model-initiated command ran successfully in this namespace, so a successful agent command item was not observed.

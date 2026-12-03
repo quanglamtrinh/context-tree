@@ -1,0 +1,62 @@
+{
+ "results": {
+  "1_launcher_starts": {
+   "exit_code": 0,
+   "stderr": "",
+   "bubblewrap_unavailable": false
+  },
+  "2_read_only_command": {
+   "exit_code": 0,
+   "stdout": [
+    ".",
+    ".."
+   ],
+   "stderr": ""
+  },
+  "3_write_denied": {
+   "exit_code": 1,
+   "stderr": "/usr/bin/sh: line 1: ct-sandbox-write-probe: Read-only file system\n",
+   "file_created": false,
+   "mount_writable_without_sandbox": true
+  },
+  "4_model_command": {
+   "verified": true,
+   "prompts": 2,
+   "attempt": 2,
+   "reason": null
+  },
+  "5_recorded_and_shown": {
+   "verified": true,
+   "recorded_commands": [
+    {
+     "command": "/usr/bin/bash -lc 'ls -a'",
+     "exit_code": 0,
+     "origin": "agent_session_start"
+    }
+   ],
+   "turn_details_lists_it": true,
+   "output_fetched": true
+  }
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "turn": "01a23529-5eb5-7863-9780-1a14a984ebca",
+   "approval_requested_unanswered": true,
+   "commands": []
+  },
+  {
+   "attempt": 2,
+   "turn": "01a23529-cd35-7f72-9069-8d48ecbd314b",
+   "approval_requested_unanswered": false,
+   "commands": [
+    {
+     "command": "/usr/bin/bash -lc 'ls -a'",
+     "source": "unifiedExecStartup",
+     "status": "completed",
+     "exit_code": 0
+    }
+   ]
+  }
+ ]
+}

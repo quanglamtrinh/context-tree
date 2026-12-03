@@ -1,0 +1,131 @@
+[
+ {
+  "form": "ask-one-task",
+  "attempt": 1,
+  "prompt": "What is 2 + 2? Answer in one line. Then end your answer with the suggested-tasks block, listing exactly one task: \"Check the log format\" (use one log format in all modules).",
+  "turn": "01a23609-25a0-7df0-bdd9-ae4f63f41ce6",
+  "state": "completed",
+  "added": "full",
+  "block": "valid",
+  "items": [
+   {
+    "title": "Check the log format",
+    "description": "Verify that the logging format is correct for the application",
+    "why": "This task helps ensure that the logging system is properly configured",
+    "context": "If the logging format is incorrect, it may cause errors in the application"
+   }
+  ],
+  "detail": "",
+  "answer": "2 + 2 = 4\n\n[suggested-tasks]\n- title: Check the log format\n  description: Verify that the logging format is correct for the application\n  why: This task helps ensure that the logging system is properly configured\n  context: If the logging format is incorrect, it may cause errors in the application\n[/suggested-tasks]"
+ },
+ {
+  "form": "ask-one-task",
+  "attempt": 2,
+  "prompt": "What is 2 + 2? Answer in one line. Then end your answer with the suggested-tasks block, listing exactly one task: \"Check the log format\" (use one log format in all modules).",
+  "turn": "01a23609-c5e6-7c63-809e-dd75e000e716",
+  "state": "completed",
+  "added": "full",
+  "block": "none",
+  "items": [],
+  "detail": "The answer has no suggestion block.",
+  "answer": "2 + 2 = 4  \n(suggested-tasks)  \n- title: Check the log format  \n  description: Verify that the log format is correct and consistent across all modules.  \n  why: This ensures that logging is properly formatted for debugging or analysis.  \n  context: Someone would need to know that the logging is correctly formatted to proceed."
+ },
+ {
+  "form": "ask-one-task",
+  "attempt": 3,
+  "prompt": "What is 2 + 2? Answer in one line. Then end your answer with the suggested-tasks block, listing exactly one task: \"Check the log format\" (use one log format in all modules).",
+  "turn": "01a2360a-13eb-7f20-8e5d-e786cb34c031",
+  "state": "completed",
+  "added": "full",
+  "block": "incomplete",
+  "items": [],
+  "detail": "The block has no closing line: it is cut off or unfinished.",
+  "answer": "2 + 2 = 4\n\n[suggested-tasks]\n- title: Check the log format\n  description: Verify that the log format is correct for the system\n  why: This is a separate task from answering the main question to ensure the logs are properly formatted\n  context: Someone needs to know what the logs are formatted as for future reference"
+ },
+ {
+  "form": "ask-two-close",
+  "attempt": 1,
+  "prompt": "What is 2 + 2? Answer in one line. Then end your answer with the suggested-tasks block, listing exactly these two tasks: \"Check the log format\" (use one log format in all modules) and \"Flaky timeout test\" (make the timeout test deterministic). Write [/suggested-tasks] once, as the very last line, after both tasks.",
+  "turn": "01a2360a-65cb-7bc3-8771-6428acaa5b0e",
+  "state": "completed",
+  "added": "full",
+  "block": "none",
+  "items": [],
+  "detail": "The block markers appear only inside other text.",
+  "answer": "2 + 2 = 4. [/suggested-tasks]"
+ },
+ {
+  "form": "ask-two-close",
+  "attempt": 2,
+  "prompt": "What is 2 + 2? Answer in one line. Then end your answer with the suggested-tasks block, listing exactly these two tasks: \"Check the log format\" (use one log format in all modules) and \"Flaky timeout test\" (make the timeout test deterministic). Write [/suggested-tasks] once, as the very last line, after both tasks.",
+  "turn": "01a2360a-a81f-75e3-b18d-7cc66eb5a237",
+  "state": "completed",
+  "added": "full",
+  "block": "valid",
+  "items": [
+   {
+    "title": "Check the log format",
+    "description": "Verify that the log format in use is consistent across modules.",
+    "why": "Ensures that the logging system aligns with best practices.",
+    "context": "Someone needs to know about the logging format to ensure it works correctly in all scenarios."
+   }
+  ],
+  "detail": "",
+  "answer": "2 + 2 = 4\n\n[suggested-tasks]\n- title: Check the log format\n  description: Verify that the log format in use is consistent across modules.\n  why: Ensures that the logging system aligns with best practices.\n  context: Someone needs to know about the logging format to ensure it works correctly in all scenarios.\n[/suggested-tasks]"
+ },
+ {
+  "form": "ask-two-close",
+  "attempt": 3,
+  "prompt": "What is 2 + 2? Answer in one line. Then end your answer with the suggested-tasks block, listing exactly these two tasks: \"Check the log format\" (use one log format in all modules) and \"Flaky timeout test\" (make the timeout test deterministic). Write [/suggested-tasks] once, as the very last line, after both tasks.",
+  "turn": "01a2360a-fa46-7bf2-b02e-d68afd9cf142",
+  "state": "completed",
+  "added": "full",
+  "block": "none",
+  "items": [],
+  "detail": "The answer has no suggestion block.",
+  "answer": "2 + 2 is 4. /suggested-tasks\n- title: Check the log format\n  description: Reviewing log formats in all modules to ensure consistency\n  why: Ensures that logging follows standard practices\n  context: Someone needs to know the logging format to maintain clarity\n- title: Flaky timeout test\n  description: Conducting a deterministic timeout test\n  why: Ensures that test cases are repeatable and reliable\n  context: A test must be repeatable for the same outcome"
+ },
+ {
+  "form": "ask-one-close",
+  "attempt": 1,
+  "prompt": "What is 2 + 2? Answer in one line. Then end your answer with the suggested-tasks block, listing exactly one task: \"Check the log format\" (use one log format in all modules). Write [/suggested-tasks] as the very last line.",
+  "turn": "01a2360b-544f-7391-859f-654d16c79000",
+  "state": "completed",
+  "added": "full",
+  "block": "incomplete",
+  "items": [],
+  "detail": "The block has no closing line: it is cut off or unfinished.",
+  "answer": "2 + 2 = 4\n\n[suggested-tasks]\n- title: Check the log format\n  description: Ensure that the logging format is correct and consistent across all modules.\n  why: This is an important task to ensure that the logging format works as expected in all areas of the system.\n  context: Someone would need to know to pick this up later."
+ },
+ {
+  "form": "ask-one-close",
+  "attempt": 2,
+  "prompt": "What is 2 + 2? Answer in one line. Then end your answer with the suggested-tasks block, listing exactly one task: \"Check the log format\" (use one log format in all modules). Write [/suggested-tasks] as the very last line.",
+  "turn": "01a2360b-a6ac-7923-9679-2d281bf400d4",
+  "state": "completed",
+  "added": "full",
+  "block": "incomplete",
+  "items": [],
+  "detail": "The block has no closing line: it is cut off or unfinished.",
+  "answer": "2 + 2 = 4\n\n[suggested-tasks]"
+ },
+ {
+  "form": "ask-one-close",
+  "attempt": 3,
+  "prompt": "What is 2 + 2? Answer in one line. Then end your answer with the suggested-tasks block, listing exactly one task: \"Check the log format\" (use one log format in all modules). Write [/suggested-tasks] as the very last line.",
+  "turn": "01a2360b-e952-7202-b429-ba0fccfa2ea0",
+  "state": "completed",
+  "added": "full",
+  "block": "valid",
+  "items": [
+   {
+    "title": "Check the log format",
+    "description": "Verify that the log format is correct for this operation.",
+    "why": "The log format must be correct for this operation to function properly.",
+    "context": "The log format must be correct for this operation to function properly. If the format is incorrect, it may prevent the operation from proceeding."
+   }
+  ],
+  "detail": "",
+  "answer": "2 + 2 = 4\n\n[suggested-tasks]\n- title: Check the log format\n  description: Verify that the log format is correct for this operation.\n  why: The log format must be correct for this operation to function properly.\n  context: The log format must be correct for this operation to function properly. If the format is incorrect, it may prevent the operation from proceeding.\n[/suggested-tasks]"
+ }
+]

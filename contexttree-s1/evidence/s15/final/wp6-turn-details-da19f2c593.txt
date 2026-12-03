@@ -1,0 +1,21 @@
+Turn 3 · Completed · provider presence: present
+Conversation 01a23566-1ef9-7c63-b0de-088f299adf92 · turn anchor 01a23566-ad39-73b2-a0f1-80670e7ad33b
+Started 2026-12-02 06:17:31 · completed 2026-12-02 06:17:37 · 6.3 s
+First seen 2026-12-02T06:17:39+00:00 · last reconciled 2026-12-02T06:17:39+00:00
+
+You · message anchor 01a23566-ae12-7691-827b-0330b740ea40
+Call the exec_command tool with cmd set to "ls -a". Do not answer before running it.
+
+Agent · message anchor msg_YvIZCiRZFCmm7zDw992aClvP9HJY7GHK
+The command ls -a executed successfully, and the output was empty.
+
+Commands recorded by the provider (1):
+  1. ls -a
+     recorded command: /usr/bin/bash -lc 'ls -a'
+     folder /work/.sessions/cd3f8846-0328-461f-b6ec-4993bccbeaf3 · exit code 0 · status completed · started by agent (session start) · 0 ms
+     output (fetched from the provider, not stored):
+       .
+       ..
+These are the commands the provider recorded for this turn. They are not necessarily every command the agent attempted: a command can be missing when it waited for an approval that was not given or when the sandbox could not start it, and an exit code can come from the sandbox launcher rather than from the command itself.
+
+Find it in the native terminal: turn 3, 06:17, starting "Call the exec_command tool with cmd set to "ls -a…". ContextTree does not scroll or type in the terminal.

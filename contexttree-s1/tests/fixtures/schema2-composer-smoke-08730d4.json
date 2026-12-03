@@ -1,0 +1,106 @@
+{
+  "schema": 2,
+  "name": "Disposable expiry lab",
+  "fields": [
+    {
+      "name": "Constraints",
+      "value": "No network or tools.",
+      "enabled": true
+    },
+    {
+      "name": "Scope",
+      "value": "Two players on one browser.",
+      "enabled": true
+    }
+  ],
+  "nodes": {
+    "505386e9-f71a-48fa-8ac8-c81e5cdae294": {
+      "id": "505386e9-f71a-48fa-8ac8-c81e5cdae294",
+      "title": "Chess website",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a23522-6a23-7722-a571-a0a333f5a39e",
+        "cwd": "/work/.sessions/505386e9-f71a-48fa-8ac8-c81e5cdae294"
+      },
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "Return only four concise subtasks for the chess website, without writing code.",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [
+        {
+          "name": "Acceptance criteria",
+          "value": "FIXTURE added field",
+          "enabled": true
+        },
+        {
+          "name": "Risks",
+          "value": "FIXTURE added field 2",
+          "enabled": true
+        },
+        {
+          "name": "Output format",
+          "value": "Five numbered subtasks only.",
+          "enabled": true
+        }
+      ],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "2ca6dac5e3d0",
+          "text": "Title: Chess website\n\nTask: Plan the chess website as short subtasks. Do not write code.\n\nConstraints: No network or tools.\n\nScope: Two players on one browser.\n\nDraft instruction (follow the task and contract above):\ndraft instruction\n\nContextTree prompt: 2ca6dac5e3d0",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": "d6bce580498b970a31b56ae96c25bfa89dcb7496cb2654fab308c3d9852bc6db",
+          "method": "AI draft",
+          "session": "01a23522-6a23-7722-a571-a0a333f5a39e",
+          "prepared_at": 1796187771031
+        },
+        {
+          "version": "a52b6bd96015",
+          "text": "Title: Chess website\n\nTask: Plan the chess website as short subtasks. Do not write code.\n\nConstraints: No network or tools.\n\nScope: Two players on one browser.\n\nAcceptance criteria: FIXTURE added field\n\nRisks: FIXTURE added field 2\n\nOutput format: Five numbered subtasks only.\n\nDraft instruction (follow the task and contract above):\nFIXTURE draft: list the subtasks for the chess website without writing code.\n\nContextTree prompt: a52b6bd96015",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": "bc4a9ac670fde0fea9a0fbcb2dd5de5f5e80dd338cb565316064f76e4094db78",
+          "method": "AI draft",
+          "session": "01a23522-6a23-7722-a571-a0a333f5a39e",
+          "prepared_at": 1796187837998
+        },
+        {
+          "version": "38f44ffc0900",
+          "text": "Title: Chess website\n\nTask: Return only four concise subtasks for the chess website, without writing code.\n\nConstraints: No network or tools.\n\nScope: Two players on one browser.\n\nAcceptance criteria: FIXTURE added field\n\nRisks: FIXTURE added field 2\n\nOutput format: Five numbered subtasks only.\n\nDraft instruction (follow the task and contract above):\nFIXTURE draft: list the subtasks for the chess website without writing code.\n\nContextTree prompt: 38f44ffc0900",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": "32ea21a9d04a4b19c94ede5a5dacd8b63210b910d305e3b4e5bb5942e4cc6fcf",
+          "method": "AI draft",
+          "session": "01a23522-6a23-7722-a571-a0a333f5a39e",
+          "prepared_at": 1796187883554
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null
+    }
+  },
+  "selected": "505386e9-f71a-48fa-8ac8-c81e5cdae294",
+  "intelligence": false,
+  "additional_usage": false,
+  "jobs": [],
+  "backlog": [],
+  "operations": []
+}

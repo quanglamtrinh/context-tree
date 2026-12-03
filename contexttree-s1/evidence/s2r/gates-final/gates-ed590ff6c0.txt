@@ -1,0 +1,66 @@
+# S2R final gates at ed590ff (the final code commit)
+Run sequentially with tests/s15/gates.sh (git archive export, tests/s1/smoke-at.sh, xvfb-run -a, disposable state) and tests/s1/launch-check.sh. Raw logs: evidence/s2r/raw/gates-final-ed590ff (not committed).
+
+## exits and durations
+    unit exit=0 seconds=89
+    launch exit=0 seconds=12
+    model-pin exit=0 seconds=43
+    s1 exit=0 seconds=224
+    full exit=0 seconds=128
+    composer exit=0 seconds=137
+    s15 exit=0 seconds=117
+    wp6 exit=0 seconds=58
+    s2-nav exit=0 seconds=139
+    s2 exit=0 seconds=455
+    s2-update exit=0 seconds=52
+    s2r exit=0 seconds=172
+    s2r-hooks exit=0 seconds=200
+
+## composer
+    {"event": "smoke-pass", "mode": "--smoke-composer"}
+    {"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+
+## full
+    {"event": "smoke-pass", "mode": "--smoke-full"}
+    {"event": "smoke-pass", "mode": "--smoke-restart"}
+
+## launch
+    Launch check passed: window "ContextTree | Native Codex workspace", state /home/lam.trinh/contexttree-lab/contexttree-s1/.smoke-src-ed590ff6c0/.smoke-launch-check
+
+## model-pin
+    {"event": "smoke-pass", "mode": "--smoke-model-pin"}
+
+## s15
+    {"event": "smoke-pass", "mode": "--smoke-s15"}
+    {"event": "smoke-pass", "mode": "--smoke-s15-restart"}
+
+## s1
+    {"event": "smoke-pass", "mode": "--smoke-s1"}
+    {"event": "smoke-pass", "mode": "--smoke-s1-restart"}
+
+## s2
+    {"event": "smoke-pass", "mode": "--smoke-s2"}
+    {"event": "smoke-pass", "mode": "--smoke-s2-restart"}
+    {"event": "smoke-pass", "mode": "--smoke-s2-restart"}
+
+## s2-nav
+    {"event": "smoke-pass", "mode": "--smoke-s2-nav"}
+
+## s2r
+    {"event": "smoke-pass", "mode": "--smoke-s2r"}
+    {"event": "smoke-pass", "mode": "--smoke-s2r-restart"}
+    {"event": "smoke-pass", "mode": "--smoke-s2r-restart"}
+
+## s2r-hooks
+    {"event": "smoke-pass", "mode": "--smoke-s2r-hooks"}
+
+## s2-update
+    {"event": "smoke-pass", "mode": "--smoke-s2-update"}
+    {"event": "smoke-pass", "mode": "--smoke-s2-update-restart"}
+
+## unit
+    Ran 287 tests in 88.811s
+    OK
+
+## wp6
+    {"event": "smoke-pass", "mode": "--smoke-wp6"}

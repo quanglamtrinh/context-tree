@@ -1,0 +1,2 @@
+{"added": "nothing", "consent": "needed again for the new text", "event": "s2r-no-new-review", "reporter_ran": true, "review_screen": false, "status": "active"}
+{"event": "smoke-pass", "mode": "--smoke-s2r-review"}

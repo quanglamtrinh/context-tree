@@ -1,0 +1,14 @@
+# Priority-1 gates at 620ad030471b9e75b38a02710cfd678b3c5a55dd (task S2, WP7), run on 2026-12-02
+Run sequentially with tests/s15/gates.sh (git archive export, tests/s1/smoke-at.sh, xvfb-run -a, disposable state) and tests/s1/launch-check.sh. Raw logs: evidence/s2/raw/gates-p1 (not committed).
+
+## exits and durations
+    s2-nav exit=0 seconds=127
+    s2 exit=0 seconds=514
+
+## s2
+    {"event": "smoke-pass", "mode": "--smoke-s2"}
+    {"event": "smoke-pass", "mode": "--smoke-s2-restart"}
+    {"event": "smoke-pass", "mode": "--smoke-s2-restart"}
+
+## s2-nav
+    {"event": "smoke-pass", "mode": "--smoke-s2-nav"}

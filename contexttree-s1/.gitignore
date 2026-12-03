@@ -1,0 +1,11 @@
+.lab-state/
+.hosted-state/
+.hosted-state/
+.smoke-*/
+__pycache__/
+*.py[cod]
+evidence/s1/raw/
+evidence/s15/raw/
+evidence/s2/raw/
+evidence/s2r/raw/
+evidence/cw/raw/

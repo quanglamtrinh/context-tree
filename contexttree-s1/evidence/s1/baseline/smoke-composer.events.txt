@@ -1,0 +1,9 @@
+Dedicated test state: .smoke-validation-w9kdhd79
+{"event": "fresh-composer-draft", "fields": 2, "native_sessions_created": 0, "reused": true}
+{"assistant_item": "msg_P5Rr4i94qaDwOHMFNDlZ0Gymbv7098ID", "event": "native-typed-turn", "node": "Chess website", "prepared": false, "thread": "01a230c0-6afe-7751-bcb4-51790156b5a2", "turn": "01a230c0-6f8b-7872-9b4b-a918da1eabb4", "user_item": "01a230c0-713b-7df0-87bb-8bbc17e4720a"}
+{"event": "retained-composer-fork", "hidden_from_list": true, "manually_copied": true, "native_unchanged": true, "reused": true}
+{"event": "smoke-pass", "mode": "--smoke-composer"}
+{"event": "composer-restart", "native_unchanged": true, "prepared_restored": true, "same_archived_fork": true, "stale_copy_blocked": true}
+{"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+real	2m26.074s
+exit=0

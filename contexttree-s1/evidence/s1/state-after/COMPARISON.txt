@@ -1,0 +1,5 @@
+# State after task S1, compared with evidence/s1/state-before (taken 2026-12-01 02:42 PST)
+repo-state.txt: IDENTICAL
+runtime-key-sha256.txt: IDENTICAL
+runtime listing (lines=6982 sha256=abe6f7bc56a5d04a13a47d6468f1aecb04f0f244a29786a626bd8a9f86187955): IDENTICAL
+runtime-listing.tsv byte comparison (paths, sizes, mtimes, types): IDENTICAL

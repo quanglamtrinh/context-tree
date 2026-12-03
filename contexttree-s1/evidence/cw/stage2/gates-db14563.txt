@@ -1,0 +1,163 @@
+# CW Stage 2 gates at db14563 (the final code)
+Run one after another with tests/s15/gates.sh (git archive export, tests/s1/smoke-at.sh, xvfb-run -a, disposable state), then tests/cw/migration-check.sh. Raw logs: evidence/cw/raw/gates-db14563 (not committed).
+
+## exits and durations
+    unit exit=0 seconds=114
+    cw exit=0 seconds=91
+    s1 exit=0 seconds=176
+    s2r exit=0 seconds=177
+    full exit=0 seconds=123
+    composer exit=0 seconds=118
+    s2-update exit=0 seconds=50
+    s2r-hooks exit=0 seconds=164
+    s2 exit=0 seconds=411
+
+## unit
+    Ran 315 tests in 113.479s
+    OK
+
+## cw
+    {"event": "cw-first-turn", "fixture_keystrokes": true, "typed": true}
+    {"attempt": 1, "event": "cw-suggest", "message": "4 new suggestions for CW Addresses. None is used until you add it.", "result": "accepted", "run": 1, "suggestions": [["postcode_length", "5 digits", "proposed"], ["postcode_format", "alnum5", "proposed"], ["postcode_validation", "alnum5", "proposed"], ["postcode_digits", "alnum5", "proposed"]]}
+    {"attempt": 1, "event": "cw-suggest", "message": "3 new suggestions replaced the earlier ones. Fields you added are unchanged.", "result": "accepted", "run": 2, "suggestions": [["test_cases", "test cases", "proposed"], ["expected_behavior", "exact five digits", "proposed"], ["verification_criteria", "must be five digits", "proposed"]]}
+    {"added_unchanged": true, "done": true, "event": "cw-suggest-replace", "pending_after": [["test_cases", "test cases"], ["expected_behavior", "exact five digits"], ["verification_criteria", "must be five digits"]], "pending_before": [["postcode_format", "alnum5"], ["postcode_validation", "alnum5"], ["postcode_digits", "alnum5"]], "result": "accepted"}
+    {"changed": false, "event": "cw-cancel", "result": "cancelled", "seconds_to_stop": 0.2}
+    {"attempt": 1, "event": "cw-build", "message": "Prompt built for CW Addresses: an AI-written draft. Review it before you copy it.", "prompt": "Add a function that checks that a postcode has exactly five digits, with a short docstring. The function should include unit tests for valid and invalid postcodes.", "result": "accepted"}
+    {"event": "cw-build-request", "fields": ["postcode_length", "CW own field: test cases"], "markers_absent": ["CT_CW_DEFAULT", "CT_CW_PARENT", "CT_CW_SIBLING", "CT_CW_EARLIER"], "only_allowed_inputs": true, "work_already_started": true}
+    {"event": "cw-jobs-isolated", "native_turns_unchanged": true, "private_sessions": 0}
+    {"draft_cleared": true, "event": "cw-copy-send-observe", "fixture_keystrokes": true, "pasted": true, "prepared_then_observed": true, "produced": "built", "snapshot_unchanged": true, "turn": 2}
+    {"event": "cw-quit-while-pending", "job_running": true, "kind": "fields"}
+    {"event": "smoke-pass", "mode": "--smoke-cw"}
+    {"event": "cw-restart", "intact": true, "interrupted_reported": true, "pending_job_resumed": false, "snapshot": "observed"}
+    {"event": "smoke-pass", "mode": "--smoke-cw-restart"}
+
+## s1
+    {"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Root", "ordinal": 1, "pasted": false, "text_sha": "5955024eaad95285"}
+    {"cards": 1, "event": "single-question-one-card", "intelligence": false, "jobs": 0, "node": "Root", "other_user_actions": 0}
+    {"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Root", "ordinal": 2, "pasted": false, "text_sha": "869df82c4a7bdaf8"}
+    {"event": "saved-for-later", "inference": false, "item": "bd810a1c-1469-43fe-90ae-325b3ac98ea0", "nodes_created": 0, "operations": 0, "ordinal": 2}
+    {"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Root", "ordinal": 3, "pasted": true, "text_sha": "8cbb71596f6b422f"}
+    {"event": "user-command-turn", "exit_code": 0, "ordinal": 4, "origin": "user", "short": "ls -a"}
+    {"agent_working": true, "event": "quick-capture-while-working", "fixture_input": true, "inference": false, "last_finished_turn": true, "nodes_created": 0, "operations": 0, "ordinal": 3, "origin": "node_level", "precision": "approximate"}
+    {"agent_result": false, "event": "running-then-interrupted", "fixture_keystrokes": true, "lifecycle": "interrupted", "ordinal": 5, "working_seen": true}
+    {"boundary_state": "completed", "detail": null, "event": "wp6-check1-fork-while-busy", "later_turn_state_at_call": "running", "outcome": "completed", "provider": "forked", "reason": null}
+    {"completed_while_selected": "Busy fork", "event": "unselected-live-node-reconciled", "lifecycle": "completed", "node": "Root"}
+    {"child": "01a23a82-2d0b-7222-a304-80e2bcb5333d", "event": "fork-at-turn-3", "fixture_keystrokes": true, "inherited": 3, "marker": true, "own": 1, "own_lifecycle": "completed", "parent_unchanged": true, "receipt": "Observed"}
+    {"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Second", "ordinal": 1, "pasted": false, "text_sha": "d242fea46c7818ed"}
+    {"event": "unselected-live-node-reconciled", "lifecycle": "completed", "node": "Root", "selected": "Second"}
+    {"event": "two-nodes-complete", "root_turns": 7, "second_turns": 1}
+    {"event": "harness-unbound-session-in-folder", "fixture": true, "node": "Second", "session": "01a23a82-6f17-7053-8d2b-93456af35887", "stands_in_for": "/new + first prompt"}
+    {"candidates": 1, "copy_paused": true, "event": "possible-mismatch", "rebound": false, "records_unchanged": true, "terminal_live": true}
+    {"answer": "yes", "event": "confirmation-answered", "fixture": true, "title": "Close the terminal?"}
+    {"bound": true, "candidate_state": "kept", "event": "mismatch-reopen"}
+    {"event": "harness-unbound-session-in-folder", "fixture": true, "node": "Second", "session": "01a23a82-9e8d-7540-8807-d738570e15a4", "stands_in_for": "/new + first prompt"}
+    {"answer": "yes", "event": "confirmation-answered", "fixture": true, "title": "Close the terminal?"}
+    {"adopted": "01a23a82-9e8d-7540-8807-d738570e15a4", "event": "mismatch-adopt", "kept_candidates": 1, "original_bound": true, "placement": "sibling"}
+    {"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Kill test", "ordinal": 1, "pasted": false, "text_sha": "131e301417202b20"}
+    {"completed": null, "event": "owner-killed-mid-turn", "lifecycle": "unknown", "provider_status": "interrupted"}
+    {"agent_texts": 42, "digest": "6d98f46419e65f81", "event": "content-across-pages", "history_calls": [5, 5], "identical": true, "page_size": 10, "timeline_cards": 42, "turns": 42}
+    {"bound_after_archive": true, "event": "harness-archived-unbound-session", "fixture": true, "session": "01a23a83-ba93-77d0-9381-d87ea83450e1"}
+    {"codes": ["source_missing", "boundary_not_found", "source_archived"], "event": "start-refusals", "fresh_child": "Fresh child \u00b7 no inherited history", "substituted": false}
+    {"brief": false, "collapsed": true, "event": "checkpoint-marker", "fixture_input": true, "inference": false, "later_turns_shown": true, "ordinal": 3, "outline_group": "Checkpoint \u00b7 CT_S1 Checkpoint after the multi-line turn \u00b7 turns 1\u20133"}
+    {"event": "root-timeline", "kinds": ["conversation", "conversation", "conversation", "user_command", "conversation", "conversation", "conversation"], "lifecycles": ["completed", "completed", "completed", "completed", "interrupted", "completed", "completed"]}
+    {"backlog": 6, "event": "s1-built", "nodes": 10, "records": 55}
+    {"event": "smoke-pass", "mode": "--smoke-s1"}
+    {"backlog": 6, "event": "restart-state-identical", "nodes": 10, "phase": "crash", "records": 55}
+    {"after": "provider fork returned", "event": "crash-injected", "fixture": true, "operation": "86247213-0649-4086-9934-d973e3609082"}
+    {"event": "partial-failure-reconciled", "outcome": "completed", "second_start_opened": true, "sessions_in_folder": 1}
+    {"changed": ["crash test task started", "its child node"], "event": "restart-state-identical", "phase": "restart"}
+    {"event": "start-after-restart", "inherited": 2, "operation": "completed", "second_start_opened_same_node": true}
+    {"event": "smoke-pass", "mode": "--smoke-s1-restart"}
+
+## s2r
+    {"event": "s2r-prepared-turn", "fixture_keystrokes": true, "guidance_included": true, "line": "Task guidance is the last part of this prompt.", "node": "S2R Prepared", "pasted": true}
+    {"beside_it": 0, "delivered": "prompt", "event": "s2r-prepared-delivery", "guidance_in_user_message": 1, "in_effect": true, "receipt": "Observed", "recorded_from": "observed"}
+    {"event": "s2r-prepared-turn", "fixture_keystrokes": true, "guidance_included": false, "line": "This conversation already has the task guidance.", "node": "S2R Prepared", "pasted": true}
+    {"event": "s2r-prepared-second", "guidance_included": false, "reason": "This conversation already has the task guidance."}
+    {"event": "s2r-prepared-turn", "fixture_keystrokes": true, "guidance_included": true, "line": "Task guidance is the last part of this prompt.", "node": "S2R Plan 1", "pasted": true}
+    {"attempt": 1, "cards": 3, "detail": "", "evaluated": "valid", "event": "s2r-section-attempt", "guidance_included": true, "in_effect": true, "lifecycle": "completed"}
+    {"attempts": 1, "cards": 3, "event": "s2r-real-task-section", "note": null, "valid": true}
+    {"attempt": 1, "event": "s2r-read-attempt", "in_effect": false, "lifecycle": "completed", "lists": [3]}
+    {"attempts": 1, "cards": 3, "event": "s2r-read-tasks", "first_readable_attempt": 1, "read": true, "titles": ["User Authentication", "Backend Service Integration", "Frontend Layout"]}
+    {"boundary": "source turn", "child_bound": true, "done": true, "event": "s2r-real-task-actions", "fork_at_save": false, "forked": "Backend Service Integration", "parent_fields_in_child_prompt": false, "parent_unchanged": true, "saved": "Frontend Layout", "sent": false}
+    {"cards": 2, "evaluated": "valid", "event": "cw-child-look", "fixture_keystrokes": true, "guidance_included": true, "lifecycle": "completed", "line": "Task guidance is the last part of this prompt.", "pasted": true, "task": "Backend Service Integration"}
+    {"discovery": "off", "event": "s2r-manual-actions", "fork": true, "hooks": "not installed", "read_tasks": true, "save_for_later": true}
+    {"event": "smoke-pass", "mode": "--smoke-s2r"}
+    {"duplicates": 0, "event": "s2r-restart", "restart": 1, "started": "Frontend Layout", "tasks": 12}
+    {"event": "smoke-pass", "mode": "--smoke-s2r-restart"}
+    {"duplicates": 0, "event": "s2r-restart", "restart": 2, "started": null, "tasks": 12}
+    {"event": "smoke-pass", "mode": "--smoke-s2r-restart"}
+
+## full
+    {"assistant_item": "msg_ROj8AYKLevxxsezPHptHMlRqEFVNjI4L", "event": "native-typed-turn", "node": "Parent", "prepared": false, "thread": "01a23a86-eec9-7680-9902-73f01a613a87", "turn": "01a23a86-f55b-7c53-91dc-bb100f8bbb2b", "user_item": "01a23a86-f6b9-74b3-b3ff-13872d616db1"}
+    {"assistant_item": "msg_WVbzF4JVoLW5KJpoq0owPBmu8eilOpCY", "event": "native-typed-turn", "node": "Research", "prepared": false, "thread": "01a23a87-5f6c-7123-a73a-f4d79eb78e19", "turn": "01a23a87-678a-79f0-b917-78075ed38b13", "user_item": "01a23a87-680b-73b3-b171-1ed60b576457"}
+    {"event": "native-switch-and-resize", "native_height": 654, "native_width": 800, "same_processes": true}
+    {"assistant_item": "msg_t5SOP2rpDJeJkJpDdiXtjam3G5TS2CO6", "event": "native-typed-turn", "node": "Research", "prepared": false, "thread": "01a23a87-5f6c-7123-a73a-f4d79eb78e19", "turn": "01a23a87-914b-7463-bc62-81ba92843a8a", "user_item": "01a23a87-91ca-7893-8915-66a10121f168"}
+    {"draft_summary": "CT_R4_RESEARCH has an expiry time of 45 seconds.", "event": "restricted-checkpoint-draft", "source": "01a23a87-678a-79f0-b917-78075ed38b13", "unchanged": true, "usage": {"cacheWriteInputTokens": 0, "cachedInputTokens": 66, "inputTokens": 3174, "outputTokens": 98, "reasoningOutputTokens": 0, "totalTokens": 3272}}
+    {"event": "checkpoint-cancelled", "no_draft": true, "status": "Cancelled"}
+    {"accepted": "45 seconds", "event": "local-publication", "native_parent_unchanged": true}
+    {"assistant_item": "msg_vXxlcHOKwy9IBB02rywcI8z6ykfM4dZY", "event": "native-typed-turn", "node": "Implementation", "prepared": true, "thread": "01a23a88-1c79-7ee0-80ee-1d778677f956", "turn": "01a23a88-2502-7bb2-8b69-d22aade498dc", "user_item": "01a23a88-2584-7601-a97c-651b6a57723a"}
+    {"artifact_hash": "b219618948030aa2f56ac622ef94c91b23043dfaab56729d2204b2708d20d8f4", "conflict": "30 seconds", "event": "artifact-and-conflict", "retained": "45 seconds"}
+    {"assistant_item": "msg_Zd3Bnv4H9bGle279tf2ykvoHAMVDOd2X", "event": "native-typed-turn", "node": "Historical alternative", "prepared": false, "thread": "01a23a88-4c07-7f60-8b8f-0dd14b6f5b5a", "turn": "01a23a88-57ef-7c63-9600-4e0452a27210", "user_item": "01a23a88-588f-7c81-a799-5dad29245cc1"}
+    {"event": "resource-sample", "shared_memory_can_be_counted_multiple_times": true, "summed_rss_kib": {"codex": 710384, "llama-server": 2575412, "python3": 170288, "xterm": 65196}, "terminals": 4}
+    {"cutoff": "01a23a87-678a-79f0-b917-78075ed38b13", "event": "historical-fork", "fork": "01a23a88-4c07-7f60-8b8f-0dd14b6f5b5a", "later_excluded": true, "original": "01a23a87-5f6c-7123-a73a-f4d79eb78e19"}
+    {"assistant_item": "msg_pm19Ba1p66VLzk3twHONaGe3W2EnLIav", "event": "native-typed-turn", "node": "Parent", "prepared": true, "thread": "01a23a86-eec9-7680-9902-73f01a613a87", "turn": "01a23a88-7729-76d0-943e-26aac6e3d09c", "user_item": "01a23a88-77b2-7eb0-a914-94cabd9d8e9b"}
+    {"event": "smoke-pass", "mode": "--smoke-full"}
+    {"artifact": true, "checkpoints": true, "event": "restart-recovered", "exact_mappings": 4, "governance": true}
+    {"draft_retained": true, "event": "missing-exact-session", "no_replacement_launched": true, "shown_unavailable": true}
+    {"event": "smoke-pass", "mode": "--smoke-restart"}
+
+## composer
+    {"event": "composer-real-outcome", "message": "5 new suggestions for Chess website. None is used until you add it.", "outcome": "accepted", "step": "fresh-suggest-fields"}
+    {"event": "composer-real-outcome", "message": "Prompt built for Chess website: an AI-written draft. Review it before you copy it.", "outcome": "accepted", "step": "fresh-build-prompt"}
+    {"event": "fresh-jobs-leave-nothing", "fields_added": 0, "native_sessions": 0, "private_sessions": 0}
+    {"assistant_item": "msg_QKLkOkBhiiAUYhtlRImfUTInqYYSyKNI", "event": "native-typed-turn", "node": "Chess website", "prepared": false, "thread": "01a23a89-27a0-7ee1-88d9-39c46d26302d", "turn": "01a23a89-2e94-71d3-8247-0433779c1a12", "user_item": "01a23a89-305b-7fd3-8748-27b8dc67882a"}
+    {"classified": "accepted", "event": "retained-composer-fork", "hidden_from_list": true, "mechanism": "fork", "native_unchanged": true, "output_tokens": 20, "reused": true}
+    {"event": "smoke-pass", "mode": "--smoke-composer"}
+    {"event": "composer-restart", "native_unchanged": true, "same_archived_fork": true}
+    {"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+
+## s2-update
+    {"child_keeps_working": true, "event": "s2-update-published", "in_parent_timeline": true, "parent_session_file_unchanged": true, "parent_turns_unchanged": true}
+    {"contains_update": true, "event": "prompt-sent", "fixture_keystrokes": true, "node": "S2 Parent"}
+    {"delivery": "observed unchanged", "event": "s2-update-sent", "receipt": "Observed", "sent_in": ["e208a3188256"]}
+    {"currency": "superseded", "delivery": "observed unchanged", "event": "s2-update-replaced", "kept": true, "provenance": true, "status": "superseded after it was sent"}
+    {"event": "smoke-pass", "mode": "--smoke-s2-update"}
+    {"currency": "superseded", "delivery": "observed", "event": "s2-update-restart", "intact": true, "status": "superseded after it was sent"}
+    {"event": "smoke-pass", "mode": "--smoke-s2-update-restart"}
+
+## s2r-hooks
+    {"choice": "trust", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2R Hook first", "screen": "the agent's own hook review screen"}
+    {"command": "/compact", "event": "tui-command", "fixture_keystrokes": true, "node": "S2R Hook first"}
+    {"after_compaction": "again", "discovery_off": "nothing", "event": "s2r-hook-delivery", "first": "separate message after the unchanged user message", "later": "nothing"}
+    {"event": "s2r-prepared-turn", "fixture_keystrokes": true, "guidance_included": false, "line": "Task guidance will be added by the hook when you send this prompt.", "node": "S2R Never both hook", "pasted": true}
+    {"case": "the hook delivers; the prepared prompt carries nothing", "event": "s2r-never-both", "guidance_count": 1}
+    {"case": "hooks became available after the prompt was copied with the guidance", "event": "s2r-never-both", "guidance_count": 1, "hook_added": false}
+    {"event": "smoke-pass", "mode": "--smoke-s2r-hooks"}
+
+## s2
+    {"event": "s2-without-signals", "recorded_from_history": "completed", "signals": 0, "status": "not_installed"}
+    {"event": "s2-installed", "listed": 3, "status": "waiting", "untrusted": true}
+    {"choice": "decline", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+    {"event": "s2-declined", "recorded_from_history": "completed", "reporter_runs": 0, "status": "waiting"}
+    {"choice": "trust", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+    {"capability": {"command_items": true, "historical_fork": true, "lifecycle_signals": true, "turn_listing": true}, "event": "s2-trusted", "status": "active", "trust_records": 3}
+    {"applied": "full", "context_after_user_message": true, "event": "s2-bound-from-signal", "hook_rounds": 4, "identity": "established", "seconds": 1.7, "tick_rounds": 0, "user_message_unchanged": true}
+    {"event": "s2-schedule", "first": "guidance", "off": "nothing (off)", "on_again": "nothing (the conversation has it)", "second": "nothing (in effect)"}
+    {"command": "/compact", "event": "tui-command", "fixture_keystrokes": true, "node": "S2 Discovery"}
+    {"after_compaction": "guidance", "before": "nothing", "context_after_user_message": true, "event": "s2-compaction", "first_mark": "history", "history_turn": "01a23a8f-2f8e-7373-b8b1-930c83d2297d", "marks": ["history", "signal"]}
+    {"busy_lifecycle": "completed", "during": "none", "event": "s2-setting-during-turn", "next": "none", "unchanged": true}
+    {"added": "full", "attempt": 1, "cards": 4, "evaluated": "valid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "er mentioned. If you have any specific questions about the implementation details, feel free to ask."}
+    {"added": "full", "attempt": 2, "cards": 3, "evaluated": "valid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "l manner. If you have specific requirements or want to proceed on a particular task, please clarify."}
+    {"attempt": 1, "child_bound": true, "event": "s2-real-fork", "forked": "Set up a local development environment with a frontend and backend using Git", "form_prefilled": true, "parent_unchanged": true, "source": "the model's persisted final answer"}
+    {"event": "s2-real-save", "origin": "task", "saved": "Set up the user account system with registration and login functionality", "source": "the model's persisted final answer"}
+    {"attempts": 2, "event": "s2-real-cards", "note": null, "valid_answers": 2}
+    {"added": "none", "cards": 0, "child_answer_has_heading": true, "event": "s2-child-off", "inherited_guidance": true}
+    {"event": "s2-jobs", "job": "Suggest fields", "outcome": "accepted", "reporter_runs": 0}
+    {"event": "s2-jobs", "job": "Build prompt", "outcome": "accepted", "reporter_runs": 0}
+    {"event": "s2-failing-reporter", "fork": true, "save_for_later": true, "timeline": true, "timings": {"fails": {"lifecycle": "completed", "seconds": 5.0}, "times_out": {"lifecycle": "completed", "seconds": 12.9}}}
+    {"event": "smoke-pass", "mode": "--smoke-s2"}
+    {"duplicates": 0, "event": "s2-restart", "restart": 1, "review_again": false, "signal_after_restart": true, "status": "active", "suggestions": 21, "trust_records_kept": true}
+    {"event": "smoke-pass", "mode": "--smoke-s2-restart"}
+    {"duplicates": 0, "event": "s2-restart", "restart": 2, "review_again": false, "signal_after_restart": true, "status": "active", "suggestions": 21, "trust_records_kept": true}
+    {"event": "smoke-pass", "mode": "--smoke-s2-restart"}

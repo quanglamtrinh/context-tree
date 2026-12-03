@@ -1,0 +1,17 @@
+{"assistant_item": "msg_bl5vbScIhlzKzf6wVfmIGjvKJeuHeAB2", "event": "native-typed-turn", "node": "Parent", "prepared": false, "thread": "01a2363b-2dfb-7170-968d-a482bcd0cdcd", "turn": "01a2363b-34ec-7e50-bf41-200b54906bd3", "user_item": "01a2363b-3657-7671-9eae-b125ea9d6d23"}
+{"assistant_item": "msg_Y1lflpNyojUXR0lxEBgLpFz1nDlLpkU1", "event": "native-typed-turn", "node": "Research", "prepared": false, "thread": "01a2363b-9ea2-7a22-8cc6-d57e085473f4", "turn": "01a2363b-a6a8-78d3-ba0b-be21bb22c6dc", "user_item": "01a2363b-a730-7671-9b6c-a34352e5e8ab"}
+{"event": "native-switch-and-resize", "native_height": 654, "native_width": 800, "same_processes": true}
+{"assistant_item": "msg_6OYTOF4cSDpXleTwCPXKGlcqIDfTxMuL", "event": "native-typed-turn", "node": "Research", "prepared": false, "thread": "01a2363b-9ea2-7a22-8cc6-d57e085473f4", "turn": "01a2363b-cfd4-7791-90e3-0fceeada2ceb", "user_item": "01a2363b-d06c-7470-b538-7507e7b5e35e"}
+{"draft_summary": "The expiry time was set to 45 seconds.", "event": "restricted-checkpoint-draft", "source": "01a2363b-a6a8-78d3-ba0b-be21bb22c6dc", "unchanged": true, "usage": {"cacheWriteInputTokens": 0, "cachedInputTokens": 66, "inputTokens": 3187, "outputTokens": 96, "reasoningOutputTokens": 0, "totalTokens": 3283}}
+{"event": "checkpoint-cancelled", "no_draft": true, "status": "Cancelled"}
+{"accepted": "45 seconds", "event": "local-publication", "native_parent_unchanged": true}
+{"assistant_item": "msg_z0l3Iw3CyHf9GabV0v8JPL7pzLw305YS", "event": "native-typed-turn", "node": "Implementation", "prepared": true, "thread": "01a2363c-5ffa-76f3-bc23-5032ada78951", "turn": "01a2363c-687d-79e2-98b3-a7caf9a0d6d1", "user_item": "01a2363c-692a-7a13-ad3d-bd8806b14906"}
+{"artifact_hash": "b26462d478b99347a2fb4fc2211b9e9e4af9723fd07d8881737647671961cd8f", "conflict": "30 seconds", "event": "artifact-and-conflict", "retained": "45 seconds"}
+{"assistant_item": "msg_1zXIs6jMJa6O4LM35HI1PpznrcP9JSN5", "event": "native-typed-turn", "node": "Historical alternative", "prepared": false, "thread": "01a2363c-8ad7-7ea3-842d-653f93c66c05", "turn": "01a2363c-96bc-7e20-a776-314fa6d9e025", "user_item": "01a2363c-976b-7393-a1ac-891a77a7af86"}
+{"event": "resource-sample", "shared_memory_can_be_counted_multiple_times": true, "summed_rss_kib": {"codex": 694644, "llama-server": 2579644, "python3": 169056, "xterm": 64900}, "terminals": 4}
+{"cutoff": "01a2363b-a6a8-78d3-ba0b-be21bb22c6dc", "event": "historical-fork", "fork": "01a2363c-8ad7-7ea3-842d-653f93c66c05", "later_excluded": true, "original": "01a2363b-9ea2-7a22-8cc6-d57e085473f4"}
+{"assistant_item": "msg_QkZFFuGK76CDN9vVy1Ag1k0Ll3PuISSh", "event": "native-typed-turn", "node": "Parent", "prepared": true, "thread": "01a2363b-2dfb-7170-968d-a482bcd0cdcd", "turn": "01a2363c-c36c-7da1-a9f7-bba5b1734b0d", "user_item": "01a2363c-c3fb-7650-abcf-c020474bd9d4"}
+{"event": "smoke-pass", "mode": "--smoke-full"}
+{"artifact": true, "checkpoints": true, "event": "restart-recovered", "exact_mappings": 4, "governance": true}
+{"draft_retained": true, "event": "missing-exact-session", "no_replacement_launched": true, "shown_unavailable": true}
+{"event": "smoke-pass", "mode": "--smoke-restart"}

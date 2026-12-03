@@ -1,0 +1,58 @@
+# CW correction gates at a5f06cd (Build prompt keeps the added fields; the final code)
+Run one after another with tests/s15/gates.sh (git archive export, tests/s1/smoke-at.sh, xvfb-run -a, disposable state). Raw logs: evidence/cw/raw/gates-a5f06cd (not committed).
+
+## exits and durations
+    unit exit=0 seconds=115
+    cw exit=0 seconds=98
+    composer exit=0 seconds=154
+    full exit=0 seconds=123
+
+## unit
+    Ran 316 tests in 114.367s
+    OK
+
+## cw
+    {"event": "cw-first-turn", "fixture_keystrokes": true, "typed": true}
+    {"attempt": 1, "event": "cw-suggest", "message": "5 new suggestions for CW Addresses. None is used until you add it.", "result": "accepted", "run": 1, "suggestions": [["postcode", "5 digits", "proposed"], ["postcode_length", "5", "proposed"], ["postcode_type", "UK", "proposed"], ["postcode_digits", "5", "proposed"], ["postcode_digits_required", "5", "proposed"]]}
+    {"attempt": 1, "event": "cw-suggest", "message": "3 new suggestions replaced the earlier ones. Fields you added are unchanged.", "result": "accepted", "run": 2, "suggestions": [["test_cases", "Test cases for validation", "proposed"], ["expected_behavior", "Validating that a postcode has exactly five digits", "proposed"], ["verification", "Checking that the implementation passes the validation", "proposed"]]}
+    {"added_unchanged": true, "done": true, "event": "cw-suggest-replace", "pending_after": [["test_cases", "Test cases for validation"], ["expected_behavior", "Validating that a postcode has exactly five digits"], ["verification", "Checking that the implementation passes the validation"]], "pending_before": [["postcode_length", "5"], ["postcode_type", "UK"], ["postcode_digits", "5"], ["postcode_digits_required", "5"]], "result": "accepted"}
+    {"changed": false, "event": "cw-cancel", "result": "cancelled", "seconds_to_stop": 0.1}
+    {"attempt": 1, "event": "cw-build", "message": "The model's text was not used: it contains text that belongs to ContextTree rather than to your request (node objective). Nothing was changed. Retry, or use Assemble without AI.", "prompt": null, "result": "rejected"}
+    {"attempt": 2, "event": "cw-build", "message": "Prompt built for CW Addresses: an AI-written draft. Review it before you copy it.", "prompt": "Add a function that checks that a postcode has exactly five digits, with a short docstring. Include unit tests for valid and invalid postcodes.\n\nRequirements:\n- postcode: 5 digits (as I need it)\n- CW own field: test cases: Include unit tests for valid and invalid postcodes.", "result": "accepted"}
+    {"event": "cw-build-request", "fields": ["postcode", "CW own field: test cases"], "markers_absent": ["CT_CW_DEFAULT", "CT_CW_PARENT", "CT_CW_SIBLING", "CT_CW_EARLIER"], "only_allowed_inputs": true, "work_already_started": true}
+    {"attached": ["postcode", "CW own field: test cases"], "event": "cw-build-fields", "word_for_word": true}
+    {"event": "cw-jobs-isolated", "native_turns_unchanged": true, "private_sessions": 0}
+    {"draft_cleared": true, "event": "cw-copy-send-observe", "fixture_keystrokes": true, "pasted": true, "prepared_then_observed": true, "produced": "built", "snapshot_unchanged": true, "turn": 2}
+    {"event": "cw-quit-while-pending", "job_running": true, "kind": "fields"}
+    {"event": "smoke-pass", "mode": "--smoke-cw"}
+    {"event": "cw-restart", "intact": true, "interrupted_reported": true, "pending_job_resumed": false, "snapshot": "observed"}
+    {"event": "smoke-pass", "mode": "--smoke-cw-restart"}
+
+## composer
+    {"event": "composer-real-outcome", "message": "5 new suggestions for Chess website. None is used until you add it.", "outcome": "accepted", "step": "fresh-suggest-fields"}
+    {"event": "composer-real-outcome", "message": "Prompt built for Chess website: an AI-written draft. Review it before you copy it.", "outcome": "accepted", "step": "fresh-build-prompt"}
+    {"event": "fresh-jobs-leave-nothing", "fields_added": 0, "native_sessions": 0, "private_sessions": 0}
+    {"assistant_item": "msg_tUifPqWM0O5S5GvSbu3X8DsARt7Jcy9p", "event": "native-typed-turn", "node": "Chess website", "prepared": false, "thread": "01a23aa8-6e65-7562-84e7-c81d0960d1dc", "turn": "01a23aa8-74f5-7d70-ae84-0f91894a2067", "user_item": "01a23aa8-7657-75b1-8145-117852d4fd59"}
+    {"classified": "rejected", "event": "retained-composer-fork", "hidden_from_list": true, "mechanism": "fork", "native_unchanged": true, "output_tokens": 201, "reused": true}
+    {"event": "smoke-pass", "mode": "--smoke-composer"}
+    {"event": "composer-restart", "native_unchanged": true, "same_archived_fork": true}
+    {"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+
+## full
+    {"assistant_item": "msg_sEy28Ms445ceyZUB4HwTMehiZklWTfJG", "event": "native-typed-turn", "node": "Parent", "prepared": false, "thread": "01a23aaa-7927-7dc1-b76d-ad6895561d80", "turn": "01a23aaa-7f26-7472-9aa9-48757a0b8b54", "user_item": "01a23aaa-8084-77e3-831f-06b0de9b58e7"}
+    {"assistant_item": "msg_ok87xrhSaPIOa2BTAYaD489ONkJULGm4", "event": "native-typed-turn", "node": "Research", "prepared": false, "thread": "01a23aaa-e738-7a40-aa96-6740ecbcc666", "turn": "01a23aaa-ef60-7730-8485-7e103a46aa88", "user_item": "01a23aaa-efe6-7e01-a0a7-19cff1359582"}
+    {"event": "native-switch-and-resize", "native_height": 654, "native_width": 800, "same_processes": true}
+    {"assistant_item": "msg_KeB4liI4RspDKyGfrSaknPoczLVnWtwy", "event": "native-typed-turn", "node": "Research", "prepared": false, "thread": "01a23aaa-e738-7a40-aa96-6740ecbcc666", "turn": "01a23aab-1891-7773-ac4c-7644acfe3438", "user_item": "01a23aab-1914-7cd1-922c-6d2054858d0b"}
+    {"draft_summary": "The expiry time for the selected source is 45 seconds.", "event": "restricted-checkpoint-draft", "source": "01a23aaa-ef60-7730-8485-7e103a46aa88", "unchanged": true, "usage": {"cacheWriteInputTokens": 0, "cachedInputTokens": 66, "inputTokens": 3190, "outputTokens": 71, "reasoningOutputTokens": 0, "totalTokens": 3261}}
+    {"event": "checkpoint-cancelled", "no_draft": true, "status": "Cancelled"}
+    {"accepted": "45 seconds", "event": "local-publication", "native_parent_unchanged": true}
+    {"assistant_item": "msg_8jwWVfjf9OqzgYLboVZO13rMYk0LFo8y", "event": "native-typed-turn", "node": "Implementation", "prepared": true, "thread": "01a23aab-a0d0-73c1-8508-110476b80df5", "turn": "01a23aab-a9a7-76a1-bbe6-b5de6787ed44", "user_item": "01a23aab-aa26-71e1-9b0b-0f2ec9b5e471"}
+    {"artifact_hash": "491b180ce1a09a100bcdee0d299e6ac53ecc6883e6560ff9f6eb5d6e48eaf3fb", "conflict": "30 seconds", "event": "artifact-and-conflict", "retained": "45 seconds"}
+    {"assistant_item": "msg_3iHSAc5zqHMXms7WwbbHqIXNpLLHc8Lg", "event": "native-typed-turn", "node": "Historical alternative", "prepared": false, "thread": "01a23aab-d311-71e0-bd2f-4c7bb205f1a5", "turn": "01a23aab-df99-78d3-ba6a-b4ee3c393c5a", "user_item": "01a23aab-e04a-7193-adf9-5a321616f9b1"}
+    {"event": "resource-sample", "shared_memory_can_be_counted_multiple_times": true, "summed_rss_kib": {"codex": 694692, "llama-server": 2571332, "python3": 167964, "xterm": 65932}, "terminals": 4}
+    {"cutoff": "01a23aaa-ef60-7730-8485-7e103a46aa88", "event": "historical-fork", "fork": "01a23aab-d311-71e0-bd2f-4c7bb205f1a5", "later_excluded": true, "original": "01a23aaa-e738-7a40-aa96-6740ecbcc666"}
+    {"assistant_item": "msg_HoCQVBqOIHvZYkfTaBBhWVlEGRAIEXHu", "event": "native-typed-turn", "node": "Parent", "prepared": true, "thread": "01a23aaa-7927-7dc1-b76d-ad6895561d80", "turn": "01a23aab-fef9-7bf3-aedd-f7c2ee794024", "user_item": "01a23aab-ff7f-74f1-956f-cdab3a1d5cb8"}
+    {"event": "smoke-pass", "mode": "--smoke-full"}
+    {"artifact": true, "checkpoints": true, "event": "restart-recovered", "exact_mappings": 4, "governance": true}
+    {"draft_retained": true, "event": "missing-exact-session", "no_replacement_launched": true, "shown_unavailable": true}
+    {"event": "smoke-pass", "mode": "--smoke-restart"}

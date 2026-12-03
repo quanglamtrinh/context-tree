@@ -1,0 +1,49 @@
+# Priority-1 gates at c63f3cee752a0aa0aa1c9aac44eaa791130159d7 (task S2, WP7), run on 2026-12-02
+Run sequentially with tests/s15/gates.sh (git archive export, tests/s1/smoke-at.sh, xvfb-run -a, disposable state) and tests/s1/launch-check.sh. Raw logs: evidence/s2/raw/gates-p1 (not committed).
+
+## exits and durations
+    unit exit=0 seconds=6
+    launch exit=0 seconds=10
+    model-pin exit=0 seconds=44
+    s1 exit=0 seconds=210
+    full exit=0 seconds=124
+    composer exit=0 seconds=160
+    s15 exit=0 seconds=87
+    wp6 exit=0 seconds=57
+    s2-nav exit=1 seconds=86
+    s2 exit=1 seconds=311
+
+## composer
+    {"event": "smoke-pass", "mode": "--smoke-composer"}
+    {"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+
+## full
+    {"event": "smoke-pass", "mode": "--smoke-full"}
+    {"event": "smoke-pass", "mode": "--smoke-restart"}
+
+## launch
+    Launch check passed: window "ContextTree | Native Codex workspace", state /home/lam.trinh/contexttree-lab/contexttree-s1/.smoke-src-c63f3cee75/.smoke-launch-check
+
+## model-pin
+    {"event": "smoke-pass", "mode": "--smoke-model-pin"}
+
+## s15
+    {"event": "smoke-pass", "mode": "--smoke-s15"}
+    {"event": "smoke-pass", "mode": "--smoke-s15-restart"}
+
+## s1
+    {"event": "smoke-pass", "mode": "--smoke-s1"}
+    {"event": "smoke-pass", "mode": "--smoke-s1-restart"}
+
+## s2
+    {"event": "smoke-pass", "mode": "--smoke-s2"}
+
+## s2-nav
+    (no smoke-pass line)
+
+## unit
+    Ran 206 tests in 5.448s
+    OK
+
+## wp6
+    {"event": "smoke-pass", "mode": "--smoke-wp6"}

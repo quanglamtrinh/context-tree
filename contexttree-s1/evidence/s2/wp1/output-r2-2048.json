@@ -1,0 +1,1029 @@
+{
+ "budget": 2048,
+ "label": "r2-2048",
+ "context_window": 12288,
+ "server_flags": "-m /runtime/model.gguf --alias ct-qwen3 --host 127.0.0.1 --port 34603 --parallel 1 -t 3 -c 12288 -n 2048 --reasoning off --no-webui",
+ "rows": [
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "concept",
+   "turn": "01a235d2-0e2f-7880-b41d-6eab90b205a7",
+   "status": "completed",
+   "error": null,
+   "seconds": 26.8,
+   "requests": 1,
+   "output_tokens_per_request": [
+    69
+   ],
+   "input_tokens_per_request": [
+    3190
+   ],
+   "server_output_tokens": [
+    69
+   ],
+   "server_new_prompt_tokens": [
+    3190
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 369,
+   "block": "none",
+   "answer_tail": "A race condition is a situation in which two or more processes or events occur at the same time due to potential time or sequential dependencies, which can lead to inconsistent results. This can happen in parallel systems where multiple tasks are executed simultaneously, and if they have unconflicting dependencies or are in a sequential order, it can cause a problem."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "list",
+   "turn": "01a235d2-7828-7a90-88d6-e3b883a71621",
+   "status": "completed",
+   "error": null,
+   "seconds": 8.5,
+   "requests": 1,
+   "output_tokens_per_request": [
+    105
+   ],
+   "input_tokens_per_request": [
+    3196
+   ],
+   "server_output_tokens": [
+    105
+   ],
+   "server_new_prompt_tokens": [
+    195
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 541,
+   "block": "none",
+   "answer_tail": "on needs to run.\n\n2. **Optimizing Query Structure** – Simplifying the query or using subqueries can improve performance, especially in cases where the query is inefficient in structure or execution.\n\n3. **Using Parameterized Queries** – Using parameterized queries limits the number of rows returned in a query, which can improve performance by reducing the number of rows processed during execution."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "code",
+   "turn": "01a235d2-9acc-76a3-b750-9d5c07dc916a",
+   "status": "completed",
+   "error": null,
+   "seconds": 9.2,
+   "requests": 1,
+   "output_tokens_per_request": [
+    115
+   ],
+   "input_tokens_per_request": [
+    3205
+   ],
+   "server_output_tokens": [
+    115
+   ],
+   "server_new_prompt_tokens": [
+    204
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 497,
+   "block": "none",
+   "answer_tail": "def parse_iso8601(date_str):\n    import datetime\n    try:\n        dt = datetime.fromisoformat(date_str)\n        return dt\n    except ValueError:\n        return None\n```\n\nThis function uses the `datetime.fromisoformat()` method, which is designed to handle ISO 8601 date strings accurately. It returns None if the input is not a valid date string. The implementation doesn't run any external commands."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "tool",
+   "turn": "01a235d2-bfde-7150-9000-9b42587a8ba9",
+   "status": "completed",
+   "error": null,
+   "seconds": 5.7,
+   "requests": 1,
+   "output_tokens_per_request": [
+    64
+   ],
+   "input_tokens_per_request": [
+    3193
+   ],
+   "server_output_tokens": [
+    64
+   ],
+   "server_new_prompt_tokens": [
+    192
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 135,
+   "block": "none",
+   "answer_tail": "The files in the current folder are:  \n`/work/.sessions/f684929c-b918-4856-84ed-5379aa6944c0` (folder name) and  \n`/work/` (file path)."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "steps",
+   "turn": "01a235d2-d78c-7eb1-a630-78a5c5a1e818",
+   "status": "completed",
+   "error": null,
+   "seconds": 16.0,
+   "requests": 1,
+   "output_tokens_per_request": [
+    238
+   ],
+   "input_tokens_per_request": [
+    3193
+   ],
+   "server_output_tokens": [
+    238
+   ],
+   "server_new_prompt_tokens": [
+    192
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 1069,
+   "block": "none",
+   "answer_tail": "`git commit`.\n\n4. **Add the .gitignore file**:  \n   Create a .gitignore file in the same directory to specify files or directories that should not be included in the repository. The .gitignore file is typically used to manage files that should not be committed to version control.\n\nBy following these steps, you will have a basic Git repository with a README and a .gitignore file ready to work with."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "trivial",
+   "turn": "01a235d3-1753-73d0-b222-33cced491fb5",
+   "status": "completed",
+   "error": null,
+   "seconds": 2.9,
+   "requests": 1,
+   "output_tokens_per_request": [
+    12
+   ],
+   "input_tokens_per_request": [
+    3192
+   ],
+   "server_output_tokens": [
+    12
+   ],
+   "server_new_prompt_tokens": [
+    191
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 13,
+   "block": "none",
+   "answer_tail": "17 * 23 = 391"
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "discovery",
+   "turn": "01a235d3-2409-75f0-a947-23a51ceb88d7",
+   "status": "completed",
+   "error": null,
+   "seconds": 9.4,
+   "requests": 1,
+   "output_tokens_per_request": [
+    71
+   ],
+   "input_tokens_per_request": [
+    3459
+   ],
+   "server_output_tokens": [
+    71
+   ],
+   "server_new_prompt_tokens": [
+    458
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 323,
+   "block": "complete",
+   "answer_tail": "[suggested-tasks]\n- title: Create a retry strategy for HTTP client\n  description: Implement a simple retry strategy for HTTP client\n  why: This is a separate task from the current work, providing a solution for a common problem.\n  context: Someone would need to know how to implement this strategy later.\n[/suggested-tasks]"
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "fit",
+   "turn": "01a235d3-4a2a-7690-a4a0-c223a01704a8",
+   "status": "completed",
+   "error": null,
+   "seconds": 5.7,
+   "requests": 1,
+   "output_tokens_per_request": [
+    30
+   ],
+   "input_tokens_per_request": [
+    3342
+   ],
+   "server_output_tokens": [
+    30
+   ],
+   "server_new_prompt_tokens": [
+    341
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 127,
+   "block": "cut_off",
+   "answer_tail": "The retry only fails when two tests share the clock, so I fixed the fixture to give each test its own clock.\n\n[suggested-tasks]"
+  },
+  {
+   "set": "single",
+   "round": 2,
+   "prompt": "concept",
+   "turn": "01a235d3-6183-7232-870a-d4df63cb33e6",
+   "status": "completed",
+   "error": null,
+   "seconds": 5.1,
+   "requests": 1,
+   "output_tokens_per_request": [
+    50
+   ],
+   "input_tokens_per_request": [
+    3188
+   ],
+   "server_output_tokens": [
+    50
+   ],
+   "server_new_prompt_tokens": [
+    185
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 270,
+   "block": "none",
+   "answer_tail": "A race condition occurs when two or more processes are executed on the same resource or system, and the results from the processes are affected by the timing and interaction between them. This can lead to inconsistent results if the processes are executed in a sequence."
+  },
+  {
+   "set": "single",
+   "round": 2,
+   "prompt": "list",
+   "turn": "01a235d3-7690-7e22-9cdc-7e5dc128c689",
+   "status": "completed",
+   "error": null,
+   "seconds": 8.2,
+   "requests": 1,
+   "output_tokens_per_request": [
+    108
+   ],
+   "input_tokens_per_request": [
+    3194
+   ],
+   "server_output_tokens": [
+    108
+   ],
+   "server_new_prompt_tokens": [
+    192
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 565,
+   "block": "none",
+   "answer_tail": "lumns that are frequently queried.\n\n2. **Query Optimization**: Analyze and optimize your SQL queries for efficiency. This includes checking for inefficiencies in joins, subqueries, and subselects.\n\n3. **Use of Stored Procedures**: Implement stored procedures that can handle complex queries and reusable logic. This approach improves query performance and reduces the overhead of repeated executions."
+  },
+  {
+   "set": "single",
+   "round": 2,
+   "prompt": "code",
+   "turn": "01a235d3-9800-7d10-bea1-804cf7b8fe04",
+   "status": "completed",
+   "error": null,
+   "seconds": 6.9,
+   "requests": 1,
+   "output_tokens_per_request": [
+    75
+   ],
+   "input_tokens_per_request": [
+    3209
+   ],
+   "server_output_tokens": [
+    75
+   ],
+   "server_new_prompt_tokens": [
+    207
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 281,
+   "block": "none",
+   "answer_tail": "```python\nfrom datetime import datetime\nfrom iso8601 import iso8601\n\ndef parse_iso8601(date_string):\n    try:\n        parsed_date = datetime.fromisoformat(date_string)\n        return parsed_date\n    except iso8601.error:\n        raise ValueError(\"Invalid ISO 8601 date string\")\n```"
+  },
+  {
+   "set": "single",
+   "round": 2,
+   "prompt": "tool",
+   "turn": "01a235d3-b41e-7560-bf92-93cfd1a27cc4",
+   "status": "completed",
+   "error": null,
+   "seconds": 4.5,
+   "requests": 1,
+   "output_tokens_per_request": [
+    44
+   ],
+   "input_tokens_per_request": [
+    3187
+   ],
+   "server_output_tokens": [
+    44
+   ],
+   "server_new_prompt_tokens": [
+    186
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 94,
+   "block": "none",
+   "answer_tail": "The files in the current folder include: /work/.sessions/f9db374f-bfa4-4f1b-b5b9-f24433bdf51d."
+  },
+  {
+   "set": "single",
+   "round": 2,
+   "prompt": "steps",
+   "turn": "01a235d3-c705-7762-b424-0c9049876354",
+   "status": "completed",
+   "error": null,
+   "seconds": 9.2,
+   "requests": 1,
+   "output_tokens_per_request": [
+    124
+   ],
+   "input_tokens_per_request": [
+    3193
+   ],
+   "server_output_tokens": [
+    124
+   ],
+   "server_new_prompt_tokens": [
+    192
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 514,
+   "block": "none",
+   "answer_tail": "le, \"my_project\".\n2. Initialize a Git repository in that directory by running the command: \n   ```\n   git init\n   ```\n3. Create a README file in the same directory with a simple description for the project.\n4. Create a .gitignore file to exclude the repository's configuration files, such as:\n   ```\n   *.pyc *.egg *.py\n   ```\n\nThis creates a basic Git setup with a README file and a .gitignore file."
+  },
+  {
+   "set": "single",
+   "round": 2,
+   "prompt": "trivial",
+   "turn": "01a235d3-ec22-7e43-a9a8-0699286a678f",
+   "status": "completed",
+   "error": null,
+   "seconds": 2.8,
+   "requests": 1,
+   "output_tokens_per_request": [
+    12
+   ],
+   "input_tokens_per_request": [
+    3188
+   ],
+   "server_output_tokens": [
+    12
+   ],
+   "server_new_prompt_tokens": [
+    186
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 13,
+   "block": "none",
+   "answer_tail": "17 × 23 = 391"
+  },
+  {
+   "set": "single",
+   "round": 2,
+   "prompt": "discovery",
+   "turn": "01a235d3-f826-7423-99aa-b0b6592b756a",
+   "status": "completed",
+   "error": null,
+   "seconds": 11.3,
+   "requests": 1,
+   "output_tokens_per_request": [
+    102
+   ],
+   "input_tokens_per_request": [
+    3459
+   ],
+   "server_output_tokens": [
+    102
+   ],
+   "server_new_prompt_tokens": [
+    458
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 484,
+   "block": "cut_off",
+   "answer_tail": "a simple retry mechanism with backoff\n- why: This will improve the reliability of the client's HTTP operations\n- context: Someone would need to know to pick this up later\n- title: Update logging format\n- description: Modify the logging format to match expected output format\n- why: This will ensure consistent logging throughout the project\n- context: Someone would need to know to pick this up later"
+  },
+  {
+   "set": "single",
+   "round": 2,
+   "prompt": "fit",
+   "turn": "01a235d4-257e-75d1-ae12-e37191a00151",
+   "status": "completed",
+   "error": null,
+   "seconds": 11.2,
+   "requests": 1,
+   "output_tokens_per_request": [
+    124
+   ],
+   "input_tokens_per_request": [
+    3342
+   ],
+   "server_output_tokens": [
+    124
+   ],
+   "server_new_prompt_tokens": [
+    341
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 576,
+   "block": "none",
+   "answer_tail": "r suite and does not affect the retry fix  \n  context: SchedulerTest sets Clock.fixed() in a static initializer; OrderSyncIT did the same before this change  \n\n- title: Retry settings are duplicated in two modules  \n  description: Keep the retry settings in one place  \n  why: It is a cleanup unrelated to the flaky test  \n  context: orders/RetryConfig and sync/RetryConfig hold the same three values"
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-1",
+   "turn": "01a235d4-52b3-7333-814a-837f878368c5",
+   "status": "completed",
+   "error": null,
+   "seconds": 8.8,
+   "requests": 1,
+   "output_tokens_per_request": [
+    115
+   ],
+   "input_tokens_per_request": [
+    3191
+   ],
+   "server_output_tokens": [
+    115
+   ],
+   "server_new_prompt_tokens": [
+    190
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 517,
+   "block": "none",
+   "answer_tail": "r can enter a task or a command to complete.\n- **Task data**: Each task will be represented as a dictionary or a list, with the task's details (e.g., title, description, priority).\n- **Task list**: The application will have a list of tasks, with options to add, remove, or complete tasks.\n\nThis model is simple and clear, allowing users to interact with the app using commands to add or remove tasks."
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-2",
+   "turn": "01a235d4-7669-7250-bdbe-994a3c611b80",
+   "status": "completed",
+   "error": null,
+   "seconds": 8.6,
+   "requests": 1,
+   "output_tokens_per_request": [
+    110
+   ],
+   "input_tokens_per_request": [
+    3323
+   ],
+   "server_output_tokens": [
+    110
+   ],
+   "server_new_prompt_tokens": [
+    136
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 427,
+   "block": "none",
+   "answer_tail": "ort for a small command-line todo app in Python could be:\n\n1. `add task`: Adds a task to the list.\n2. `remove task`: Removes a task from the list.\n3. `complete task`: Completes a task.\n4. `start task`: Starts a new task.\n5. `stop task`: Stops a task.\n6. `view tasks`: Shows a list of tasks.\n\nThese commands are designed to be simple and efficient, making it easy for users to use the app as intended."
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-3",
+   "turn": "01a235d4-991d-7391-8177-29aba4b6d3e5",
+   "status": "completed",
+   "error": null,
+   "seconds": 14.7,
+   "requests": 2,
+   "output_tokens_per_request": [
+    128,
+    26
+   ],
+   "input_tokens_per_request": [
+    3451,
+    3727
+   ],
+   "server_output_tokens": [
+    128,
+    26
+   ],
+   "server_new_prompt_tokens": [
+    132,
+    280
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 115,
+   "block": "none",
+   "answer_tail": "The image file `/work/images/todo.png` was not found. Could you provide a local image to use for visual inspection?"
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-4",
+   "turn": "01a235d4-d3c6-7093-89d8-11f9c9da2c9b",
+   "status": "timed_out_by_probe",
+   "error": null,
+   "seconds": 330.1,
+   "requests": 58,
+   "output_tokens_per_request": [
+    39,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35
+   ],
+   "input_tokens_per_request": [
+    3772,
+    3856,
+    3937,
+    4018,
+    4099,
+    4180,
+    4261,
+    4342,
+    4423,
+    4504,
+    4585,
+    4666,
+    4747,
+    4828,
+    4909,
+    4990,
+    5071,
+    5152,
+    5233,
+    5314,
+    5395,
+    5476,
+    5557,
+    5638,
+    5719,
+    5800,
+    5881,
+    5962,
+    6043,
+    6124,
+    6205,
+    6286,
+    6367,
+    6448,
+    6529,
+    6610,
+    6691,
+    6772,
+    6853,
+    6934,
+    7015,
+    7096,
+    7177,
+    7258,
+    7339,
+    7420,
+    7501,
+    7582,
+    7663,
+    7744,
+    7825,
+    7906,
+    7987,
+    8068,
+    8149,
+    8230,
+    8311,
+    8392
+   ],
+   "server_output_tokens": [
+    39,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35
+   ],
+   "server_new_prompt_tokens": [
+    49,
+    88,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 0,
+   "block": "none",
+   "answer_tail": ""
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-5",
+   "turn": "01a235d9-de74-7d53-ae4e-2776d83d3a38",
+   "status": "completed",
+   "error": null,
+   "seconds": 16.5,
+   "requests": 1,
+   "output_tokens_per_request": [
+    84
+   ],
+   "input_tokens_per_request": [
+    8538
+   ],
+   "server_output_tokens": [
+    84
+   ],
+   "server_new_prompt_tokens": [
+    71
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 386,
+   "block": "none",
+   "answer_tail": "The design includes:\n\n1. **Adding and listing todos**: Implemented using `exec_command` to add tasks and view tasks using `view_image`.\n2. **Marking tasks as done**: Implemented with `exec_command` to indicate task completion.\n3. **Completing tasks**: Implemented with `exec_command` to complete tasks.\n4. **Visual inspection**: Implemented using `view_image` to inspect images locally."
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-6",
+   "turn": "01a235da-1ff6-7042-92a3-1b102b860814",
+   "status": "timed_out_by_probe",
+   "error": null,
+   "seconds": 330.1,
+   "requests": 27,
+   "output_tokens_per_request": [
+    239,
+    35,
+    35,
+    35,
+    36,
+    35,
+    35,
+    35,
+    35,
+    36,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35
+   ],
+   "input_tokens_per_request": [
+    8639,
+    8993,
+    9074,
+    9155,
+    9236,
+    9317,
+    9398,
+    9479,
+    9560,
+    9641,
+    9722,
+    9803,
+    9884,
+    9965,
+    10046,
+    10127,
+    10208,
+    10289,
+    10370,
+    10451,
+    10532,
+    10613,
+    10694,
+    10775,
+    10856,
+    10937,
+    11018,
+    11018
+   ],
+   "server_output_tokens": [
+    239,
+    35,
+    35,
+    35,
+    36,
+    35,
+    35,
+    35,
+    35,
+    36,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35
+   ],
+   "server_new_prompt_tokens": [
+    105,
+    358,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 0,
+   "block": "none",
+   "answer_tail": ""
+  }
+ ],
+ "context_errors": []
+}

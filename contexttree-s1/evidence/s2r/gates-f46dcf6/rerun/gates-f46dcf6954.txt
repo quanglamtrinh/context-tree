@@ -1,0 +1,9 @@
+# S2R gates at f46dcf6: s1 repeated (the first run failed; cause in evidence/s2r/gates-f46dcf6/S1-FIRST-RUN.md)
+Run sequentially with tests/s15/gates.sh (git archive export, tests/s1/smoke-at.sh, xvfb-run -a, disposable state) and tests/s1/launch-check.sh. Raw logs: evidence/s2r/raw/gates-final/rerun (not committed).
+
+## exits and durations
+    s1 exit=0 seconds=185
+
+## s1
+    {"event": "smoke-pass", "mode": "--smoke-s1"}
+    {"event": "smoke-pass", "mode": "--smoke-s1-restart"}

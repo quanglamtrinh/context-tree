@@ -1,0 +1,14 @@
+Dedicated test state: .smoke-validation-4PFx9u4s
+{"event": "composer-real-outcome", "fields_added": 4, "message": "Added 4 editable suggested field(s) to Chess website. Existing fields were not changed.", "outcome": "addition", "step": "fresh-suggest-fields"}
+{"event": "composer-real-outcome", "message": "Prompt prepared for Chess website. Review the preview before copying.", "outcome": "prepared", "step": "fresh-prepare-prompt"}
+{"event": "fresh-composer-draft", "fields": 4, "native_sessions_created": 0, "reused": true}
+{"assistant_item": "msg_VgHSWL3ITWdtCmBN60DjdA0F99pKCHN6", "event": "native-typed-turn", "node": "Chess website", "prepared": false, "thread": "01a230ca-9035-75a1-872c-4e780e468e3f", "turn": "01a230ca-95cf-77e0-83c6-0b823ded41c8", "user_item": "01a230ca-9744-7062-9ec0-799a4948615b"}
+{"event": "composer-fixture-output", "fixture": true, "mode": "fields", "real_output": "valid-json"}
+{"event": "composer-fixture-output", "fixture": true, "mode": "prompt", "real_output": "valid-json"}
+{"event": "retained-composer-fork", "hidden_from_list": true, "manually_copied": true, "native_unchanged": true, "reused": true}
+{"event": "smoke-pass", "mode": "--smoke-composer"}
+{"event": "composer-fixture-output", "fixture": true, "mode": "prompt", "real_output": "valid-json"}
+{"event": "composer-restart", "native_unchanged": true, "prepared_restored": true, "same_archived_fork": true, "stale_copy_blocked": true}
+{"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+real	2m36.362s
+exit=0

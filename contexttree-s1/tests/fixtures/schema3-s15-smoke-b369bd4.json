@@ -1,0 +1,376 @@
+{
+  "schema": 3,
+  "name": "Disposable expiry lab",
+  "fields": [],
+  "nodes": {
+    "47a3edbd-04ce-418a-8ad5-ad9ee05fadf8": {
+      "id": "47a3edbd-04ce-418a-8ad5-ad9ee05fadf8",
+      "title": "Fix API validation",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a235c1-3fed-7061-9ca5-f64444edd3ad",
+        "cwd": "/work/.sessions/47a3edbd-04ce-418a-8ad5-ad9ee05fadf8"
+      },
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "Fix incorrect support status for unsupported methods.",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [
+        {
+          "name": "Compatibility",
+          "value": "Preserve existing public behavior.",
+          "enabled": true,
+          "origin": "user",
+          "basis": null,
+          "source": null
+        },
+        {
+          "name": "Testing",
+          "value": "Add regression tests.",
+          "enabled": true,
+          "origin": "user",
+          "basis": null,
+          "source": null
+        },
+        {
+          "name": "Scope",
+          "value": "Minimal changes.",
+          "enabled": true,
+          "origin": "user",
+          "basis": null,
+          "source": null
+        },
+        {
+          "name": "Output",
+          "value": "Explain root cause.",
+          "enabled": true,
+          "origin": "user",
+          "basis": null,
+          "source": null
+        }
+      ],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "c3f480f96c28",
+          "text": "Fix API validation\n\nFix incorrect support status for unsupported methods.\n\nRequirements:\n- Compatibility: Preserve existing public behavior.\n- Testing: Add regression tests.\n- Scope: Minimal changes.\n- Output: Explain root cause.",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": null,
+          "method": "Assembled without AI",
+          "session": "01a235c1-3fed-7061-9ca5-f64444edd3ad",
+          "prepared_at": 1796198222428,
+          "kind": "assembled",
+          "inputs": "assemble:6fa80bc65738f4a28452a7b78bc2bb670ed17d79e8fa2f091225b82a8030f6da"
+        },
+        {
+          "version": "ccbf3182c859",
+          "text": "Fix API validation to ensure correct support status for unsupported methods, preserving existing public behavior, adding regression tests, keeping scope minimal, and explaining root cause.",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": null,
+          "method": "AI-written draft",
+          "session": "01a235c1-3fed-7061-9ca5-f64444edd3ad",
+          "prepared_at": 1796198234795,
+          "kind": "built",
+          "inputs": "build:72ca6212d7b0a7cbe68895106b7f4afecd1389dc32aea867b33faf735d9b91ee"
+        },
+        {
+          "version": "853e79816bcf",
+          "text": "Fix incorrect support status for unsupported methods in the API by ensuring compatibility, adding regression tests, and implementing output that explains the root cause of the issue.",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": null,
+          "method": "AI-written draft",
+          "session": "01a235c1-3fed-7061-9ca5-f64444edd3ad",
+          "prepared_at": 1796198241712,
+          "kind": "built",
+          "inputs": "build:72ca6212d7b0a7cbe68895106b7f4afecd1389dc32aea867b33faf735d9b91ee"
+        },
+        {
+          "version": "c3f480f96c28",
+          "text": "Fix API validation\n\nFix incorrect support status for unsupported methods.\n\nRequirements:\n- Compatibility: Preserve existing public behavior.\n- Testing: Add regression tests.\n- Scope: Minimal changes.\n- Output: Explain root cause.",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": null,
+          "method": "Assembled without AI",
+          "session": "01a235c1-3fed-7061-9ca5-f64444edd3ad",
+          "prepared_at": 1796198222428,
+          "kind": "assembled",
+          "inputs": "assemble:6fa80bc65738f4a28452a7b78bc2bb670ed17d79e8fa2f091225b82a8030f6da"
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null,
+      "suggestions": [
+        {
+          "name": "Testability",
+          "value": "Improve testability by adding a framework to test expected outputs.",
+          "basis": "example",
+          "source": null,
+          "reason": "Testability is a key aspect that should be addressed to ensure the API supports a wide range of usage.",
+          "origin": "suggest"
+        },
+        {
+          "name": "Test Strategy",
+          "value": "Improve test strategy by adding a specific test case that checks a specific functionality.",
+          "basis": "example",
+          "source": null,
+          "reason": "Test strategy is crucial for ensuring that the API works correctly in different scenarios.",
+          "origin": "suggest"
+        },
+        {
+          "name": "Implement a support status validation check",
+          "value": "required",
+          "basis": "example",
+          "source": null,
+          "reason": "Ensures that method support is correct and consistent with existing functionality, meeting the scope requirement.",
+          "origin": "build"
+        },
+        {
+          "name": "Add regression tests for unexpected behavior",
+          "value": "optional",
+          "basis": "example",
+          "source": null,
+          "reason": "Ensures that changes do not break existing behavior and that new functionality works as expected, meeting the testing requirement.",
+          "origin": "build"
+        },
+        {
+          "name": "Document the root cause for future reference",
+          "value": "optional",
+          "basis": "example",
+          "source": null,
+          "reason": "Ensures that the validation logic is documented so that it can be reviewed or modified in the future.",
+          "origin": "build"
+        },
+        {
+          "name": "Create a support status report",
+          "value": "optional",
+          "basis": "example",
+          "source": null,
+          "reason": "Provides a clear explanation of support status for users, especially when methods are unsupported, as per the task.",
+          "origin": "build"
+        },
+        {
+          "name": "Ensure output format aligns with documentation",
+          "value": "required",
+          "basis": "example",
+          "source": null,
+          "reason": "Ensures that output is understandable and understandable to users, especially in support scenarios.",
+          "origin": "build"
+        },
+        {
+          "name": "Add regression tests for API compatibility",
+          "value": "empty",
+          "basis": "example",
+          "source": null,
+          "reason": "This step is required to validate changes in the context of this task.",
+          "origin": "build"
+        },
+        {
+          "name": "Rollout",
+          "value": "",
+          "basis": "example",
+          "source": null,
+          "reason": "Pending across a restart.",
+          "origin": "suggest"
+        }
+      ],
+      "dismissed": [],
+      "revision": 3,
+      "previous": 2
+    },
+    "debc8ef3-d7fe-4298-9539-6dd64e39cbaf": {
+      "id": "debc8ef3-d7fe-4298-9539-6dd64e39cbaf",
+      "title": "Send check",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a235c2-228b-7833-b1e5-5c53dd449c4f",
+        "cwd": "/work/.sessions/debc8ef3-d7fe-4298-9539-6dd64e39cbaf"
+      },
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "CT_S15_SEND Reply with exactly the word: received. Do not run commands, do not use tools, and do not edit files.",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "e594142e3746",
+          "text": "Write a check that reads exactly 'received' without adding extra words or phrases.",
+          "state": "Observed",
+          "source": {
+            "thread": "01a235c2-228b-7833-b1e5-5c53dd449c4f",
+            "turn": "01a235c2-5864-7992-9153-432ab4adf575",
+            "item": "01a235c2-5914-7db3-8d8f-c30a88a48cc4",
+            "role": "User",
+            "excerpt": "Write a check that reads exactly 'received' without adding extra words or phrases."
+          },
+          "composer_input": null,
+          "method": "AI-written draft",
+          "session": "01a235c2-228b-7833-b1e5-5c53dd449c4f",
+          "prepared_at": 1796198257496,
+          "kind": "built",
+          "inputs": "build:88dbfc82feb745296a847ff1981428f19481d8b770382aac62fd9129f88e47bc"
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null,
+      "suggestions": [
+        {
+          "name": "Verify the message format",
+          "value": "Check that the message is correctly formed with only the word 'received'",
+          "basis": "example",
+          "source": null,
+          "reason": "This ensures the correct content is sent as per the requirement.",
+          "origin": "build"
+        },
+        {
+          "name": "Test the message readability",
+          "value": "Test the message to ensure it reads properly and matches the intended format",
+          "basis": "example",
+          "source": null,
+          "reason": "This confirms that the message meets the expected format and readability standards.",
+          "origin": "build"
+        },
+        {
+          "name": "Validate the word count",
+          "value": "Validate that only one instance of the word 'received' is present",
+          "basis": "example",
+          "source": null,
+          "reason": "This confirms that the message contains only the required word and no additional words.",
+          "origin": "build"
+        },
+        {
+          "name": "Check for any special formatting",
+          "value": "Check for any special formatting that might affect word count or reading",
+          "basis": "example",
+          "source": null,
+          "reason": "This ensures that special formatting does not alter the intended message format.",
+          "origin": "build"
+        },
+        {
+          "name": "Test with a sample message",
+          "value": "Test the message against a known sample to ensure it meets all criteria",
+          "basis": "example",
+          "source": null,
+          "reason": "This confirms that the message is correctly formatted and complies with the requirements.",
+          "origin": "build"
+        }
+      ],
+      "dismissed": [],
+      "revision": 0,
+      "previous": null
+    },
+    "9f46eb1a-d850-484d-b9ab-b0e4e2bc296d": {
+      "id": "9f46eb1a-d850-484d-b9ab-b0e4e2bc296d",
+      "title": "Create clothes website",
+      "parent": null,
+      "session": null,
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "Create clothes website",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [
+        {
+          "name": "Target audience",
+          "value": "",
+          "enabled": true,
+          "origin": "suggestion",
+          "basis": null,
+          "source": null
+        },
+        {
+          "name": "Business model",
+          "value": "One-off purchases",
+          "enabled": true,
+          "origin": "suggestion",
+          "basis": "example",
+          "source": null
+        },
+        {
+          "name": "Pages in scope",
+          "value": "Home and catalogue",
+          "enabled": true,
+          "origin": "suggestion",
+          "basis": "user",
+          "source": null
+        }
+      ],
+      "prompt_fields": [
+        {
+          "name": "Location",
+          "value": "New York, USA",
+          "enabled": true,
+          "origin": "user",
+          "basis": null,
+          "source": null
+        }
+      ],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null,
+      "suggestions": [],
+      "dismissed": [
+        "payments"
+      ],
+      "revision": null,
+      "previous": null
+    }
+  },
+  "selected": "47a3edbd-04ce-418a-8ad5-ad9ee05fadf8",
+  "intelligence": false,
+  "additional_usage": false,
+  "jobs": [],
+  "backlog": [],
+  "operations": []
+}

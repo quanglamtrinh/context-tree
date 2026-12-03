@@ -1,0 +1,4 @@
+trust records before: 3, after: 3
+hooks.json sha256 before: 162316b5cdf8f991ab40be3fc1f82d3dcc374945c83266c08bbac18b53990ffc
+hooks.json sha256 after:  162316b5cdf8f991ab40be3fc1f82d3dcc374945c83266c08bbac18b53990ffc
+backup written first: project.json.schema4-backup-20261202T221806319572Z

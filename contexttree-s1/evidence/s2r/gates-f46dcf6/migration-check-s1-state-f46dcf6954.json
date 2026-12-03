@@ -1,0 +1,21 @@
+{
+ "backup": "project.json.schema4-backup-20261202T221912998641Z",
+ "backup_identical": true,
+ "schema": [
+  4,
+  5
+ ],
+ "nodes": 12,
+ "earlier_content_unchanged": true,
+ "added": [
+  "consent_version",
+  "guidance_since"
+ ],
+ "consent_before": false,
+ "consent_version_after": null,
+ "applied_states": 0,
+ "task_records": 0,
+ "saved_tasks": 6,
+ "operations": 7,
+ "provider_config_changed_lines": 1
+}

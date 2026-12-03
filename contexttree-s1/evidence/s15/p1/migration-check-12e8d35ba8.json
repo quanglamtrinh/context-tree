@@ -1,0 +1,13 @@
+{
+ "backup": "project.json.schema2-backup-20261202T060222611504Z",
+ "backup_identical": true,
+ "schema": [
+  2,
+  3
+ ],
+ "nodes": 12,
+ "receipts_kept_as_legacy": 6,
+ "fields_unchanged": true,
+ "saved_tasks": 6,
+ "operations": 7
+}

@@ -1,0 +1,65 @@
+# Final gates (S1.5) at the final code commit da19f2c59330692831f8ce7af7fb013e9c40fac1
+Run sequentially on 2026-12-01 with tests/s15/gates.sh (git archive export, tests/s1/smoke-at.sh, xvfb-run -a, disposable state), tests/s15/migration-check.sh, and tests/s1/launch-check.sh from the working copy itself (bash run.sh, disposable state .smoke-launch-check). Raw logs: evidence/s15/raw/final/ (not committed).
+
+## exits and durations
+    unit exit=0 seconds=5
+    s15 exit=0 seconds=114
+    wp6 exit=0 seconds=58
+    model-pin exit=0 seconds=43
+    s1 exit=0 seconds=214
+    full exit=0 seconds=131
+    composer exit=0 seconds=144
+    launch exit=0 seconds=11
+    migration exit=0
+    launch-working-copy exit=0
+
+## unit
+    Ran 117 tests in 3.899s
+    OK
+
+## smoke-pass lines
+    s15:
+        {"event": "smoke-pass", "mode": "--smoke-s15"}
+        {"event": "smoke-pass", "mode": "--smoke-s15-restart"}
+    wp6:
+        {"event": "smoke-pass", "mode": "--smoke-wp6"}
+    model-pin:
+        {"event": "smoke-pass", "mode": "--smoke-model-pin"}
+    s1:
+        {"event": "smoke-pass", "mode": "--smoke-s1"}
+        {"event": "smoke-pass", "mode": "--smoke-s1-restart"}
+    full:
+        {"event": "smoke-pass", "mode": "--smoke-full"}
+        {"event": "smoke-pass", "mode": "--smoke-restart"}
+    composer:
+        {"event": "smoke-pass", "mode": "--smoke-composer"}
+        {"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+
+## launch from an export of the commit
+    Launch check passed: window "ContextTree | Native Codex workspace", state /home/lam.trinh/contexttree-lab/contexttree-s1/.smoke-src-da19f2c593/.smoke-launch-check
+
+## launch from the working copy (the user's command, disposable state)
+    Launch check passed: window "ContextTree | Native Codex workspace", state /home/lam.trinh/contexttree-lab/contexttree-s1/.smoke-launch-check
+    tracked files equal HEAD da19f2c; the only untracked file was this report's draft (reports/s1-5-report.md), which run.sh does not mount.
+
+## the five sandbox results (wp6)
+    {"1_launcher_starts": {"bubblewrap_unavailable": false, "exit_code": 0, "stderr": ""}, "2_read_only_command": {"exit_code": 0, "stderr": "", "stdout": [".", ".."]}, "3_write_denied": {"exit_code": 1, "file_created": false, "mount_writable_without_sandbox": true, "stderr": "/usr/bin/sh: line 1: ct-sandbox-write-probe: Read-only file system\n"}, "event": "wp6-mechanism"}
+    {"approval_requested_unanswered": true, "attempt": 1, "commands": [], "event": "wp6-attempt", "turn": "01a23566-2165-70c2-992d-2c570d8fdfcc"}
+    {"approval_requested_unanswered": true, "attempt": 2, "commands": [], "event": "wp6-attempt", "turn": "01a23566-9d68-7030-aa58-0af3bd91377e"}
+    {"approval_requested_unanswered": false, "attempt": 3, "commands": [{"command": "/usr/bin/bash -lc 'ls -a'", "exit_code": 0, "source": "unifiedExecStartup", "status": "completed"}], "event": "wp6-attempt", "turn": "01a23566-ad39-73b2-a0f1-80670e7ad33b"}
+    {"event": "wp6-model", "model_command": {"attempt": 3, "prompts": 3, "reason": null, "verified": true}, "recorded": {"output_fetched": true, "recorded_commands": [{"command": "/usr/bin/bash -lc 'ls -a'", "exit_code": 0, "origin": "agent_session_start"}], "turn_details_lists_it": true, "verified": true}}
+
+## migration rehearsal
+    {
+     "backup": "project.json.schema2-backup-20261202T062649072003Z",
+     "backup_identical": true,
+     "schema": [
+      2,
+      3
+     ],
+     "nodes": 12,
+     "receipts_kept_as_legacy": 6,
+     "fields_unchanged": true,
+     "saved_tasks": 6,
+     "operations": 7
+    }

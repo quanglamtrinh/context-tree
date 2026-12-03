@@ -1,0 +1,18 @@
+{"choice": "trust", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Nav A", "screen": "the agent's own hook review screen"}
+{"command": "/new", "event": "tui-command", "fixture_keystrokes": true, "node": "S2 Nav A"}
+{"choice": "Use current Git worktree", "dialog": "Where should the new conversation run?", "event": "provider-dialog-answered", "fixture_keystrokes": true}
+{"confirmed": true, "copy_paused": true, "event": "nav-new-same-folder", "names": "01a23650-fce9-78d0-a28f-3e6b2f4ef271", "rebound": false}
+{"adopted": "Adopted \u00b7 CT_NAV_NEW Reply with exactly: ct_nav_new. No tools.", "event": "nav-adopt-keep-terminal", "original_kept": true, "terminal_moved": true}
+{"command": "/new", "event": "tui-command", "fixture_keystrokes": true, "node": "Adopted \u00b7 CT_NAV_NEW Reply with exactly: ct_nav_new. No tools."}
+{"choice": "Create new Git worktree", "dialog": "Where should the new conversation run?", "event": "provider-dialog-answered", "fixture_keystrokes": true}
+{"agent_refused": "git command failed", "event": "nav-new-worktree", "recorded": "completed", "stayed_on": true, "worktrees_created": 0}
+{"command": "/resume", "event": "tui-command", "fixture_keystrokes": true, "node": "Adopted \u00b7 CT_NAV_NEW Reply with exactly: ct_nav_new. No tools."}
+{"event": "provider-list-answered", "fixture_keystrokes": true, "list": "Resume a previous session", "search": "CT_NAV_A"}
+{"bound_to": "S2 Nav A", "event": "nav-resume", "names": true, "rebound": false}
+{"answer": "yes", "event": "confirmation-answered", "fixture": true, "title": "Close the terminal?"}
+{"established": true, "event": "nav-go-to-and-reopen", "reopened_by_exact_id": true}
+{"command": "/new", "event": "tui-command", "fixture_keystrokes": true, "node": "Adopted \u00b7 CT_NAV_NEW Reply with exactly: ct_nav_new. No tools."}
+{"choice": "Use current Git worktree", "dialog": "Where should the new conversation run?", "event": "provider-dialog-answered", "fixture_keystrokes": true}
+{"answer": "yes", "event": "confirmation-answered", "fixture": true, "title": "Close the terminal?"}
+{"adopted": "Adopted \u00b7 CT_NAV_THIRD Reply with exactly: ct_nav_third. No tools.", "confirmation_asked": "Close the terminal?", "duplicates": 0, "event": "nav-adopt-closing-terminal", "terminal_closed": true}
+{"event": "smoke-pass", "mode": "--smoke-s2-nav"}

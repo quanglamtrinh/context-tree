@@ -1,0 +1,36 @@
+{"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Root", "ordinal": 1, "pasted": false, "text_sha": "5955024eaad95285"}
+{"cards": 1, "event": "single-question-one-card", "intelligence": false, "jobs": 0, "node": "Root", "other_user_actions": 0}
+{"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Root", "ordinal": 2, "pasted": false, "text_sha": "869df82c4a7bdaf8"}
+{"event": "saved-for-later", "inference": false, "item": "ac5080bd-7541-4932-8f74-b76ec342229a", "nodes_created": 0, "operations": 0, "ordinal": 2}
+{"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Root", "ordinal": 3, "pasted": true, "text_sha": "8cbb71596f6b422f"}
+{"event": "user-command-turn", "exit_code": 0, "ordinal": 4, "origin": "user", "short": "ls -a"}
+{"agent_working": true, "event": "quick-capture-while-working", "fixture_input": true, "inference": false, "last_finished_turn": true, "nodes_created": 0, "operations": 0, "ordinal": 3, "origin": "node_level", "precision": "approximate"}
+{"agent_result": false, "event": "running-then-interrupted", "fixture_keystrokes": true, "lifecycle": "interrupted", "ordinal": 5, "working_seen": true}
+{"boundary_state": "completed", "detail": null, "event": "wp6-check1-fork-while-busy", "later_turn_state_at_call": "running", "outcome": "completed", "provider": "forked", "reason": null}
+{"completed_while_selected": "Busy fork", "event": "unselected-live-node-reconciled", "lifecycle": "completed", "node": "Root"}
+{"child": "01a235bb-1c64-7d31-af72-f4b4f2c5567d", "event": "fork-at-turn-3", "fixture_keystrokes": true, "inherited": 3, "marker": true, "own": 1, "own_lifecycle": "completed", "parent_unchanged": true, "receipt": "Observed"}
+{"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Second", "ordinal": 1, "pasted": false, "text_sha": "d242fea46c7818ed"}
+{"event": "unselected-live-node-reconciled", "lifecycle": "completed", "node": "Root", "selected": "Second"}
+{"event": "two-nodes-complete", "root_turns": 7, "second_turns": 1}
+{"event": "harness-unbound-session-in-folder", "fixture": true, "node": "Second", "session": "01a235bb-5dac-7530-a8bc-eb4fd8da195b", "stands_in_for": "/new + first prompt"}
+{"candidates": 1, "copy_paused": true, "event": "possible-mismatch", "rebound": false, "records_unchanged": true, "terminal_live": true}
+{"answer": "yes", "event": "confirmation-answered", "fixture": true, "title": "Close the terminal?"}
+{"bound": true, "candidate_state": "kept", "event": "mismatch-reopen"}
+{"event": "harness-unbound-session-in-folder", "fixture": true, "node": "Second", "session": "01a235bb-8d2a-73c1-a761-e4d69b7e4ebb", "stands_in_for": "/new + first prompt"}
+{"answer": "yes", "event": "confirmation-answered", "fixture": true, "title": "Close the terminal?"}
+{"adopted": "01a235bb-8d2a-73c1-a761-e4d69b7e4ebb", "event": "mismatch-adopt", "kept_candidates": 1, "original_bound": true, "placement": "sibling"}
+{"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Kill test", "ordinal": 1, "pasted": false, "text_sha": "131e301417202b20"}
+{"completed": null, "event": "owner-killed-mid-turn", "lifecycle": "unknown", "provider_status": "interrupted"}
+{"agent_texts": 42, "digest": "7ab45f4b39bd5db4", "event": "content-across-pages", "history_calls": [5, 5], "identical": true, "page_size": 10, "timeline_cards": 42, "turns": 42}
+{"bound_after_archive": true, "event": "harness-archived-unbound-session", "fixture": true, "session": "01a235bc-b687-7b63-bcae-46b30de3483a"}
+{"codes": ["source_missing", "boundary_not_found", "source_archived"], "event": "start-refusals", "fresh_child": "Fresh child \u00b7 no inherited history", "substituted": false}
+{"brief": false, "collapsed": true, "event": "checkpoint-marker", "fixture_input": true, "inference": false, "later_turns_shown": true, "ordinal": 3, "outline_group": "Checkpoint \u00b7 CT_S1 Checkpoint after the multi-line turn \u00b7 turns 1\u20133"}
+{"event": "root-timeline", "kinds": ["conversation", "conversation", "conversation", "user_command", "conversation", "conversation", "conversation"], "lifecycles": ["completed", "completed", "completed", "completed", "interrupted", "completed", "completed"]}
+{"backlog": 6, "event": "s1-built", "nodes": 10, "records": 55}
+{"event": "smoke-pass", "mode": "--smoke-s1"}
+{"backlog": 6, "event": "restart-state-identical", "nodes": 10, "phase": "crash", "records": 55}
+{"after": "provider fork returned", "event": "crash-injected", "fixture": true, "operation": "74909c92-6ae1-4ee8-b2b5-e9799e3449cc"}
+{"event": "partial-failure-reconciled", "outcome": "completed", "second_start_opened": true, "sessions_in_folder": 1}
+{"changed": ["crash test task started", "its child node"], "event": "restart-state-identical", "phase": "restart"}
+{"event": "start-after-restart", "inherited": 2, "operation": "completed", "second_start_opened_same_node": true}
+{"event": "smoke-pass", "mode": "--smoke-s1-restart"}

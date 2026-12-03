@@ -1,0 +1,31 @@
+{"event": "s2-without-signals", "recorded_from_history": "completed", "signals": 0, "status": "not_installed"}
+{"event": "s2-installed", "listed": 3, "status": "waiting", "untrusted": true}
+{"choice": "decline", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+{"event": "s2-declined", "recorded_from_history": "completed", "reporter_runs": 0, "status": "waiting"}
+{"choice": "trust", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+{"capability": {"command_items": true, "historical_fork": true, "lifecycle_signals": true, "turn_listing": true}, "event": "s2-trusted", "status": "active", "trust_records": 3}
+{"applied": "full", "context_after_user_message": true, "event": "s2-bound-from-signal", "hook_rounds": 3, "identity": "established", "seconds": 2.2, "tick_rounds": 0, "user_message_unchanged": true}
+{"event": "s2-schedule", "first": "full", "off": "none", "on_again": "full", "second": "reminder"}
+{"command": "/compact", "event": "tui-command", "fixture_keystrokes": true, "node": "S2 Discovery"}
+{"after_compaction": "full", "before": "reminder", "context_after_user_message": true, "event": "s2-compaction", "first_mark": "history", "history_turn": "01a23649-246e-7f03-aed0-5e4466928024", "marks": ["history", "signal"]}
+{"busy_lifecycle": "completed", "during": "reminder", "event": "s2-setting-during-turn", "next": "none", "unchanged": true}
+{"added": "full", "attempt": 1, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "uirements.\n  context: Someone needs to know the log format so the developers can apply it correctly."}
+{"added": "full", "attempt": 2, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "ormat.\n  context: To ensure that the log format is correctly applied across all systems in the team."}
+{"added": "full", "attempt": 3, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "is consistent and correct\n  context: Someone would need to know that the log format is set correctly"}
+{"added": "full", "attempt": 4, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "e system is operating as intended.\n  context: Someone needs to know about the log format to proceed."}
+{"added": "full", "attempt": 5, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "system\n  context: The log format should match the expected format for the system to operate properly"}
+{"added": "full", "attempt": 6, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "to ensure everything is in order\n- context: Someone might need to know the log format for future use"}
+{"added": "full", "attempt": 7, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "If there is a message that needs to be verified or corrected, it would be better handled separately."}
+{"added": "full", "attempt": 8, "cards": 0, "evaluated": "none", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "eck the log format\n\nThis is a separate task to ensure the logs are formatted correctly for analysis."}
+{"added": "full", "attempt": 9, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": " clarity in logging for all modules\n  context: Someone would need to know to pick up this task later"}
+{"added": "full", "attempt": 10, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "l systems.\n  context: The log format should be consistent across all modules to avoid discrepancies."}
+{"attempts": 10, "event": "s2-real-cards", "note": "Fewer than two valid answers in ten attempts; the rest of check 11 relies on the unit tests.", "valid_answers": 0}
+{"added": "none", "cards": 0, "child_answer_has_block": true, "event": "s2-child-off", "inherited_instruction": true}
+{"event": "s2-jobs", "job": "Suggest fields", "outcome": "accepted", "reporter_runs": 0}
+{"event": "s2-jobs", "job": "Build prompt", "outcome": "accepted", "reporter_runs": 0}
+{"event": "s2-failing-reporter", "fork": true, "save_for_later": true, "timeline": true, "timings": {"fails": {"lifecycle": "completed", "seconds": 3.7}, "times_out": {"lifecycle": "completed", "seconds": 12.9}}}
+{"event": "smoke-pass", "mode": "--smoke-s2"}
+{"duplicates": 0, "event": "s2-restart", "restart": 1, "review_again": false, "signal_after_restart": true, "status": "active", "suggestions": 0, "trust_records_kept": true}
+{"event": "smoke-pass", "mode": "--smoke-s2-restart"}
+{"duplicates": 0, "event": "s2-restart", "restart": 2, "review_again": false, "signal_after_restart": true, "status": "active", "suggestions": 0, "trust_records_kept": true}
+{"event": "smoke-pass", "mode": "--smoke-s2-restart"}

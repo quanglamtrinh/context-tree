@@ -1,0 +1,205 @@
+{
+  "schema": 4,
+  "name": "Disposable expiry lab",
+  "fields": [],
+  "nodes": {
+    "a4539f8a-1706-40e6-a261-6adbe118fe7c": {
+      "id": "a4539f8a-1706-40e6-a261-6adbe118fe7c",
+      "title": "S2 Parent",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a23840-afbe-73a2-991a-80aad7310232",
+        "cwd": "/work/.sessions/a4539f8a-1706-40e6-a261-6adbe118fe7c"
+      },
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "Plan the launch of a small clothes website.",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "050adf7729a6",
+          "text": "S2 Parent\n\nPlan the launch of a small clothes website.\n\nBackground from earlier work:\n- Update from \u201cS2 Update child\u201d: CT_UPDATE_1 The log format is settled: JSON lines.",
+          "state": "Observed",
+          "source": {
+            "thread": "01a23840-afbe-73a2-991a-80aad7310232",
+            "turn": "01a23841-35bb-7043-8b4c-3aecc79af957",
+            "item": "01a23841-366e-7a43-af74-293d2cf9f752",
+            "role": "User",
+            "excerpt": "S2 Parent\n\nPlan the launch of a small clothes website.\n\nBackground from earlier work:\n- Update from \u201cS2 Update child\u201d: CT_UPDATE_1 The log format is settled: JSON lines."
+          },
+          "composer_input": null,
+          "method": "Assembled without AI",
+          "session": "01a23840-afbe-73a2-991a-80aad7310232",
+          "prepared_at": 1796240126167,
+          "kind": "assembled",
+          "inputs": "assemble:1009f29e872a2aff236b3e0cd6534ef830c37c513a1b2b9b1d1f1dd1cfceefe3"
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null,
+      "suggestions": [],
+      "dismissed": [],
+      "revision": 0,
+      "previous": null,
+      "discovery": false,
+      "discovery_epoch": 0,
+      "update_context": [
+        "26e5e038-dd91-4348-a878-4a62ed890743"
+      ],
+      "job_running": null,
+      "interrupted": null
+    },
+    "3864abf1-ba96-4621-93ee-69a1e497d291": {
+      "id": "3864abf1-ba96-4621-93ee-69a1e497d291",
+      "title": "S2 Update child",
+      "parent": "a4539f8a-1706-40e6-a261-6adbe118fe7c",
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a23841-1705-7f72-aedf-b3951f3c324d",
+        "cwd": "/work/.sessions/3864abf1-ba96-4621-93ee-69a1e497d291"
+      },
+      "origin": {
+        "kind": "fork",
+        "source_node": "a4539f8a-1706-40e6-a261-6adbe118fe7c",
+        "boundary": {
+          "session": "codex:native:01a23840-afbe-73a2-991a-80aad7310232",
+          "anchor": "01a23840-b7ab-7c92-b0dc-c44e36f3fcfe",
+          "ordinal": 1,
+          "precision": "exact"
+        },
+        "basis": "A fork keeps the source's turn anchors up to the stored boundary (verified on the pinned runtime).",
+        "item": null
+      },
+      "archived": false,
+      "task": "S2 Update child\n\nEarlier messages in this conversation are inherited from \"S2 Parent\" up to the split point (turn 1). Work only on this task here.",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "74dcbd4194cb",
+          "text": "S2 Update child\n\nEarlier messages in this conversation are inherited from \"S2 Parent\" up to the split point (turn 1). Work only on this task here.",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": null,
+          "method": "Assembled without AI",
+          "session": "01a23841-1705-7f72-aedf-b3951f3c324d",
+          "prepared_at": 1796240119730,
+          "kind": "assembled",
+          "inputs": "assemble:d9facfdc338bf819a1f2467c8b626d6e302aad2bb00bc8d4995ff4172b7e2b95"
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": {
+        "case": "fork",
+        "version": "74dcbd4194cb",
+        "dismissed": false
+      },
+      "suggestions": [],
+      "dismissed": [],
+      "revision": 0,
+      "previous": null,
+      "discovery": false,
+      "discovery_epoch": 0,
+      "update_context": [],
+      "job_running": null,
+      "interrupted": null
+    }
+  },
+  "selected": "a4539f8a-1706-40e6-a261-6adbe118fe7c",
+  "intelligence": false,
+  "additional_usage": false,
+  "jobs": [],
+  "backlog": [],
+  "operations": [
+    {
+      "id": "b81b7207-9503-4aef-a1de-3407794da98d",
+      "kind": "fork",
+      "source_node": "a4539f8a-1706-40e6-a261-6adbe118fe7c",
+      "source_session": "codex:native:01a23840-afbe-73a2-991a-80aad7310232",
+      "boundary": {
+        "session": "codex:native:01a23840-afbe-73a2-991a-80aad7310232",
+        "anchor": "01a23840-b7ab-7c92-b0dc-c44e36f3fcfe",
+        "ordinal": 1,
+        "precision": "exact"
+      },
+      "child": "3864abf1-ba96-4621-93ee-69a1e497d291",
+      "cwd": "/work/.sessions/3864abf1-ba96-4621-93ee-69a1e497d291",
+      "title": "S2 Update child",
+      "description": "",
+      "item": null,
+      "created": "2026-12-02T19:35:19+00:00",
+      "state": "completed",
+      "session": "01a23841-1705-7f72-aedf-b3951f3c324d",
+      "reason": null,
+      "detail": null,
+      "candidates": [],
+      "suggestion": null
+    }
+  ],
+  "discovery_consent": false,
+  "applied": [],
+  "task_suggestions": [],
+  "compactions": [],
+  "updates": [
+    {
+      "id": "26e5e038-dd91-4348-a878-4a62ed890743",
+      "child": "3864abf1-ba96-4621-93ee-69a1e497d291",
+      "parent": "a4539f8a-1706-40e6-a261-6adbe118fe7c",
+      "text": "CT_UPDATE_1 The log format is settled: JSON lines.",
+      "references": [],
+      "created": "2026-12-02T19:35:20+00:00",
+      "replaces": null,
+      "superseded_by": "95f35ccb-e705-4d17-a5bd-e31e005039cc",
+      "superseded_at": "2026-12-02T19:35:39+00:00",
+      "sent_in": [
+        "050adf7729a6"
+      ],
+      "marker_anchor": "01a23840-b7ab-7c92-b0dc-c44e36f3fcfe",
+      "sent_before_superseded": true
+    },
+    {
+      "id": "95f35ccb-e705-4d17-a5bd-e31e005039cc",
+      "child": "3864abf1-ba96-4621-93ee-69a1e497d291",
+      "parent": "a4539f8a-1706-40e6-a261-6adbe118fe7c",
+      "text": "CT_UPDATE_2 Correction: JSON lines with ISO timestamps.",
+      "references": [],
+      "created": "2026-12-02T19:35:39+00:00",
+      "replaces": "26e5e038-dd91-4348-a878-4a62ed890743",
+      "superseded_by": null,
+      "superseded_at": null,
+      "sent_in": [],
+      "marker_anchor": "01a23840-b7ab-7c92-b0dc-c44e36f3fcfe",
+      "sent_before_superseded": false
+    }
+  ]
+}

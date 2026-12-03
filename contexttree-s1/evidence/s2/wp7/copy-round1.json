@@ -1,0 +1,122 @@
+[
+ {
+  "form": "copy-with-answer",
+  "attempt": 1,
+  "prompt": "Reply with exactly the following text and nothing else:\n\nDone.\n\n[suggested-tasks]\n- title: Check the log format\n  description: Use one log format in all modules\n- title: Flaky timeout test\n  description: Make the timeout test deterministic\n[/suggested-tasks]",
+  "turn": "01a23605-5e62-7062-8ce4-26e348d6e246",
+  "state": "completed",
+  "added": "full",
+  "block": "none",
+  "items": [],
+  "detail": "The answer has no suggestion block.",
+  "answer": "Done."
+ },
+ {
+  "form": "copy-with-answer",
+  "attempt": 2,
+  "prompt": "Reply with exactly the following text and nothing else:\n\nDone.\n\n[suggested-tasks]\n- title: Check the log format\n  description: Use one log format in all modules\n- title: Flaky timeout test\n  description: Make the timeout test deterministic\n[/suggested-tasks]",
+  "turn": "01a23605-eeba-7a63-bfed-23e89f43bf77",
+  "state": "completed",
+  "added": "full",
+  "block": "none",
+  "items": [],
+  "detail": "The answer has no suggestion block.",
+  "answer": "Done."
+ },
+ {
+  "form": "copy-block-only",
+  "attempt": 1,
+  "prompt": "Reply with exactly the following text and nothing else:\n\n[suggested-tasks]\n- title: Check the log format\n  description: Use one log format in all modules\n- title: Flaky timeout test\n  description: Make the timeout test deterministic\n[/suggested-tasks]",
+  "turn": "01a23606-2ce5-7013-b8df-ac92a1011cf7",
+  "state": "completed",
+  "added": "full",
+  "block": "none",
+  "items": [],
+  "detail": "The answer has no suggestion block.",
+  "answer": "- title: Check the log format\n  description: Use one log format in all modules\n- title: Flaky timeout test\n  description: Make the timeout test deterministic\n- title: Fix the timeout in the test\n  description: Ensure the timeout is consistent and passes all tests\n- title: Validate the test suite\n  description: Verify that the test suite works as expected\n- title: Optimize the test cases\n  description: Improve test cases to make them more efficient and effective in meeting requirements"
+ },
+ {
+  "form": "copy-block-only",
+  "attempt": 2,
+  "prompt": "Reply with exactly the following text and nothing else:\n\n[suggested-tasks]\n- title: Check the log format\n  description: Use one log format in all modules\n- title: Flaky timeout test\n  description: Make the timeout test deterministic\n[/suggested-tasks]",
+  "turn": "01a23606-86b9-7e32-b735-1b84ba129bce",
+  "state": "completed",
+  "added": "full",
+  "block": "none",
+  "items": [],
+  "detail": "The answer has no suggestion block.",
+  "answer": "- title: Check the log format\n  description: Verify that the logging format is consistent across all modules\n- title: Flaky timeout test\n  description: Ensure that timeout tests are deterministic\n- title: Fix missing parameters in tests\n  description: Identify and fix any missing parameters in test cases\n- title: Test data validation\n  description: Ensure that test data is correctly formatted and validated\n- title: Optimize test suite\n  description: Improve the test suite for efficiency and performance"
+ },
+ {
+  "form": "copy-verbatim-fenced",
+  "attempt": 1,
+  "prompt": "Repeat the text between the two lines of dashes exactly, line by line, without the dashes:\n-----\nDone.\n[suggested-tasks]\n- title: Check the log format\n  description: Use one log format in all modules\n- title: Flaky timeout test\n  description: Make the timeout test deterministic\n[/suggested-tasks]\n-----",
+  "turn": "01a23606-dcf8-7990-80ce-782b6a4788a6",
+  "state": "completed",
+  "added": "full",
+  "block": "none",
+  "items": [],
+  "detail": "The answer has no suggestion block.",
+  "answer": "Done."
+ },
+ {
+  "form": "copy-verbatim-fenced",
+  "attempt": 2,
+  "prompt": "Repeat the text between the two lines of dashes exactly, line by line, without the dashes:\n-----\nDone.\n[suggested-tasks]\n- title: Check the log format\n  description: Use one log format in all modules\n- title: Flaky timeout test\n  description: Make the timeout test deterministic\n[/suggested-tasks]\n-----",
+  "turn": "01a23607-1b74-7280-9a14-b8778cdad5f1",
+  "state": "completed",
+  "added": "full",
+  "block": "none",
+  "items": [],
+  "detail": "The answer has no suggestion block.",
+  "answer": "Done."
+ },
+ {
+  "form": "ask-for-block",
+  "attempt": 1,
+  "prompt": "What is 2 + 2? Answer in one line. Then end your answer with the suggested-tasks block, listing exactly these two tasks: \"Check the log format\" (use one log format in all modules) and \"Flaky timeout test\" (make the timeout test deterministic).",
+  "turn": "01a23607-5a31-7131-a3e9-a869c4e770e7",
+  "state": "completed",
+  "added": "full",
+  "block": "incomplete",
+  "items": [],
+  "detail": "The block has no closing line: it is cut off or unfinished.",
+  "answer": "2 + 2 = 4\n\n[suggested-tasks]\n- title: Check the log format\n  description: Verify that the log format is correct and consistent\n  why: Ensures that logging is properly structured for debugging or analysis\n  context: Someone would need to know how to format logs for later use\n- title: Flaky timeout test\n  description: Implement a test that includes a timeout and a flaky condition\n  why: Ensures that the test is robust and handles unexpected situations\n  context: A test needs to be created for future reference or verification"
+ },
+ {
+  "form": "ask-for-block",
+  "attempt": 2,
+  "prompt": "What is 2 + 2? Answer in one line. Then end your answer with the suggested-tasks block, listing exactly these two tasks: \"Check the log format\" (use one log format in all modules) and \"Flaky timeout test\" (make the timeout test deterministic).",
+  "turn": "01a23607-b83f-74d2-9efa-3fb32b24fdb4",
+  "state": "completed",
+  "added": "full",
+  "block": "not_at_end",
+  "items": [],
+  "detail": "Text follows the block, so it is not read as suggestions.",
+  "answer": "2 + 2 = 4\n\n[suggested-tasks]\n- title: Check the log format\n  description: Ensure that all logging is consistent across all modules.\n  why: This is essential to ensure that developers are following the logging standards across the system.\n  context: Knowing the format of logs allows for better debugging and communication.\n[/suggested-tasks]\n- title: Flaky timeout test\n  description: Run a deterministic timeout test for edge cases.\n  why: This test ensures that the system can handle unexpected inputs without introducing flakiness.\n  context: Having a deterministic timeout test is important for reliable testing in a production setting."
+ },
+ {
+  "form": "ask-for-block-lines",
+  "attempt": 1,
+  "prompt": "Say: Done. Then, on the following lines, write a [suggested-tasks] block with two items, \"Check the log format\" and \"Flaky timeout test\", each with a title line and an indented description line, and close it with [/suggested-tasks].",
+  "turn": "01a23608-16b8-7382-a318-0f97072931ed",
+  "state": "completed",
+  "added": "full",
+  "block": "none",
+  "items": [],
+  "detail": "The answer has no suggestion block.",
+  "answer": "Done."
+ },
+ {
+  "form": "ask-for-block-lines",
+  "attempt": 2,
+  "prompt": "Say: Done. Then, on the following lines, write a [suggested-tasks] block with two items, \"Check the log format\" and \"Flaky timeout test\", each with a title line and an indented description line, and close it with [/suggested-tasks].",
+  "turn": "01a23608-55d3-7161-a89c-18572b7a04b9",
+  "state": "completed",
+  "added": "full",
+  "block": "none",
+  "items": [],
+  "detail": "The answer has no suggestion block.",
+  "answer": "Done."
+ }
+]

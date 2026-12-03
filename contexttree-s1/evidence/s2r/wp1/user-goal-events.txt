@@ -1,0 +1,2 @@
+{"event": "conversation", "label": "user-goal-1", "stopped": "turn limit", "seconds": 217.2, "turns_while_open": 8, "turns_after_close": 0, "self_started_turns": 8, "model_created_goal": false, "tool_calls": 1, "refused_tool_calls": 0, "unparsed_tool_calls": 0}
+{"event": "probe-done", "mode": "user-goal"}

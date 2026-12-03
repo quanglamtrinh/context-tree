@@ -1,0 +1,451 @@
+{
+ "results": {
+  "install_changed": [
+   true,
+   false
+  ],
+  "listing_with_hooks_off": [],
+  "listing_in_hook_listing_process": [
+   {
+    "event": "sessionStart",
+    "command": "/usr/bin/python3 -I -S -B /ct/reporter.py session-started || true",
+    "trust": "untrusted",
+    "enabled": true,
+    "hash": "sha256:8758c4940ae8"
+   },
+   {
+    "event": "userPromptSubmit",
+    "command": "/usr/bin/python3 -I -S -B /ct/reporter.py prompt-submitted || true",
+    "trust": "untrusted",
+    "enabled": true,
+    "hash": "sha256:0dbecba9a26a"
+   },
+   {
+    "event": "stop",
+    "command": "/usr/bin/python3 -I -S -B /ct/reporter.py turn-stopped || true",
+    "trust": "untrusted",
+    "enabled": true,
+    "hash": "sha256:8bc716d8f838"
+   }
+  ],
+  "status_after_install": "waiting",
+  "review_screen": [
+   "Hooks need review",
+   "3 hooks are new or changed.",
+   "Hooks can run outside the sandbox after you trust them.",
+   "› 1. Review hooks",
+   "2. Trust all and continue",
+   "3. Continue without trusting (hooks won't run)",
+   "enter confirm · esc skip"
+  ],
+  "declined": {
+   "signals": 0,
+   "session": "01a235e8-96cd-7e13-a08f-2f4fe8cb6ea8",
+   "listing": [
+    {
+     "event": "sessionStart",
+     "command": "/usr/bin/python3 -I -S -B /ct/reporter.py session-started || true",
+     "trust": "untrusted",
+     "enabled": true,
+     "hash": "sha256:8758c4940ae8"
+    },
+    {
+     "event": "userPromptSubmit",
+     "command": "/usr/bin/python3 -I -S -B /ct/reporter.py prompt-submitted || true",
+     "trust": "untrusted",
+     "enabled": true,
+     "hash": "sha256:0dbecba9a26a"
+    },
+    {
+     "event": "stop",
+     "command": "/usr/bin/python3 -I -S -B /ct/reporter.py turn-stopped || true",
+     "trust": "untrusted",
+     "enabled": true,
+     "hash": "sha256:8bc716d8f838"
+    }
+   ]
+  },
+  "review_again_after_decline": {
+   "resume-after-decline": true,
+   "new-after-decline": true
+  },
+  "trusted_through": "the review screen at the start of a new conversation",
+  "listing_after_trust": [
+   {
+    "event": "sessionStart",
+    "command": "/usr/bin/python3 -I -S -B /ct/reporter.py session-started || true",
+    "trust": "trusted",
+    "enabled": true,
+    "hash": "sha256:8758c4940ae8"
+   },
+   {
+    "event": "userPromptSubmit",
+    "command": "/usr/bin/python3 -I -S -B /ct/reporter.py prompt-submitted || true",
+    "trust": "trusted",
+    "enabled": true,
+    "hash": "sha256:0dbecba9a26a"
+   },
+   {
+    "event": "stop",
+    "command": "/usr/bin/python3 -I -S -B /ct/reporter.py turn-stopped || true",
+    "trust": "trusted",
+    "enabled": true,
+    "hash": "sha256:8bc716d8f838"
+   }
+  ],
+  "status_after_trust": "active",
+  "trust_records_written_by_provider": [
+   "[hooks.state]",
+   "[hooks.state.\"/profile/codex/hooks.json:session_start:0:0\"]",
+   "[hooks.state.\"/profile/codex/hooks.json:user_prompt_submit:0:0\"]",
+   "[hooks.state.\"/profile/codex/hooks.json:stop:0:0\"]"
+  ],
+  "review_after_trust": false,
+  "signals_after_trust": [
+   {
+    "kind": "session_started",
+    "terminal": "c464df7f-1002-44b0-8418-2daa07812d31",
+    "session": "01a235e8-96cd-7e13-a08f-2f4fe8cb6ea8",
+    "turn": null,
+    "start": "resumed",
+    "applied": null
+   },
+   {
+    "kind": "prompt_submitted",
+    "terminal": "c464df7f-1002-44b0-8418-2daa07812d31",
+    "session": "01a235e8-96cd-7e13-a08f-2f4fe8cb6ea8",
+    "turn": "01a235e9-6a8e-7831-8113-b9735f958deb",
+    "start": null,
+    "applied": {
+     "applied": false,
+     "added": "none",
+     "version": null,
+     "epoch": null,
+     "policy": 1,
+     "reason": "off"
+    }
+   },
+   {
+    "kind": "turn_stopped",
+    "terminal": "c464df7f-1002-44b0-8418-2daa07812d31",
+    "session": "01a235e8-96cd-7e13-a08f-2f4fe8cb6ea8",
+    "turn": "01a235e9-6a8e-7831-8113-b9735f958deb",
+    "start": null,
+    "applied": null
+   }
+  ],
+  "hook_turn_equals_history_turn": true,
+  "prompt_text_in_signals": false,
+  "context_after_user_message": [
+   [
+    "user",
+    "Reply with exactly: with-context"
+   ],
+   [
+    "developer",
+    "CT-PROBE full discovery text."
+   ],
+   [
+    "assistant",
+    "CT-PROBE full discovery text."
+   ]
+  ],
+  "applied_signal": [
+   {
+    "applied": true,
+    "added": "full",
+    "version": "probe-1",
+    "epoch": 1,
+    "policy": 1,
+    "reason": null
+   }
+  ],
+  "trust_records_kept_by_config_updates": true,
+  "review_after_config_update": false,
+  "review_after_script_content_change": false,
+  "env_probe": [
+   {
+    "kind": "session-started",
+    "launch_value_seen": true,
+    "variable_names": [
+     "CODEX_HOME",
+     "CT_PROBE_MARK",
+     "HOME",
+     "LANG",
+     "PATH",
+     "PWD",
+     "SHELL",
+     "SHLVL",
+     "TERM",
+     "XDG_CONFIG_HOME",
+     "_"
+    ]
+   },
+   {
+    "kind": "prompt-submitted",
+    "launch_value_seen": true,
+    "variable_names": [
+     "CODEX_HOME",
+     "CT_PROBE_MARK",
+     "HOME",
+     "LANG",
+     "PATH",
+     "PWD",
+     "SHELL",
+     "SHLVL",
+     "TERM",
+     "XDG_CONFIG_HOME",
+     "_"
+    ]
+   },
+   {
+    "kind": "turn-stopped",
+    "launch_value_seen": true,
+    "variable_names": [
+     "CODEX_HOME",
+     "CT_PROBE_MARK",
+     "HOME",
+     "LANG",
+     "PATH",
+     "PWD",
+     "SHELL",
+     "SHLVL",
+     "TERM",
+     "XDG_CONFIG_HOME",
+     "_"
+    ]
+   }
+  ],
+  "reporter_failure_and_timeout": {
+   "normal": {
+    "seconds": 3.3,
+    "status": "completed"
+   },
+   "times_out": {
+    "seconds": 12.7,
+    "status": "completed"
+   },
+   "fails": {
+    "seconds": 3.4,
+    "status": "completed"
+   }
+  },
+  "app_server_sessions": {
+   "hooks_off": {
+    "turn_status": "interrupted",
+    "approval_requested_unanswered": true,
+    "new_signals": 0
+   },
+   "hooks_on_without_mounts": {
+    "turn_status": "completed",
+    "approval_requested_unanswered": false,
+    "new_signals": 0
+   }
+  },
+  "drafting_job": {
+   "output_tokens": 157,
+   "new_signals": 0
+  }
+ },
+ "transcript": [
+  {
+   "event": "installed",
+   "exactly_ours": true,
+   "hooks_off_process": 0,
+   "listing_process": 3,
+   "status": "waiting"
+  },
+  {
+   "event": "review-screen",
+   "screen": [
+    "Hooks need review",
+    "3 hooks are new or changed.",
+    "Hooks can run outside the sandbox after you trust them.",
+    "› 1. Review hooks",
+    "2. Trust all and continue",
+    "3. Continue without trusting (hooks won't run)",
+    "enter confirm · esc skip"
+   ]
+  },
+  {
+   "event": "declined",
+   "signals": 0
+  },
+  {
+   "event": "restart-after-decline",
+   "review_again": {
+    "resume-after-decline": true,
+    "new-after-decline": true
+   }
+  },
+  {
+   "event": "trusted",
+   "status": "active",
+   "records": 4,
+   "through": "the review screen at the start of a new conversation"
+  },
+  {
+   "event": "signals",
+   "kinds": [
+    "session_started",
+    "prompt_submitted",
+    "turn_stopped"
+   ],
+   "turn_match": true,
+   "prompt_text_in_signals": false
+  },
+  {
+   "event": "context-added",
+   "following": [
+    [
+     "user",
+     "Reply with exactly: with-context"
+    ],
+    [
+     "developer",
+     "CT-PROBE full discovery text."
+    ],
+    [
+     "assistant",
+     "CT-PROBE full discovery text."
+    ]
+   ],
+   "applied": [
+    {
+     "applied": true,
+     "added": "full",
+     "version": "probe-1",
+     "epoch": 1,
+     "policy": 1,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "event": "after-config-update",
+   "review": false,
+   "trust_records_kept": true
+  },
+  {
+   "event": "content-and-environment",
+   "review": false,
+   "env": [
+    {
+     "kind": "session-started",
+     "launch_value_seen": true,
+     "variable_names": [
+      "CODEX_HOME",
+      "CT_PROBE_MARK",
+      "HOME",
+      "LANG",
+      "PATH",
+      "PWD",
+      "SHELL",
+      "SHLVL",
+      "TERM",
+      "XDG_CONFIG_HOME",
+      "_"
+     ]
+    },
+    {
+     "kind": "prompt-submitted",
+     "launch_value_seen": true,
+     "variable_names": [
+      "CODEX_HOME",
+      "CT_PROBE_MARK",
+      "HOME",
+      "LANG",
+      "PATH",
+      "PWD",
+      "SHELL",
+      "SHLVL",
+      "TERM",
+      "XDG_CONFIG_HOME",
+      "_"
+     ]
+    },
+    {
+     "kind": "turn-stopped",
+     "launch_value_seen": true,
+     "variable_names": [
+      "CODEX_HOME",
+      "CT_PROBE_MARK",
+      "HOME",
+      "LANG",
+      "PATH",
+      "PWD",
+      "SHELL",
+      "SHLVL",
+      "TERM",
+      "XDG_CONFIG_HOME",
+      "_"
+     ]
+    }
+   ]
+  },
+  {
+   "event": "failure-and-timeout",
+   "timings": {
+    "normal": {
+     "seconds": 3.3,
+     "status": "completed"
+    },
+    "times_out": {
+     "seconds": 12.7,
+     "status": "completed"
+    },
+    "fails": {
+     "seconds": 3.4,
+     "status": "completed"
+    }
+   }
+  },
+  {
+   "event": "app-server",
+   "hooks_off": {
+    "turn_status": "interrupted",
+    "approval_requested_unanswered": true,
+    "new_signals": 0
+   },
+   "hooks_on_without_mounts": {
+    "turn_status": "completed",
+    "approval_requested_unanswered": false,
+    "new_signals": 0
+   }
+  },
+  {
+   "event": "drafting-job",
+   "output_tokens": 157,
+   "new_signals": 0
+  },
+  {
+   "event": "probe-done",
+   "results": [
+    "app_server_sessions",
+    "applied_signal",
+    "context_after_user_message",
+    "declined",
+    "drafting_job",
+    "env_probe",
+    "hook_turn_equals_history_turn",
+    "install_changed",
+    "listing_after_trust",
+    "listing_in_hook_listing_process",
+    "listing_with_hooks_off",
+    "prompt_text_in_signals",
+    "reporter_failure_and_timeout",
+    "review_after_config_update",
+    "review_after_script_content_change",
+    "review_after_trust",
+    "review_again_after_decline",
+    "review_screen",
+    "signals_after_trust",
+    "status_after_install",
+    "status_after_trust",
+    "trust_records_kept_by_config_updates",
+    "trust_records_written_by_provider",
+    "trusted_through"
+   ]
+  }
+ ]
+}

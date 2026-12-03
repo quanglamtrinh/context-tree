@@ -1,0 +1,8 @@
+{"event": "composer-real-outcome", "message": "5 suggestion(s) for Chess website are shown below the fields. None is used until you add it.", "outcome": "accepted", "step": "fresh-suggest-fields"}
+{"event": "composer-real-outcome", "message": "Prompt built for Chess website: an AI-written draft. Review it before you copy it. 5 suggestion(s) were added below the fields; none is applied until you add it.", "outcome": "accepted", "step": "fresh-build-prompt"}
+{"event": "fresh-jobs-leave-nothing", "fields_added": 0, "native_sessions": 0, "private_sessions": 0}
+{"assistant_item": "msg_7Qyec6JNvH3MPT3ocw9a7JZNa7bm6dUB", "event": "native-typed-turn", "node": "Chess website", "prepared": false, "thread": "01a23831-8463-7a22-806d-e0099d99622f", "turn": "01a23831-8b14-7641-8294-63efe0ab01ec", "user_item": "01a23831-8ca1-7b20-a3fc-e2d3503ca424"}
+{"classified": "accepted", "event": "retained-composer-fork", "hidden_from_list": true, "mechanism": "fork", "native_unchanged": true, "output_tokens": 150, "reused": true}
+{"event": "smoke-pass", "mode": "--smoke-composer"}
+{"event": "composer-restart", "native_unchanged": true, "same_archived_fork": true}
+{"event": "smoke-pass", "mode": "--smoke-composer-restart"}

@@ -1,0 +1,921 @@
+{
+  "schema": 2,
+  "name": "Disposable expiry lab",
+  "fields": [],
+  "nodes": {
+    "43d3bc4f-daef-489d-a55b-9f15bb0ce209": {
+      "id": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "title": "Root",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a2351c-954b-7f72-bacd-697ee52999bd",
+        "cwd": "/work/.sessions/43d3bc4f-daef-489d-a55b-9f15bb0ce209"
+      },
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [
+        {
+          "id": "b3e7fff6-cded-4492-8366-34d7520461e2",
+          "title": "CT_S1 Checkpoint after the multi-line turn",
+          "summary": "",
+          "source": {
+            "thread": "01a2351c-954b-7f72-bacd-697ee52999bd",
+            "turn": "01a2351d-1b48-7923-9c43-aafddd728f30",
+            "item": "msg_5uqLUhzKjXvQj57PwniM9sEU1FRwd0fV",
+            "role": "Assistant",
+            "excerpt": "three."
+          },
+          "findings": "",
+          "decisions": "",
+          "requirements": "",
+          "outstanding": "",
+          "artifact_ids": [],
+          "review": "Draft",
+          "origin": "Timeline marker"
+        }
+      ],
+      "artifacts": [],
+      "receipts": [],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null
+    },
+    "8f77e8a6-4a6a-4250-a0fd-5e471695767a": {
+      "id": "8f77e8a6-4a6a-4250-a0fd-5e471695767a",
+      "title": "Busy fork",
+      "parent": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a2351d-48a4-7633-b827-bf8eb63c8116",
+        "cwd": "/work/.sessions/8f77e8a6-4a6a-4250-a0fd-5e471695767a"
+      },
+      "origin": {
+        "kind": "fork",
+        "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+        "boundary": {
+          "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+          "anchor": "01a2351c-9aa0-7f23-b7c4-e9e15eddef01",
+          "ordinal": 1,
+          "precision": "exact"
+        },
+        "basis": "A fork keeps the source's turn anchors up to the stored boundary (verified on the pinned runtime).",
+        "item": null
+      },
+      "archived": false,
+      "task": "Busy fork\n\nForked while a later turn was running.\n\nEarlier messages in this conversation are inherited from \"Root\" up to the split point (turn 1). Work only on this task here.",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "9ad8c2af224a",
+          "text": "Busy fork\n\nForked while a later turn was running.\n\nEarlier messages in this conversation are inherited from \"Root\" up to the split point (turn 1). Work only on this task here.\n\nContextTree prompt: 9ad8c2af224a",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": "463ae4793d8a8408c69fc4b2d0e6bd20fabd25c41a03092548105208e8d43dbd",
+          "method": "Manual",
+          "session": "01a2351d-48a4-7633-b827-bf8eb63c8116",
+          "prepared_at": 1796187441560
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": {
+        "case": "fork",
+        "version": "9ad8c2af224a",
+        "dismissed": false
+      }
+    },
+    "d517c8df-f0fa-47d5-8ea3-a0607282399d": {
+      "id": "d517c8df-f0fa-47d5-8ea3-a0607282399d",
+      "title": "Alternative",
+      "parent": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a2351d-791a-7ea2-9bb8-2ed333563414",
+        "cwd": "/work/.sessions/d517c8df-f0fa-47d5-8ea3-a0607282399d"
+      },
+      "origin": {
+        "kind": "fork",
+        "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+        "boundary": {
+          "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+          "anchor": "01a2351d-1b48-7923-9c43-aafddd728f30",
+          "ordinal": 3,
+          "precision": "exact"
+        },
+        "basis": "A fork keeps the source's turn anchors up to the stored boundary (verified on the pinned runtime).",
+        "item": null
+      },
+      "archived": false,
+      "task": "Alternative\n\nExplore the three-line message separately.\n\nEarlier messages in this conversation are inherited from \"Root\" up to the split point (turn 3). Work only on this task here.",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "a8198c1aaed4",
+          "text": "Alternative\n\nExplore the three-line message separately.\n\nEarlier messages in this conversation are inherited from \"Root\" up to the split point (turn 3). Work only on this task here.\n\nContextTree prompt: a8198c1aaed4",
+          "state": "Observed",
+          "source": {
+            "thread": "01a2351d-791a-7ea2-9bb8-2ed333563414",
+            "turn": "01a2351d-872a-7563-b0ab-35a9651e70d6",
+            "item": "01a2351d-8814-7dd2-b019-a5ee99eb5a6d",
+            "role": "User",
+            "excerpt": "Alternative\n\nExplore the three-line message separately.\n\nEarlier messages in this conversation are inherited from \"Root\" up to the split point (turn 3). Work only on this task here.\n\nContextTree prompt: a8198c1aaed4"
+          },
+          "composer_input": "593de1debc610c007c0cabb6a0e285cb8729de52bf0eb38497928aa524bf2a4b",
+          "method": "Manual",
+          "session": "01a2351d-791a-7ea2-9bb8-2ed333563414",
+          "prepared_at": 1796187454215
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": {
+        "case": "fork",
+        "version": "a8198c1aaed4",
+        "dismissed": false
+      }
+    },
+    "ff3517ac-7b90-4abd-bb5b-2dde18024735": {
+      "id": "ff3517ac-7b90-4abd-bb5b-2dde18024735",
+      "title": "Second",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a2351d-a745-7ab2-9ae9-d6058b30b4c3",
+        "cwd": "/work/.sessions/ff3517ac-7b90-4abd-bb5b-2dde18024735"
+      },
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "CT_S1_PREPARED Prepared text that must not be copied during a mismatch.",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "4bbfdd1eea87",
+          "text": "CT_S1_PREPARED Prepared text that must not be copied during a mismatch.\n\nContextTree prompt: 4bbfdd1eea87",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": "027a0728df6d6341c47ff545b2eff21b61f4773587df821163a8c09a3cdca651",
+          "method": "Manual",
+          "session": "01a2351d-a745-7ab2-9ae9-d6058b30b4c3",
+          "prepared_at": 1796187472341
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [
+        {
+          "session": "01a2351d-c351-7b52-87f7-5cb93b27be4f",
+          "cwd": "/work/.sessions/ff3517ac-7b90-4abd-bb5b-2dde18024735",
+          "first_message": "CT_S1_NEW_ONE Reply with exactly: new one. No tools.",
+          "started": 1796187472,
+          "turns": 1,
+          "open_turn": false,
+          "forked_from": null,
+          "state": "kept",
+          "seen": "2026-12-02T04:57:55+00:00"
+        },
+        {
+          "session": "01a2351d-fc89-78d0-b1ae-902c42de3f5d",
+          "cwd": "/work/.sessions/ff3517ac-7b90-4abd-bb5b-2dde18024735",
+          "first_message": "CT_S1_NEW_TWO Reply with exactly: new two. No tools.",
+          "started": 1796187487,
+          "turns": 1,
+          "open_turn": false,
+          "forked_from": null,
+          "state": "adopted",
+          "seen": "2026-12-02T04:58:09+00:00"
+        }
+      ],
+      "ready": null
+    },
+    "f249eb91-bb30-4613-8810-436eb548d403": {
+      "id": "f249eb91-bb30-4613-8810-436eb548d403",
+      "title": "Adopted \u00b7 CT_S1_NEW_TWO Reply with exactly: new two. No tools.",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a2351d-fc89-78d0-b1ae-902c42de3f5d",
+        "cwd": "/work/.sessions/ff3517ac-7b90-4abd-bb5b-2dde18024735"
+      },
+      "origin": {
+        "kind": "adopted",
+        "source_node": "ff3517ac-7b90-4abd-bb5b-2dde18024735",
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [
+        {
+          "session": "01a2351d-c351-7b52-87f7-5cb93b27be4f",
+          "cwd": "/work/.sessions/ff3517ac-7b90-4abd-bb5b-2dde18024735",
+          "first_message": "CT_S1_NEW_ONE Reply with exactly: new one. No tools.",
+          "started": 1796187472,
+          "turns": 1,
+          "open_turn": false,
+          "forked_from": null,
+          "state": "new",
+          "seen": "2026-12-02T04:58:11+00:00"
+        }
+      ],
+      "ready": null
+    },
+    "bfde1805-c152-4d16-8fae-71924132858a": {
+      "id": "bfde1805-c152-4d16-8fae-71924132858a",
+      "title": "Kill test",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a2351e-0efe-7d23-916c-00826c0e7f64",
+        "cwd": "/work/.sessions/bfde1805-c152-4d16-8fae-71924132858a"
+      },
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null
+    },
+    "6a9fa488-5749-47bb-a467-5be1f834f441": {
+      "id": "6a9fa488-5749-47bb-a467-5be1f834f441",
+      "title": "Long session",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a2351e-32c9-7872-aa4c-f2db4622f670",
+        "cwd": "/work/.sessions/6a9fa488-5749-47bb-a467-5be1f834f441"
+      },
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null
+    },
+    "acbc8412-a9c2-4560-8c37-6f76c8c6182b": {
+      "id": "acbc8412-a9c2-4560-8c37-6f76c8c6182b",
+      "title": "Missing source test",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "6599f854-1365-45f3-b21c-c520380d9143",
+        "cwd": "/work/.sessions/acbc8412-a9c2-4560-8c37-6f76c8c6182b"
+      },
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null
+    },
+    "5c074576-d0ec-45b8-8be4-71f7de37d19f": {
+      "id": "5c074576-d0ec-45b8-8be4-71f7de37d19f",
+      "title": "Archived source test",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a2351f-669f-7690-9d6e-9c1779c24fa8",
+        "cwd": "/work/.sessions/5c074576-d0ec-45b8-8be4-71f7de37d19f"
+      },
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null
+      },
+      "archived": false,
+      "task": "",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null
+    },
+    "a562650e-8ca2-4f93-bc6a-42e17dff2b04": {
+      "id": "a562650e-8ca2-4f93-bc6a-42e17dff2b04",
+      "title": "Start from a missing source",
+      "parent": "acbc8412-a9c2-4560-8c37-6f76c8c6182b",
+      "session": null,
+      "origin": {
+        "kind": "fresh_child",
+        "source_node": "acbc8412-a9c2-4560-8c37-6f76c8c6182b",
+        "boundary": {
+          "session": "codex:native:6599f854-1365-45f3-b21c-c520380d9143",
+          "anchor": "5d3f4b9f-f6da-4668-a4ab-54af9bad947c",
+          "ordinal": 1,
+          "precision": "exact"
+        },
+        "basis": null,
+        "item": "e87a00c6-5555-4400-b0dc-a94e79d1a958"
+      },
+      "archived": false,
+      "task": "Start from a missing source\n\nNo earlier conversation history is available in this session.\n\nContextTree has no captured copy of the source turn.\n\nThe text of the source turn in \"Missing source test\" is not available, so nothing is quoted.",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "8d2490328d5b",
+          "text": "Start from a missing source\n\nNo earlier conversation history is available in this session.\n\nContextTree has no captured copy of the source turn.\n\nThe text of the source turn in \"Missing source test\" is not available, so nothing is quoted.\n\nContextTree prompt: 8d2490328d5b",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": "95ccb437cb0cb389cad3ce6e8d540d6c297260e56ee33e207bf79bf2c0c6b3cf",
+          "method": "Manual",
+          "session": null,
+          "prepared_at": 1796187589418
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": {
+        "case": "fresh_child",
+        "version": "8d2490328d5b",
+        "dismissed": false
+      }
+    },
+    "a2c5ca79-e2cc-44e7-b855-528f68c3d4ea": {
+      "id": "a2c5ca79-e2cc-44e7-b855-528f68c3d4ea",
+      "title": "Crash test task",
+      "parent": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a2351f-aae5-7751-998d-a13ce3d5101a",
+        "cwd": "/work/.sessions/a2c5ca79-e2cc-44e7-b855-528f68c3d4ea"
+      },
+      "origin": {
+        "kind": "fork",
+        "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+        "boundary": {
+          "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+          "anchor": "01a2351c-9aa0-7f23-b7c4-e9e15eddef01",
+          "ordinal": 1,
+          "precision": "exact"
+        },
+        "basis": "A fork keeps the source's turn anchors up to the stored boundary (verified on the pinned runtime).",
+        "item": "90a40667-3907-4116-ae42-4f455619a02a"
+      },
+      "archived": false,
+      "task": "Crash test task\n\nUsed by the partial-failure phase.\n\nThis task was saved for later on 2026-12-02. This conversation was forked from \"Root\" at that point (turn 1). Workspace files may have changed since then; check earlier findings before relying on them.",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "be169216105e",
+          "text": "Crash test task\n\nUsed by the partial-failure phase.\n\nThis task was saved for later on 2026-12-02. This conversation was forked from \"Root\" at that point (turn 1). Workspace files may have changed since then; check earlier findings before relying on them.\n\nContextTree prompt: be169216105e",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": "3f1d8aa60f1c0fd5a62e37d0a1c5f35dd81c882c6f0d8c74702bab1828b43263",
+          "method": "Manual",
+          "session": "01a2351f-aae5-7751-998d-a13ce3d5101a",
+          "prepared_at": 1796187602389
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": {
+        "case": "started",
+        "version": "be169216105e",
+        "dismissed": false
+      }
+    },
+    "89591e4b-0bf0-4b72-a1e1-a2c42b46a000": {
+      "id": "89591e4b-0bf0-4b72-a1e1-a2c42b46a000",
+      "title": "Revisit turn two",
+      "parent": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "01a2351f-c841-7632-a0d4-8c9d55988268",
+        "cwd": "/work/.sessions/89591e4b-0bf0-4b72-a1e1-a2c42b46a000"
+      },
+      "origin": {
+        "kind": "fork",
+        "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+        "boundary": {
+          "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+          "anchor": "01a2351d-09df-7732-8155-54ccd2785860",
+          "ordinal": 2,
+          "precision": "exact"
+        },
+        "basis": "A fork keeps the source's turn anchors up to the stored boundary (verified on the pinned runtime).",
+        "item": "4b6f443c-2b96-47a3-ad6a-7c30e843a55f"
+      },
+      "archived": false,
+      "task": "Revisit turn two\n\nCheck whether two is still the answer.\n\nThis task was saved for later on 2026-12-02. This conversation was forked from \"Root\" at that point (turn 2). Workspace files may have changed since then; check earlier findings before relying on them.",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "8e50826ebf9d",
+          "text": "Revisit turn two\n\nCheck whether two is still the answer.\n\nThis task was saved for later on 2026-12-02. This conversation was forked from \"Root\" at that point (turn 2). Workspace files may have changed since then; check earlier findings before relying on them.\n\nContextTree prompt: 8e50826ebf9d",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": "40068d159d71887675d135eee3af4e2c2590e7e3caea3752a8a589f32ca59032",
+          "method": "Manual",
+          "session": "01a2351f-c841-7632-a0d4-8c9d55988268",
+          "prepared_at": 1796187605400
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": {
+        "case": "started",
+        "version": "8e50826ebf9d",
+        "dismissed": false
+      }
+    }
+  },
+  "selected": "89591e4b-0bf0-4b72-a1e1-a2c42b46a000",
+  "intelligence": false,
+  "additional_usage": false,
+  "jobs": [],
+  "backlog": [
+    {
+      "id": "4b6f443c-2b96-47a3-ad6a-7c30e843a55f",
+      "title": "Revisit turn two",
+      "description": "Check whether two is still the answer.",
+      "origin": "from_turn",
+      "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "source_session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+      "boundary": {
+        "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+        "anchor": "01a2351d-09df-7732-8155-54ccd2785860",
+        "ordinal": 2,
+        "precision": "exact"
+      },
+      "record": "9e6f4d04-5e39-466b-9599-8538f978ceb4",
+      "checkpoints": [],
+      "created": "2026-12-02T04:57:07+00:00",
+      "workspace": {
+        "kind": "unborn",
+        "revision": null,
+        "dirty": true
+      },
+      "state": "started",
+      "archived_from": null,
+      "node": "89591e4b-0bf0-4b72-a1e1-a2c42b46a000",
+      "operation": "b5b0e551-1d3c-412c-b95d-43610d831ceb",
+      "refusal": null
+    },
+    {
+      "id": "90a40667-3907-4116-ae42-4f455619a02a",
+      "title": "Crash test task",
+      "description": "Used by the partial-failure phase.",
+      "origin": "from_turn",
+      "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "source_session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+      "boundary": {
+        "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+        "anchor": "01a2351c-9aa0-7f23-b7c4-e9e15eddef01",
+        "ordinal": 1,
+        "precision": "exact"
+      },
+      "record": "d87e9b00-1da9-4315-8cf0-ec33a9efd277",
+      "checkpoints": [],
+      "created": "2026-12-02T04:57:07+00:00",
+      "workspace": {
+        "kind": "unborn",
+        "revision": null,
+        "dirty": true
+      },
+      "state": "started",
+      "archived_from": null,
+      "node": "a2c5ca79-e2cc-44e7-b855-528f68c3d4ea",
+      "operation": "4110e8f4-ce43-4267-acf3-4f78fc980eed",
+      "refusal": null
+    },
+    {
+      "id": "c5a5e72b-2b99-4a82-be75-4d6dfd24bc8d",
+      "title": "CT_S1 Quick idea while the agent works",
+      "description": "",
+      "origin": "node_level",
+      "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "source_session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+      "boundary": {
+        "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+        "anchor": "01a2351d-1b48-7923-9c43-aafddd728f30",
+        "ordinal": 3,
+        "precision": "approximate"
+      },
+      "record": "d3e8684c-7b98-43a3-9f7b-234cad6ba8b6",
+      "checkpoints": [],
+      "created": "2026-12-02T04:57:17+00:00",
+      "workspace": {
+        "kind": "unborn",
+        "revision": null,
+        "dirty": true
+      },
+      "state": "saved",
+      "archived_from": null,
+      "node": null,
+      "operation": null,
+      "refusal": null
+    },
+    {
+      "id": "e87a00c6-5555-4400-b0dc-a94e79d1a958",
+      "title": "Start from a missing source",
+      "description": "",
+      "origin": "from_turn",
+      "source_node": "acbc8412-a9c2-4560-8c37-6f76c8c6182b",
+      "source_session": "codex:native:6599f854-1365-45f3-b21c-c520380d9143",
+      "boundary": {
+        "session": "codex:native:6599f854-1365-45f3-b21c-c520380d9143",
+        "anchor": "5d3f4b9f-f6da-4668-a4ab-54af9bad947c",
+        "ordinal": 1,
+        "precision": "exact"
+      },
+      "record": null,
+      "checkpoints": [],
+      "created": "2026-12-02T04:59:46+00:00",
+      "workspace": null,
+      "state": "started",
+      "archived_from": null,
+      "node": "a562650e-8ca2-4f93-bc6a-42e17dff2b04",
+      "operation": null,
+      "refusal": null
+    },
+    {
+      "id": "4004e9e8-6cbb-4811-85d6-a6edffd4bf9a",
+      "title": "Start at an unknown turn",
+      "description": "",
+      "origin": "from_turn",
+      "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "source_session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+      "boundary": {
+        "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+        "anchor": "44d974c0-d3f5-4672-98ae-9600a5e59a53",
+        "ordinal": 1,
+        "precision": "exact"
+      },
+      "record": null,
+      "checkpoints": [],
+      "created": "2026-12-02T04:59:46+00:00",
+      "workspace": null,
+      "state": "saved",
+      "archived_from": null,
+      "node": null,
+      "operation": null,
+      "refusal": {
+        "code": "boundary_not_found",
+        "detail": "The saved turn is not in the source conversation.",
+        "at": "2026-12-02T04:59:48+00:00"
+      }
+    },
+    {
+      "id": "ce10cf95-d711-458c-9f10-3c6a226edc94",
+      "title": "Start from an archived source",
+      "description": "",
+      "origin": "from_turn",
+      "source_node": "5c074576-d0ec-45b8-8be4-71f7de37d19f",
+      "source_session": "codex:native:01a2351f-669f-7690-9d6e-9c1779c24fa8",
+      "boundary": {
+        "session": "codex:native:01a2351f-669f-7690-9d6e-9c1779c24fa8",
+        "anchor": "01a2351f-6784-7073-a5db-da885b307a20",
+        "ordinal": 1,
+        "precision": "exact"
+      },
+      "record": null,
+      "checkpoints": [],
+      "created": "2026-12-02T04:59:46+00:00",
+      "workspace": null,
+      "state": "saved",
+      "archived_from": null,
+      "node": null,
+      "operation": null,
+      "refusal": {
+        "code": "source_archived",
+        "detail": "The source conversation is archived. ContextTree does not unarchive conversations.",
+        "at": "2026-12-02T04:59:49+00:00"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "83de6abe-169b-44d9-848d-64814a53b1d7",
+      "kind": "fork",
+      "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "source_session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+      "boundary": {
+        "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+        "anchor": "01a2351c-9aa0-7f23-b7c4-e9e15eddef01",
+        "ordinal": 1,
+        "precision": "exact"
+      },
+      "child": "8f77e8a6-4a6a-4250-a0fd-5e471695767a",
+      "cwd": "/work/.sessions/8f77e8a6-4a6a-4250-a0fd-5e471695767a",
+      "title": "Busy fork",
+      "description": "Forked while a later turn was running.",
+      "item": null,
+      "created": "2026-12-02T04:57:20+00:00",
+      "state": "completed",
+      "session": "01a2351d-48a4-7633-b827-bf8eb63c8116",
+      "reason": null,
+      "detail": null,
+      "candidates": []
+    },
+    {
+      "id": "5362865a-3103-4084-bec6-b8fd55fb09f4",
+      "kind": "fork",
+      "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "source_session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+      "boundary": {
+        "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+        "anchor": "01a2351d-1b48-7923-9c43-aafddd728f30",
+        "ordinal": 3,
+        "precision": "exact"
+      },
+      "child": "d517c8df-f0fa-47d5-8ea3-a0607282399d",
+      "cwd": "/work/.sessions/d517c8df-f0fa-47d5-8ea3-a0607282399d",
+      "title": "Alternative",
+      "description": "Explore the three-line message separately.",
+      "item": null,
+      "created": "2026-12-02T04:57:33+00:00",
+      "state": "completed",
+      "session": "01a2351d-791a-7ea2-9bb8-2ed333563414",
+      "reason": null,
+      "detail": null,
+      "candidates": []
+    },
+    {
+      "id": "aa686d1b-b3b3-4e11-9412-519bc1840f91",
+      "kind": "start",
+      "source_node": "acbc8412-a9c2-4560-8c37-6f76c8c6182b",
+      "source_session": "codex:native:6599f854-1365-45f3-b21c-c520380d9143",
+      "boundary": {
+        "session": "codex:native:6599f854-1365-45f3-b21c-c520380d9143",
+        "anchor": "5d3f4b9f-f6da-4668-a4ab-54af9bad947c",
+        "ordinal": 1,
+        "precision": "exact"
+      },
+      "child": "77133817-1a3c-49d2-baa0-31fe4c518486",
+      "cwd": "/work/.sessions/77133817-1a3c-49d2-baa0-31fe4c518486",
+      "title": "Start from a missing source",
+      "description": "",
+      "item": "e87a00c6-5555-4400-b0dc-a94e79d1a958",
+      "created": "2026-12-02T04:59:46+00:00",
+      "state": "refused",
+      "session": null,
+      "reason": "source_missing",
+      "detail": "The source conversation no longer exists in this profile.",
+      "candidates": []
+    },
+    {
+      "id": "d6579939-085d-4015-9419-3cbc84b473c6",
+      "kind": "start",
+      "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "source_session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+      "boundary": {
+        "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+        "anchor": "44d974c0-d3f5-4672-98ae-9600a5e59a53",
+        "ordinal": 1,
+        "precision": "exact"
+      },
+      "child": "f2356834-ceb5-4a32-b572-54a5d2bf3929",
+      "cwd": "/work/.sessions/f2356834-ceb5-4a32-b572-54a5d2bf3929",
+      "title": "Start at an unknown turn",
+      "description": "",
+      "item": "4004e9e8-6cbb-4811-85d6-a6edffd4bf9a",
+      "created": "2026-12-02T04:59:47+00:00",
+      "state": "refused",
+      "session": null,
+      "reason": "boundary_not_found",
+      "detail": "The saved turn is not in the source conversation.",
+      "candidates": []
+    },
+    {
+      "id": "c446ead2-78d7-4f31-bb41-2eef9bca3ee0",
+      "kind": "start",
+      "source_node": "5c074576-d0ec-45b8-8be4-71f7de37d19f",
+      "source_session": "codex:native:01a2351f-669f-7690-9d6e-9c1779c24fa8",
+      "boundary": {
+        "session": "codex:native:01a2351f-669f-7690-9d6e-9c1779c24fa8",
+        "anchor": "01a2351f-6784-7073-a5db-da885b307a20",
+        "ordinal": 1,
+        "precision": "exact"
+      },
+      "child": "6f52cefd-a806-441b-aae9-a83fa2ad8f92",
+      "cwd": "/work/.sessions/6f52cefd-a806-441b-aae9-a83fa2ad8f92",
+      "title": "Start from an archived source",
+      "description": "",
+      "item": "ce10cf95-d711-458c-9f10-3c6a226edc94",
+      "created": "2026-12-02T04:59:48+00:00",
+      "state": "refused",
+      "session": null,
+      "reason": "source_archived",
+      "detail": "The source conversation is archived. ContextTree does not unarchive conversations.",
+      "candidates": []
+    },
+    {
+      "id": "4110e8f4-ce43-4267-acf3-4f78fc980eed",
+      "kind": "start",
+      "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "source_session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+      "boundary": {
+        "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+        "anchor": "01a2351c-9aa0-7f23-b7c4-e9e15eddef01",
+        "ordinal": 1,
+        "precision": "exact"
+      },
+      "child": "a2c5ca79-e2cc-44e7-b855-528f68c3d4ea",
+      "cwd": "/work/.sessions/a2c5ca79-e2cc-44e7-b855-528f68c3d4ea",
+      "title": "Crash test task",
+      "description": "Used by the partial-failure phase.",
+      "item": "90a40667-3907-4116-ae42-4f455619a02a",
+      "created": "2026-12-02T04:59:54+00:00",
+      "state": "completed",
+      "session": "01a2351f-aae5-7751-998d-a13ce3d5101a",
+      "reason": null,
+      "detail": null,
+      "candidates": []
+    },
+    {
+      "id": "b5b0e551-1d3c-412c-b95d-43610d831ceb",
+      "kind": "start",
+      "source_node": "43d3bc4f-daef-489d-a55b-9f15bb0ce209",
+      "source_session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+      "boundary": {
+        "session": "codex:native:01a2351c-954b-7f72-bacd-697ee52999bd",
+        "anchor": "01a2351d-09df-7732-8155-54ccd2785860",
+        "ordinal": 2,
+        "precision": "exact"
+      },
+      "child": "89591e4b-0bf0-4b72-a1e1-a2c42b46a000",
+      "cwd": "/work/.sessions/89591e4b-0bf0-4b72-a1e1-a2c42b46a000",
+      "title": "Revisit turn two",
+      "description": "Check whether two is still the answer.",
+      "item": "4b6f443c-2b96-47a3-ad6a-7c30e843a55f",
+      "created": "2026-12-02T05:00:03+00:00",
+      "state": "completed",
+      "session": "01a2351f-c841-7632-a0d4-8c9d55988268",
+      "reason": null,
+      "detail": null,
+      "candidates": []
+    }
+  ]
+}

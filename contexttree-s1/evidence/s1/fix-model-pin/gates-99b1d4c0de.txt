@@ -1,0 +1,42 @@
+# Gates at 99b1d4c0de8af57b8862ef479b9b23efccd8e5f6 (fix for the reported HTTP 400)
+Run sequentially on 2026-12-01 with tests/s1/smoke-at.sh (git archive export, xvfb-run -a, disposable state) and tests/s1/launch-check.sh.
+'refused' and 'adapted' count the bridge's stderr lines in each run (requests refused for another model; history items left out).
+
+## unit tests
+    Ran 75 tests in 2.739s
+    OK
+
+## model-pin (refused=1, adapted=1)
+    {"event": "smoke-pass", "mode": "--smoke-model-pin"}
+    real	0m39.458s
+    exit=0
+
+## s1 (refused=0, adapted=0)
+    {"event": "smoke-pass", "mode": "--smoke-s1"}
+    {"event": "smoke-pass", "mode": "--smoke-s1-restart"}
+    real	3m16.857s
+    exit=0
+
+## full (refused=0, adapted=0)
+    {"event": "smoke-pass", "mode": "--smoke-full"}
+    {"event": "smoke-pass", "mode": "--smoke-restart"}
+    real	2m6.903s
+    exit=0
+
+## composer (refused=0, adapted=0)
+    {"event": "smoke-pass", "mode": "--smoke-composer"}
+    {"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+    real	2m7.857s
+    exit=0
+
+## launch
+    Launch check passed: window "ContextTree | Native Codex workspace", state /home/lam.trinh/contexttree-lab/contexttree-s1/.smoke-launch-check
+    real	0m9.870s
+    exit=0
+
+## model-pin before the fix (1ff6752250) and with pin and refusal only (e769396d2b)
+    model-pin-before-1ff6752250.log:     raise AssertionError("Native prompt was not visibly ready; no test input was sent")
+    model-pin-before-1ff6752250.log: AssertionError: Native prompt was not visibly ready; no test input was sent
+    model-pin-before-1ff6752250.log: exit=1
+    fix-model-pin-e769396d2b.log: AssertionError: {'status': 'failed', 'items': 1, 'error': '{"error":{"code":400,"message":"Cannot determine type of \'item\'","type":"invalid_request_error"}}'}
+    fix-model-pin-e769396d2b.log: exit=1

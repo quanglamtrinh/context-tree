@@ -1,0 +1,447 @@
+{
+ "budget": 2048,
+ "label": "after-2048",
+ "context_window": 12288,
+ "server_flags": "-m /runtime/model.gguf --alias ct-qwen3 --host 127.0.0.1 --port 42723 --parallel 1 -t 3 -c 12288 -n 2048 --reasoning off --no-webui",
+ "rows": [
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "concept",
+   "turn": "01a235ca-1036-7620-bb3b-aabe82e2b0d8",
+   "status": "completed",
+   "error": null,
+   "seconds": 25.5,
+   "requests": 1,
+   "output_tokens_per_request": [
+    69
+   ],
+   "input_tokens_per_request": [
+    3194
+   ],
+   "server_output_tokens": [
+    69
+   ],
+   "server_new_prompt_tokens": [
+    3194
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 402,
+   "block": "none",
+   "answer_tail": "race condition is a situation in which two or more processes or programs execute in a way that can lead to one or more incorrect outcomes, even when all the underlying processes are correct and synchronized. This can happen due to concurrent operations that involve multiple variables or instructions, where one variable changes while another remains unaffected, leading to a potential inconsistency."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "list",
+   "turn": "01a235ca-750b-7712-82b6-7455694718fc",
+   "status": "completed",
+   "error": null,
+   "seconds": 8.2,
+   "requests": 1,
+   "output_tokens_per_request": [
+    100
+   ],
+   "input_tokens_per_request": [
+    3194
+   ],
+   "server_output_tokens": [
+    100
+   ],
+   "server_new_prompt_tokens": [
+    193
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 467,
+   "block": "none",
+   "answer_tail": "ery performance by reducing the number of rows that need to be scanned.\n2. **Using a common subquery** – This technique helps in retrieving data in a single query that can be used multiple times. It's useful when multiple conditions are required.\n3. **Optimizing query structure** – Simplifying the structure of a query, such as using a JOIN instead of a SELECT clause, can improve query performance."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "code",
+   "turn": "01a235ca-9665-7ed2-b43d-a44da8d4e145",
+   "status": "completed",
+   "error": null,
+   "seconds": 11.0,
+   "requests": 1,
+   "output_tokens_per_request": [
+    148
+   ],
+   "input_tokens_per_request": [
+    3205
+   ],
+   "server_output_tokens": [
+    148
+   ],
+   "server_new_prompt_tokens": [
+    204
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 595,
+   "block": "none",
+   "answer_tail": " \"\"\"\n    Parses an ISO 8601 date string and returns a datetime.\n    If the date string is not valid, returns None.\n    \"\"\"\n    try:\n        date = parser.parse(date_string)\n        return datetime.strptime(date_string, \"%Y-%m-%d\")\n    except ValueError:\n        return None\n```\n\nThis function uses the `iso8601` module to handle date parsing. If the input date string is not valid, it returns `None`."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "tool",
+   "turn": "01a235ca-c2b0-72f2-b0e1-3c83afe4e36f",
+   "status": "completed",
+   "error": null,
+   "seconds": 5.8,
+   "requests": 1,
+   "output_tokens_per_request": [
+    66
+   ],
+   "input_tokens_per_request": [
+    3189
+   ],
+   "server_output_tokens": [
+    66
+   ],
+   "server_new_prompt_tokens": [
+    188
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 269,
+   "block": "none",
+   "answer_tail": "The current folder contains the following files:\n\n1. `file1.txt` - This file contains a short description.\n2. `file2.py` - This file contains a script that performs some calculation.\n3. `file3.png` - This image file has a note indicating it is a logo for a new project."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "steps",
+   "turn": "01a235ca-da6c-7d72-adf1-afd27d1b4bde",
+   "status": "completed",
+   "error": null,
+   "seconds": 7.0,
+   "requests": 1,
+   "output_tokens_per_request": [
+    93
+   ],
+   "input_tokens_per_request": [
+    3187
+   ],
+   "server_output_tokens": [
+    93
+   ],
+   "server_new_prompt_tokens": [
+    186
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 398,
+   "block": "none",
+   "answer_tail": "1. Create a directory, let's say `myproject`, in your project directory.\n2. Create a file named `README.md` in the same directory and add a short description to the file.\n3. Create a file named `gitignore` in the same directory and add relevant lines to it.\n4. Ensure that the `README.md` file contains instructions for adding a user, such as setting up a user account or creating a new repository."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "trivial",
+   "turn": "01a235ca-f710-7472-a986-5c347c0559c0",
+   "status": "completed",
+   "error": null,
+   "seconds": 3.4,
+   "requests": 1,
+   "output_tokens_per_request": [
+    18
+   ],
+   "input_tokens_per_request": [
+    3196
+   ],
+   "server_output_tokens": [
+    18
+   ],
+   "server_new_prompt_tokens": [
+    194
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 42,
+   "block": "none",
+   "answer_tail": "The result of multiplying 17 by 23 is 391."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "discovery",
+   "turn": "01a235cb-0589-7181-93a2-07406f828e26",
+   "status": "completed",
+   "error": null,
+   "seconds": 12.9,
+   "requests": 1,
+   "output_tokens_per_request": [
+    123
+   ],
+   "input_tokens_per_request": [
+    3465
+   ],
+   "server_output_tokens": [
+    123
+   ],
+   "server_new_prompt_tokens": [
+    464
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 592,
+   "block": "cut_off",
+   "answer_tail": "first. If that task is complete, then proceed with the log format issue.\n\n[suggested-tasks]\n- title: Implement Retry Mechanism\n  description: Add a simple retry with backoff to resolve the HTTP issue.\n  why: This task addresses the main issue of HTTP client reliability, which is essential to the development process.\n  context: If this task is resolved, we can then address the logging format issue."
+  },
+  {
+   "set": "single",
+   "round": 1,
+   "prompt": "fit",
+   "turn": "01a235cb-3922-7b42-97e3-979360e462fc",
+   "status": "completed",
+   "error": null,
+   "seconds": 13.1,
+   "requests": 1,
+   "output_tokens_per_request": [
+    152
+   ],
+   "input_tokens_per_request": [
+    3344
+   ],
+   "server_output_tokens": [
+    152
+   ],
+   "server_new_prompt_tokens": [
+    343
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 683,
+   "block": "cut_off",
+   "answer_tail": "t in another suite and does not affect the retry fix\n  context: SchedulerTest sets Clock.fixed() in a static initializer; OrderSyncIT did the same before this change\n- title: Retry settings are duplicated in two modules\n  description: Keep the retry settings in one place\n  why: It is a cleanup unrelated to the flaky test\n  context: orders/RetryConfig and sync/RetryConfig hold the same three values"
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-1",
+   "turn": "01a235cb-6d94-7963-8305-7b2f9d6a9ac2",
+   "status": "completed",
+   "error": null,
+   "seconds": 14.1,
+   "requests": 1,
+   "output_tokens_per_request": [
+    203
+   ],
+   "input_tokens_per_request": [
+    3193
+   ],
+   "server_output_tokens": [
+    203
+   ],
+   "server_new_prompt_tokens": [
+    192
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 924,
+   "block": "none",
+   "answer_tail": "` class might look like this:\n\n```python\nclass Task:\n    def __init__(self, description):\n        self.description = description\n        self.completed = False\n        self.priority = 0\n```\n\nThe `TodoList` class could manage a list of tasks with methods to add, remove, update, and display tasks.\n\nThe `Command` class could represent a command to run by the user, with parameters and flags as needed."
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-2",
+   "turn": "01a235cb-a5ad-7af2-ade6-6e9339842566",
+   "status": "completed",
+   "error": null,
+   "seconds": 10.6,
+   "requests": 1,
+   "output_tokens_per_request": [
+    126
+   ],
+   "input_tokens_per_request": [
+    3413
+   ],
+   "server_output_tokens": [
+    126
+   ],
+   "server_new_prompt_tokens": [
+    224
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 557,
+   "block": "none",
+   "answer_tail": "` - Removes a task from the list.\n3. `complete description task` - Marks a task as completed.\n4. `pause description task` - Pauses a task for user control.\n5. `resume description task` - Resumes a paused task.\n6. `list tasks` - Lists all tasks currently running.\n\nEach command should be designed with clear parameters, optional flags, and proper handling of task states (`completed`, `paused`, etc.)."
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-3",
+   "turn": "01a235cb-d02a-7792-9c9f-b03c75b70a6b",
+   "status": "completed",
+   "error": null,
+   "seconds": 31.2,
+   "requests": 1,
+   "output_tokens_per_request": [
+    438
+   ],
+   "input_tokens_per_request": [
+    3557
+   ],
+   "server_output_tokens": [
+    438
+   ],
+   "server_new_prompt_tokens": [
+    148
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 2133,
+   "block": "none",
+   "answer_tail": "ask = Task(add_task_description(description))\n            tasks.append(task)\n        return tasks\n```\n\nThe code defines:\n\n- `Task` class that holds a task's description and status (`pending`, `complete`, `paused`).\n- `TodoList` class that manages tasks with methods: `add`, `remove`, `update`, `complete`, `pause`, `resume`, and `list` to add, remove, update, complete, pause, resume, and list tasks."
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-4",
+   "turn": "01a235cc-4b31-7582-a278-dde22054f05f",
+   "status": "completed",
+   "error": null,
+   "seconds": 11.9,
+   "requests": 2,
+   "output_tokens_per_request": [
+    20,
+    37
+   ],
+   "input_tokens_per_request": [
+    4014,
+    4056
+   ],
+   "server_output_tokens": [
+    20,
+    37
+   ],
+   "server_new_prompt_tokens": [
+    461,
+    46
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 168,
+   "block": "none",
+   "answer_tail": "The command to mark a task as done should be added to the `TodoList` class and should be implemented as a separate function. Let me know if you need further assistance!"
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-5",
+   "turn": "01a235cc-7ad3-71e3-b112-0f3b179a51dd",
+   "status": "completed",
+   "error": null,
+   "seconds": 12.7,
+   "requests": 1,
+   "output_tokens_per_request": [
+    133
+   ],
+   "input_tokens_per_request": [
+    4111
+   ],
+   "server_output_tokens": [
+    133
+   ],
+   "server_new_prompt_tokens": [
+    59
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 601,
+   "block": "none",
+   "answer_tail": ", remove, update, complete, pause, and resume commands.\n3. A `Command` class for handling different types of commands.\n4. A `update_goal` function that is implemented in the `TodoList` class to mark a task as complete.\n5. The `add_task` and `add_multiple_tasks` methods allow adding tasks to the system.\n\nThese features provide a robust framework for building a small command-line todo app in Python."
+  },
+  {
+   "set": "conversation",
+   "round": 1,
+   "prompt": "turn-6",
+   "turn": "01a235cc-ad9d-7750-b6f7-318057a162e8",
+   "status": "completed",
+   "error": null,
+   "seconds": 8.7,
+   "requests": 1,
+   "output_tokens_per_request": [
+    83
+   ],
+   "input_tokens_per_request": [
+    4261
+   ],
+   "server_output_tokens": [
+    83
+   ],
+   "server_new_prompt_tokens": [
+    154
+   ],
+   "cut_off": false,
+   "malformed_tool_calls": 0,
+   "server_exceptions": [],
+   "approval_requested_unanswered": false,
+   "commands": [],
+   "compaction_item": false,
+   "answer_chars": 336,
+   "block": "none",
+   "answer_tail": "I would write tests for the following scenarios:\n\n1. Test adding a task with a description.\n2. Test removing a task from the list.\n3. Test marking a task as complete.\n4. Test pausing and resuming a task.\n5. Test listing tasks.\n6. Test updating a task (marking it as done or pending).\n\nLet me know if you need help writing the test code!"
+  }
+ ],
+ "context_errors": []
+}

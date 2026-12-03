@@ -1,0 +1,34 @@
+# Baseline gates at the starting commit 08730d4ac0b35b572288bdbda8af126697653a1b (task S1.5, WP0)
+Run sequentially on 2026-12-01 with tests/s15/gates.sh (git archive export, tests/s1/smoke-at.sh, xvfb-run -a, disposable state) and tests/s1/launch-check.sh. Raw logs: evidence/s15/raw/baseline/ (not committed).
+The first launch attempt failed in the harness (a relative output path; no window was started) and was rerun after tests/s15/gates.sh made the path absolute.
+
+## exits and durations
+    unit exit=0 seconds=4
+    model-pin exit=0 seconds=45
+    s1 exit=0 seconds=220
+    full exit=0 seconds=128
+    composer exit=0 seconds=150
+    launch exit=1 seconds=3
+    launch exit=0 seconds=10
+
+## unit
+    Ran 75 tests in 3.273s
+    OK
+
+## model-pin
+    {"event": "smoke-pass", "mode": "--smoke-model-pin"}
+
+## s1
+    {"event": "smoke-pass", "mode": "--smoke-s1"}
+    {"event": "smoke-pass", "mode": "--smoke-s1-restart"}
+
+## full
+    {"event": "smoke-pass", "mode": "--smoke-full"}
+    {"event": "smoke-pass", "mode": "--smoke-restart"}
+
+## composer
+    {"event": "smoke-pass", "mode": "--smoke-composer"}
+    {"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+
+## launch
+    Launch check passed: window "ContextTree | Native Codex workspace", state /home/lam.trinh/contexttree-lab/contexttree-s1/.smoke-src-08730d4ac0/.smoke-launch-check

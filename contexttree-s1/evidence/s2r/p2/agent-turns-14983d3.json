@@ -1,0 +1,106 @@
+{
+ "session": "01a23856-4500-7e20-ae28-9540a4589851",
+ "rows": [
+  {
+   "ordinal": 1,
+   "kind": "other",
+   "lifecycle": "completed",
+   "user_message": false,
+   "answer": true,
+   "card": true,
+   "caption": true,
+   "answer_shown": true,
+   "grouped": false,
+   "outline": "#1  \u00b7  Agent, without a message from you: No further actions required. The goal is active, with no progress rep\u2026"
+  },
+  {
+   "ordinal": 2,
+   "kind": "other",
+   "lifecycle": "completed",
+   "user_message": false,
+   "answer": true,
+   "card": true,
+   "caption": true,
+   "answer_shown": true,
+   "grouped": false,
+   "outline": "#2  \u00b7  Agent, without a message from you: The goal is active with no progress reported. The goal continues to p\u2026"
+  },
+  {
+   "ordinal": 3,
+   "kind": "other",
+   "lifecycle": "completed",
+   "user_message": false,
+   "answer": true,
+   "card": true,
+   "caption": true,
+   "answer_shown": true,
+   "grouped": false,
+   "outline": "#3  \u00b7  Agent, without a message from you: The goal is active with no progress reported. The goal continues to p\u2026"
+  },
+  {
+   "ordinal": 4,
+   "kind": "other",
+   "lifecycle": "completed",
+   "user_message": false,
+   "answer": true,
+   "card": true,
+   "caption": true,
+   "answer_shown": true,
+   "grouped": false,
+   "outline": "#4  \u00b7  Agent, without a message from you: The goal is active with no progress reported. The goal continues to p\u2026"
+  },
+  {
+   "ordinal": 5,
+   "kind": "other",
+   "lifecycle": "completed",
+   "user_message": false,
+   "answer": true,
+   "card": true,
+   "caption": true,
+   "answer_shown": true,
+   "grouped": false,
+   "outline": "#5  \u00b7  Agent, without a message from you: The goal is active with no progress reported. The goal continues to p\u2026"
+  },
+  {
+   "ordinal": 6,
+   "kind": "other",
+   "lifecycle": "completed",
+   "user_message": false,
+   "answer": true,
+   "card": true,
+   "caption": true,
+   "answer_shown": true,
+   "grouped": false,
+   "outline": "#6  \u00b7  Agent, without a message from you: The goal is active with no progress reported. The goal continues to p\u2026"
+  },
+  {
+   "ordinal": 7,
+   "kind": "other",
+   "lifecycle": "completed",
+   "user_message": false,
+   "answer": true,
+   "card": true,
+   "caption": true,
+   "answer_shown": true,
+   "grouped": false,
+   "outline": "#7  \u00b7  Agent, without a message from you: The goal is active with no progress reported. The goal continues to p\u2026"
+  },
+  {
+   "ordinal": 8,
+   "kind": "other",
+   "lifecycle": "unknown",
+   "user_message": false,
+   "answer": false,
+   "card": false,
+   "caption": false,
+   "answer_shown": false,
+   "grouped": true,
+   "outline": "#8  \u00b7  Provider activity  \u00b7  State unknown"
+  }
+ ],
+ "group_toggles": [
+  "\u25b8 1 more provider activity"
+ ],
+ "other_activity_shown": false,
+ "read": "complete"
+}

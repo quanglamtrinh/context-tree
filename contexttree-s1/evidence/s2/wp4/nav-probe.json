@@ -1,0 +1,199 @@
+{
+ "results": {
+  "workspace_commit": true,
+  "first": [
+   {
+    "kind": "session_started",
+    "session": "01a235f7-2616-72c1-bd4a-51de925e9888",
+    "turn": null,
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "start": "new"
+   },
+   {
+    "kind": "prompt_submitted",
+    "session": "01a235f7-2616-72c1-bd4a-51de925e9888",
+    "turn": "01a235f7-29af-7fd3-86dd-7256cf024925",
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "start": null
+   },
+   {
+    "kind": "turn_stopped",
+    "session": "01a235f7-2616-72c1-bd4a-51de925e9888",
+    "turn": "01a235f7-29af-7fd3-86dd-7256cf024925",
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "start": null
+   }
+  ],
+  "new_current": [
+   {
+    "kind": "session_started",
+    "session": "01a235f7-8a04-7941-91cc-6c64e6b7eeb1",
+    "turn": null,
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "start": "new"
+   },
+   {
+    "kind": "prompt_submitted",
+    "session": "01a235f7-8a04-7941-91cc-6c64e6b7eeb1",
+    "turn": "01a235f7-942a-7990-9fea-6ad73a8f4d07",
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "start": null
+   },
+   {
+    "kind": "turn_stopped",
+    "session": "01a235f7-8a04-7941-91cc-6c64e6b7eeb1",
+    "turn": "01a235f7-942a-7990-9fea-6ad73a8f4d07",
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "start": null
+   }
+  ],
+  "new_worktree": [
+   {
+    "kind": "prompt_submitted",
+    "session": "01a235f7-8a04-7941-91cc-6c64e6b7eeb1",
+    "turn": "01a235f7-b26c-7f33-83b0-951a1475f0c7",
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "start": null
+   },
+   {
+    "kind": "turn_stopped",
+    "session": "01a235f7-8a04-7941-91cc-6c64e6b7eeb1",
+    "turn": "01a235f7-b26c-7f33-83b0-951a1475f0c7",
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "start": null
+   }
+  ],
+  "worktrees": [
+   "worktree /state/workspace"
+  ],
+  "resume": [
+   {
+    "kind": "session_started",
+    "session": "01a235f7-2616-72c1-bd4a-51de925e9888",
+    "turn": null,
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "start": "resumed"
+   },
+   {
+    "kind": "prompt_submitted",
+    "session": "01a235f7-2616-72c1-bd4a-51de925e9888",
+    "turn": "01a235f7-e248-7be0-807c-f96ce3ef04b4",
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "start": null
+   },
+   {
+    "kind": "turn_stopped",
+    "session": "01a235f7-2616-72c1-bd4a-51de925e9888",
+    "turn": "01a235f7-e248-7be0-807c-f96ce3ef04b4",
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "start": null
+   }
+  ],
+  "resumed_the_first_conversation": true,
+  "sessions": [
+   {
+    "id": "01a235f7-8a04-7941-91cc-6c64e6b7eeb1",
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "preview": "CT_NAV_NEW Reply with exactly: new. No t"
+   },
+   {
+    "id": "01a235f7-2616-72c1-bd4a-51de925e9888",
+    "cwd": "/work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+    "preview": "CT_NAV_A Reply with exactly: alpha. No t"
+   }
+  ]
+ },
+ "screens": {
+  "new-dialog": [
+   "  >_ OpenAI Codex (v0.172.0)",
+   "     /work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+   "  Tip: Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra",
+   "  performance at a lower cost.",
+   "› CT_NAV_A Reply with exactly: alpha. No tools.",
+   "• alpha",
+   "  Worked for 23s • 08:55",
+   "  Where should the new conversation run?",
+   "› 1. Use current Git worktree  Keep using the current working directory",
+   "  2. Create new Git worktree   Create a separate checkout of this repository in",
+   "                               another directory",
+   "  enter select · esc back"
+  ],
+  "after-new-current": [
+   "  >_ OpenAI Codex (v0.172.0)",
+   "     /work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+   "  Tip: Use /theme to choose a syntax highlighting theme.",
+   "› Ask Codex to do anything",
+   "  ct-qwen3 low · /work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+   "  ← for agents · ? for shortcuts"
+  ],
+  "new-dialog-worktree-selected": [
+   "  >_ OpenAI Codex (v0.172.0)",
+   "     /work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+   "  Tip: Use /theme to choose a syntax highlighting theme.",
+   "› CT_NAV_NEW Reply with exactly: new. No tools.",
+   "• new",
+   "  Worked for 1s • 08:55",
+   "  Where should the new conversation run?",
+   "  1. Use current Git worktree  Keep using the current working directory",
+   "› 2. Create new Git worktree   Create a separate checkout of this repository in",
+   "                               another directory",
+   "  enter select · esc back"
+  ],
+  "after-new-worktree": [
+   "  >_ OpenAI Codex (v0.172.0)",
+   "     /work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+   "  Tip: Use /theme to choose a syntax highlighting theme.",
+   "› CT_NAV_NEW Reply with exactly: new. No tools.",
+   "• new",
+   "  Worked for 1s • 08:55",
+   "■ requested base does not contain a safe working directory .sessions/a921c3c9-",
+   "1df2-4438-ad56-3cd230bc4471",
+   "› Ask Codex to do anything",
+   "  ct-qwen3 low · /work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471 · new",
+   "  ← for agents · ? for shortcuts                       ⚠ 1 warning · f2 to view"
+  ],
+  "worktree-prompt": [
+   "  >_ OpenAI Codex (v0.172.0)",
+   "     /work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+   "  Tip: Use /theme to choose a syntax highlighting theme.",
+   "› CT_NAV_NEW Reply with exactly: new. No tools.",
+   "• new",
+   "  Worked for 1s • 08:55",
+   "■ requested base does not contain a safe working directory .sessions/a921c3c9-",
+   "1df2-4438-ad56-3cd230bc4471",
+   "› Ask Codex to do anything",
+   "  ct-qwen3 low · /work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471 · new",
+   "  ← for agents · ? for shortcuts                       ⚠ 1 warning · f2 to view"
+  ],
+  "resume-list": [
+   " Resume a previous session",
+   " Filter:  Cwd  All    Status:  Active  Archived    Sort:  Updated  Created",
+   " Type to search",
+   "  › 1s ago      new",
+   "    14s ago     alpha",
+   "───────────────────────────────────────────────────────────────── 1 / 2 · 100% ─",
+   " enter resume   ^a archive   esc exit   ^c exit   tab focus   ←/→ option",
+   " ^o comfy   ^t preview   ^e exp   ↑/↓ browse"
+  ],
+  "resume-filtered": [
+   " Resume a previous session",
+   " Filter:  Cwd  All    Status:  Active  Archived    Sort:  Updated  Created",
+   " Search: CT_NAV_A",
+   "  › 14s ago     alpha",
+   "───────────────────────────────────────────────────────────────── 1 / 1 · 100% ─",
+   " enter resume   ^a archive   esc clear   ^c exit   tab focus   ←/→ option",
+   " ^o comfy   ^t preview   ^e exp   ↑/↓ browse"
+  ],
+  "after-resume": [
+   "  >_ OpenAI Codex (v0.172.0)",
+   "     /work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471",
+   "  Tip: Use /statusline to configure which items appear in the status line.",
+   "› CT_NAV_A Reply with exactly: alpha. No tools.",
+   "• alpha",
+   "  Worked for 23s • 08:55",
+   "› Ask Codex to do anything",
+   "  ct-qwen3 low · /work/.sessions/a921c3c9-1df2-4438-ad56-3cd230bc4471 · alpha",
+   "  ← for agents · ? for shortcuts"
+  ]
+ }
+}

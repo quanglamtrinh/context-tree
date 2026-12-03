@@ -1,0 +1,28 @@
+{"event": "s2-without-signals", "recorded_from_history": "completed", "signals": 0, "status": "not_installed"}
+{"event": "s2-installed", "listed": 3, "status": "waiting", "untrusted": true}
+{"choice": "decline", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+{"event": "s2-declined", "recorded_from_history": "completed", "reporter_runs": 0, "status": "waiting"}
+{"choice": "trust", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+{"capability": {"command_items": true, "historical_fork": true, "lifecycle_signals": true, "turn_listing": true}, "event": "s2-trusted", "status": "active", "trust_records": 3}
+{"applied": "full", "context_after_user_message": true, "event": "s2-bound-from-signal", "hook_rounds": 3, "identity": "established", "seconds": 2.9, "tick_rounds": 0, "user_message_unchanged": true}
+{"event": "s2-schedule", "first": "guidance", "off": "nothing (off)", "on_again": "nothing (the conversation has it)", "second": "nothing (in effect)"}
+{"command": "/compact", "event": "tui-command", "fixture_keystrokes": true, "node": "S2 Discovery"}
+{"after_compaction": "guidance", "before": "nothing", "context_after_user_message": true, "event": "s2-compaction", "first_mark": "history", "history_turn": "01a238f2-6337-7ae1-a8b6-4468bad36cf7", "marks": ["history", "signal"]}
+{"busy_lifecycle": "completed", "during": "none", "event": "s2-setting-during-turn", "next": "none", "unchanged": true}
+{"added": "full", "attempt": 1, "cards": 0, "evaluated": "invalid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "he rental car website\n\nPlease provide any specific requirements or ask how to proceed with the task."}
+{"added": "full", "attempt": 2, "cards": 0, "evaluated": "invalid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "If you have a preference for specific parts or tasks, let me know, and I can suggest a plan for you."}
+{"added": "full", "attempt": 3, "cards": 3, "evaluated": "valid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "ing backend and frontend development. If you have any questions about these tasks, feel free to ask."}
+{"added": "full", "attempt": 4, "cards": 0, "evaluated": "invalid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "tend and backend will be ready for deployment. Let me know if you need help with any of these steps."}
+{"added": "full", "attempt": 5, "cards": 3, "evaluated": "valid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "ll form a foundation for your project. Please confirm if you would like to proceed with these tasks."}
+{"attempt": 3, "child_bound": true, "event": "s2-real-fork", "forked": "Set up the frontend and backend for the rental car website", "form_prefilled": true, "parent_unchanged": true, "source": "the model's persisted final answer"}
+{"event": "s2-real-save", "origin": "task", "saved": "Build a user account system", "source": "the model's persisted final answer"}
+{"attempts": 5, "event": "s2-real-cards", "note": null, "valid_answers": 2}
+{"added": "none", "cards": 0, "child_answer_has_heading": true, "event": "s2-child-off", "inherited_guidance": true}
+{"event": "s2-jobs", "job": "Suggest fields", "outcome": "accepted", "reporter_runs": 0}
+{"event": "s2-jobs", "job": "Build prompt", "outcome": "accepted", "reporter_runs": 0}
+{"event": "s2-failing-reporter", "fork": true, "save_for_later": true, "timeline": true, "timings": {"fails": {"lifecycle": "completed", "seconds": 3.9}, "times_out": {"lifecycle": "completed", "seconds": 13.2}}}
+{"event": "smoke-pass", "mode": "--smoke-s2"}
+{"duplicates": 0, "event": "s2-restart", "restart": 1, "review_again": false, "signal_after_restart": true, "status": "active", "suggestions": 8, "trust_records_kept": true}
+{"event": "smoke-pass", "mode": "--smoke-s2-restart"}
+{"duplicates": 0, "event": "s2-restart", "restart": 2, "review_again": false, "signal_after_restart": true, "status": "active", "suggestions": 8, "trust_records_kept": true}
+{"event": "smoke-pass", "mode": "--smoke-s2-restart"}

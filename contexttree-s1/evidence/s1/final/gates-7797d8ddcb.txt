@@ -1,0 +1,46 @@
+# Final gates at commit 7797d8ddcb23b8338f8c5d05e216f5d35ba14f27 (final S1 code commit)
+Run sequentially on 2026-12-01 with tests/s1/smoke-at.sh (git archive export, xvfb-run -a, disposable state) and tests/s1/launch-check.sh.
+Event lines: s1-events-7797d8ddcb.txt, full-events-7797d8ddcb.txt, composer-events-7797d8ddcb.txt. Raw logs: evidence/s1/raw/final-*-7797d8ddcb.log (not committed).
+
+## unit tests: python3 -B -m unittest discover -s tests
+    Ran 72 tests in 1.709s
+    OK
+
+## s1
+    {"event": "smoke-pass", "mode": "--smoke-s1"}
+    {"event": "smoke-pass", "mode": "--smoke-s1-restart"}
+    real	3m35.408s
+    exit=0
+    {"cards": 1, "event": "single-question-one-card", "intelligence": false, "jobs": 0, "node": "Root", "other_user_actions": 0}
+    {"agent_working": true, "event": "quick-capture-while-working", "fixture_input": true, "inference": false, "last_finished_turn": true, "nodes_created": 0, "operations": 0, "ordinal": 3, "origin": "node_level", "precision": "approximate"}
+    {"boundary_state": "completed", "detail": null, "event": "wp6-check1-fork-while-busy", "later_turn_state_at_call": "running", "outcome": "completed", "provider": "forked", "reason": null}
+    {"child": "01a2312b-9178-7a33-b3d2-c9e53cde798e", "event": "fork-at-turn-3", "fixture_keystrokes": true, "inherited": 3, "marker": true, "own": 1, "own_lifecycle": "completed", "parent_unchanged": true, "receipt": "Observed"}
+    {"completed": null, "event": "owner-killed-mid-turn", "lifecycle": "unknown", "provider_status": "interrupted"}
+    {"agent_texts": 42, "digest": "37a7febd21a2bd91", "event": "content-across-pages", "history_calls": [5, 5], "identical": true, "page_size": 10, "timeline_cards": 42, "turns": 42}
+    {"codes": ["source_missing", "boundary_not_found", "source_archived"], "event": "start-refusals", "fresh_child": "Fresh child \u00b7 no inherited history", "substituted": false}
+    {"brief": false, "collapsed": true, "event": "checkpoint-marker", "fixture_input": true, "inference": false, "later_turns_shown": true, "ordinal": 3, "outline_group": "Checkpoint \u00b7 CT_S1 Checkpoint after the multi-line turn \u00b7 turns 1\u20133"}
+    {"backlog": 6, "event": "restart-state-identical", "nodes": 10, "phase": "crash", "records": 55}
+    {"event": "partial-failure-reconciled", "outcome": "completed", "second_start_opened": true, "sessions_in_folder": 1}
+    {"changed": ["crash test task started", "its child node"], "event": "restart-state-identical", "phase": "restart"}
+    {"event": "start-after-restart", "inherited": 2, "operation": "completed", "second_start_opened_same_node": true}
+
+## full
+    {"event": "smoke-pass", "mode": "--smoke-full"}
+    {"event": "smoke-pass", "mode": "--smoke-restart"}
+    real	2m14.803s
+    exit=0
+
+## composer
+    {"event": "smoke-pass", "mode": "--smoke-composer"}
+    {"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+    real	2m34.128s
+    exit=0
+    {"event": "composer-real-outcome", "fields_added": 4, "message": "Added 4 editable suggested field(s) to Chess website. Existing fields were not changed.", "outcome": "addition", "step": "fresh-suggest-fields"}
+    {"event": "composer-real-outcome", "message": "Prompt prepared for Chess website. Review the preview before copying.", "outcome": "prepared", "step": "fresh-prepare-prompt"}
+
+## launch
+    Launch check passed: window "ContextTree | Native Codex workspace", state /home/lam.trinh/contexttree-lab/contexttree-s1/.smoke-launch-check
+    real	0m9.878s
+    exit=0
+
+Screenshots (8-bit PNG copies): screenshots/. The S1 smoke also writes s1-backlog-after-restart.png; in this run it was captured before the page repainted and shows the started node, so it is not included.

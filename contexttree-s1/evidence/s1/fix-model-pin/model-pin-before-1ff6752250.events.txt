@@ -1,0 +1,2 @@
+{"error": "{\"error\":{\"code\":400,\"message\":\"Cannot determine type of 'item'\",\"type\":\"invalid_request_error\"}}", "event": "foreign-model-turn", "fixture": true, "model": "gpt-6-luna", "saved_model": ["gpt-6-luna", "gpt-6-luna"], "stands_in_for": "/model in the TUI", "status": "failed"}
+{"event": "reopened-terminal-footer", "foreign_model_shown": true, "local_model_shown": false}

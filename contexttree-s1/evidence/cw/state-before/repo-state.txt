@@ -1,0 +1,60 @@
+## prototype
+## experiment/native-composable-workspace
+ M README.md
+ M contexttree/__main__.py
+ M contexttree/project.py
+ M contexttree/runtime.py
+ M contexttree/ui.py
+ M tests/run-smoke.sh
+ M tests/smoke.py
+?? contexttree/composer.py
+?? contexttree/responses_bridge.py
+?? tests/test_composer.py
+?? tests/test_responses_bridge.py
+a4e0a57597e44e8d81410f6d50b7f2d2fc488060
+diff-HEAD-sha256 70e51617e82c3e5401d6774210744e7d5ff3b973222d03a89c702818476bf4c0  -
+staged-diff-sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  -
+40f902a4ceb38fa0cfa4556c7ccc66f7f6035dd74c455015abb3ce2596705fe8  contexttree/composer.py
+c64b4c50081a4e9851a7614201e19a406b62df88afd1a32d62af89ee035bc8c0  contexttree/responses_bridge.py
+39b58b9e52ca86df191dae2c9877f2289306f058bedd3af0c6f4a968f083058c  tests/test_composer.py
+2695e3962ea02f4c5d94749f6f619eb47fc0e480e34997c41ff68a90a491253f  tests/test_responses_bridge.py
+## prototype all non-.git non-ignored-state files (sha256)
+34f1981a6cb8c72efe248b478acc6c7cfb35cf58644bdbb7c508661ee1e58795  ./.gitignore
+4339808291f002d01645fd48730a6d80337e8b5c1fba27f29286fa5c5d260067  ./README.md
+2885459c06eecba96022ffb6fafa4f1ac913f28c1674200b70b5336f09719117  ./contexttree/__init__.py
+596a276f93b79f4b5bf5cd46ec22c481eca2dade134241ba3c44e6bcbd3c5959  ./contexttree/__main__.py
+40f902a4ceb38fa0cfa4556c7ccc66f7f6035dd74c455015abb3ce2596705fe8  ./contexttree/composer.py
+8c02151d0fdc9feaaa7247d058fe8829c2065145a66a0572909fc0acfb708faa  ./contexttree/project.py
+c64b4c50081a4e9851a7614201e19a406b62df88afd1a32d62af89ee035bc8c0  ./contexttree/responses_bridge.py
+f1b6dd431bda3a4dcc4f816dee1dfca9466f9b558e48299ef831e4cd9c922693  ./contexttree/runtime.py
+9d93accce64eef28511584c8f1c4760bf78f9bb14007975b2e2a774e55be318e  ./contexttree/terminal.py
+db71d626b116715cfe46af4311c3b885b1c3cd92f8b4dcf0b02dcf61f689ed43  ./contexttree/ui.py
+182d1e6180f6c3a79ed26153cc8e6c6f61a82d4681089ce541f44eb63ee0c432  ./evidence/after-restart.png
+c0a57427a9256f9126cf34b14302b30333ab9613b49af9ea0e00494d27297132  ./evidence/checkpoint-draft.png
+81e6b89e12c96c58c10c8a97cb92b8b9ccbd9b61fb88a632905d968071c40d5a  ./evidence/historical-fork.png
+665ccb1102469b86ba3cf41fb8f0a3ba76dcd584b61d71c671094d352b8511b9  ./evidence/native-approval-rendered.png
+7e565a1acacd046dd4d4779d471a8838d8a56d1645a5935bb234637ed4402981  ./evidence/native-research.png
+012e41ae791ce0eb13f190b9c9278daf7f26a0c75512fb1536448697e749612b  ./evidence/prepared-prompt-observed.png
+86be2430045008bb355be55d8fa656eb10744aad7204308f60b0b2daa599abf3  ./evidence/workflow.jsonl
+24e14dd11356e117c8c28368b2933a87ddf300a704dd59714517f9c953c33931  ./reports/decision-memo.md
+18c82161a920aa4f2a248cbbd202699280ba8c3c3f46d039a5b4e7f8fdc4f83c  ./reports/product-experience-review.md
+349168c208d8bb54ea5b006ab60eb21d9d456e665618dfc6e4ed9e916cb00575  ./reports/prototype-validation.md
+d86d2a1e5662f276500a612e2d73b1d5d584ea97340a74305c11bac9cd99ecbc  ./run.sh
+251c8afe450ed8a8c5d88b7ba9724cdbc4666ae336b48f6f9f7f4451e7bc25e4  ./tests/run-smoke.sh
+21d616730e584d84e62f730923c3551b78f8b36bff74a20d547a9d5d2e2017f0  ./tests/smoke.py
+39b58b9e52ca86df191dae2c9877f2289306f058bedd3af0c6f4a968f083058c  ./tests/test_composer.py
+ad35b63856e765161e536a7c33c2a04790b3737d0de8fee3f0f923c4862d931e  ./tests/test_project.py
+2695e3962ea02f4c5d94749f6f619eb47fc0e480e34997c41ff68a90a491253f  ./tests/test_responses_bridge.py
+00eb69860f4e75508b929c6ad27f8e34d29905799bf9478f07e96fd204087c15  ./tests/test_runtime.py
+## prototype top-level entries
+.git
+.gitignore
+.lab-state
+README.md
+contexttree
+evidence
+reports
+run.sh
+tests
+## research lab
+not a git repository

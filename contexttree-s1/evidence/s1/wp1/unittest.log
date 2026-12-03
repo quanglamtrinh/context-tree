@@ -1,0 +1,63 @@
+test_backlog_and_operations_persist (test_backlog.BacklogStateTest) ... ok
+test_staleness_uses_only_existing_evidence (test_backlog.BacklogStateTest) ... ok
+test_start_is_idempotent (test_backlog.BacklogStateTest) ... ok
+test_state_machine (test_backlog.BacklogStateTest) ... ok
+test_unknown_outcome_is_reconciled_never_retried (test_backlog.BacklogStateTest) ... ok
+test_three_cases_keep_their_distinctions (test_backlog.InstructionTextTest) ... ok
+test_no_observed_claim_without_a_complete_read (test_backlog.ReceiptTest) ... ok
+test_receipts_are_bound_to_node_session_and_revision (test_backlog.ReceiptTest) ... ok
+test_all_duplicate_suggestions_are_a_graceful_no_op (test_composer.ComposerContractTest) ... ok
+test_failed_cancelled_or_stale_drafts_change_no_state (test_composer.ComposerContractTest) ... ok
+test_invalid_model_output_is_an_explicit_error (test_composer.ComposerContractTest) ... ok
+test_new_suggestions_are_added_without_overwriting (test_composer.ComposerContractTest) ... ok
+test_tool_attempt_is_refused_and_the_turn_interrupted (test_composer.ComposerContractTest) ... ok
+test_truncated_model_output_is_an_explicit_error (test_composer.ComposerContractTest) ... ok
+test_valid_draft_output_is_returned (test_composer.ComposerContractTest) ... ok
+test_empty_invalid_or_terminal_control_output_is_not_accepted (test_composer.ComposerTest) ... ok
+test_field_suggestions_do_not_overwrite_existing_or_disabled_values (test_composer.ComposerTest) ... ok
+test_paths_distinguish_node_and_completed_boundary (test_composer.ComposerTest) ... ok
+test_prepared_prompt_preserves_the_contract_and_survives_reload (test_composer.ComposerTest) ... ok
+test_a_session_bound_elsewhere_is_refused (test_identity.MismatchTest) ... ok
+test_adoption_placement_follows_provider_provenance (test_identity.MismatchTest) ... ok
+test_new_sessions_in_a_live_folder_raise_a_mismatch_without_any_choice (test_identity.MismatchTest) ... ok
+test_unbound_node_with_several_sessions_is_never_bound_automatically (test_identity.MismatchTest) ... ok
+test_partial_or_failed_reads_never_mark_absent_and_presence_never_changes_lifecycle (test_ledger.LifecycleAndPresenceTest) ... ok
+test_reconciling_twice_is_idempotent_and_incremental (test_ledger.LifecycleAndPresenceTest) ... ok
+test_running_turn_is_open_only_with_a_live_owner (test_ledger.LifecycleAndPresenceTest) ... ok
+test_child_read_before_parent_does_not_duplicate_records (test_ledger.LineageTest) ... ok
+test_fork_and_fork_of_fork_reference_origin_records_without_duplicates (test_ledger.LineageTest) ... ok
+test_reads_every_page_with_content_and_stops_cleanly_on_failure (test_ledger.PaginationTest) ... ok
+test_several_messages_none_compaction_and_interrupted_shapes (test_ledger.RecordShapeTest) ... ok
+test_long_message_is_flagged_and_never_matched (test_ledger.StorageAndReceiptTest) ... ok
+test_observed_needs_a_later_turn_exact_text_and_a_complete_read (test_ledger.StorageAndReceiptTest) ... ok
+test_persistence_round_trip_and_duplicate_detection (test_ledger.StorageAndReceiptTest) ... ok
+test_backup_is_written_first_then_the_file_is_migrated (test_migration.MigrationTest) ... ok
+test_failed_migration_refuses_and_leaves_the_file_untouched (test_migration.MigrationTest) ... ok
+test_no_backup_means_no_migration (test_migration.MigrationTest) ... ok
+test_unknown_future_schema_is_refused (test_migration.MigrationTest) ... ok
+test_capabilities_are_plain_flags (test_neutrality.NeutralityTest) ... ok
+test_domain_records_contain_no_provider_names (test_neutrality.NeutralityTest) ... ok
+test_user_facing_strings_contain_no_provider_names (test_neutrality.NeutralityTest) ... ok
+test_binding_does_not_replace_or_alias_an_exact_session (test_project.ProjectTest) ... ok
+test_compiler_rejects_terminal_controls (test_project.ProjectTest) ... ok
+test_duplicate_completion_publish_and_conflict_resolution (test_project.ProjectTest) ... ok
+test_fresh_child_copies_only_explicit_accepted_context (test_project.ProjectTest) ... ok
+test_inheritance_override_disable_and_scope_isolation (test_project.ProjectTest) ... ok
+test_reopening_makes_unpublished_handoff_stale (test_project.ProjectTest) ... ok
+test_state_roundtrip_and_interrupted_job_no_retry (test_project.ProjectTest) ... ok
+test_a_failed_round_applies_an_explicit_failure_to_each_node (test_reconcile.ReconcilerTest) ... ok
+test_results_attach_to_the_requested_node_after_a_switch (test_reconcile.ReconcilerTest) ... ok
+test_signals_are_coalesced_and_one_round_runs_at_a_time (test_reconcile.ReconcilerTest) ... ok
+test_stale_results_are_discarded (test_reconcile.ReconcilerTest) ... ok
+test_only_the_unpaired_codex_goal_is_adapted (test_responses_bridge.ResponsesAdapterTest) ... ok
+test_pinned_server_error_and_streaming_response (test_responses_bridge.ResponsesAdapterTest) ... Local model: adapted 1 unpaired goal context item(s).
+ok
+test_text_and_supported_history_remain_byte_identical (test_responses_bridge.ResponsesAdapterTest) ... ok
+test_reads_text_in_its_exact_directory (test_runtime.ArtifactScopeTest) ... ok
+test_rejects_escape_symlinks_nonregular_and_large_files (test_runtime.ArtifactScopeTest) ... ok
+test_requires_content_not_just_the_right_keys (test_runtime.CheckpointDecodeTest) ... ok
+
+----------------------------------------------------------------------
+Ran 57 tests in 0.655s
+
+OK

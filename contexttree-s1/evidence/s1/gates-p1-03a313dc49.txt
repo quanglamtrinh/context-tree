@@ -1,0 +1,28 @@
+# Priority-1 gates at commit 03a313dc496e95eff7e8701b0a961b6043a07efc
+Run sequentially on 2026-12-01T10:05Z with tests/s1/smoke-at.sh (git archive export, xvfb-run -a) and tests/s1/launch-check.sh.
+
+## full
+    {"event": "smoke-pass", "mode": "--smoke-full"}
+    {"event": "smoke-pass", "mode": "--smoke-restart"}
+    real	2m16.516s
+    exit=0
+
+## composer
+    {"event": "smoke-pass", "mode": "--smoke-composer"}
+    {"event": "smoke-pass", "mode": "--smoke-composer-restart"}
+    real	2m20.974s
+    exit=0
+    {"event": "composer-real-outcome", "fields_added": 0, "message": "The model only suggested fields already present. Existing fields were kept.", "outcome": "graceful-no-op", "step": "fresh-suggest-fields"}
+    {"event": "composer-real-outcome", "message": "Prompt prepared for Chess website. Review the preview before copying.", "outcome": "prepared", "step": "fresh-prepare-prompt"}
+
+## wp6
+    {"event": "smoke-pass", "mode": "--smoke-wp6"}
+    real	1m33.280s
+    exit=0
+
+## launch
+    Launch check passed: window "ContextTree | Native Codex workspace", state /home/lam.trinh/contexttree-lab/contexttree-s1/.smoke-launch-check
+    real	0m10.795s
+    exit=0
+
+Unit tests at 03a313dc49: Ran 68 tests, OK.

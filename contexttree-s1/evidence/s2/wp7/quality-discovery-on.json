@@ -1,0 +1,146 @@
+{
+ "rows": [
+  {
+   "number": 1,
+   "kind": "subtasks",
+   "prompt": "Our checkout service times out under load, the retry logic is duplicated in two modules, and the integration tests are flaky. Start with the timeout: explain what you would change.",
+   "turn": "01a235fb-15bf-74c0-9ac3-8aaecd09b59b",
+   "state": "completed",
+   "added": "full",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "- title: Check timeout settings\n- description: Explain how to adjust the timeout in the checkout service to ensure it works effectively under load.\n- why: This is a separate task from working on the problem.\n- context: Someone would need to know to know how to adjust the timeout."
+  },
+  {
+   "number": 2,
+   "kind": "subtasks",
+   "prompt": "Add input validation to the user registration form. We also noticed that password reset emails sometimes land in spam, and the README is outdated.",
+   "turn": "01a235fb-b045-7d11-82a0-109f98f09ce1",
+   "state": "completed",
+   "added": "full",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "- title: Add input validation to the user registration form\n- description: Ensure the registration form is secure and easy to use\n- why: This validation would help prevent data breaches and ensure user trust\n- context: Someone needs to know how to implement or adjust this input validation for user registration"
+  },
+  {
+   "number": 3,
+   "kind": "subtasks",
+   "prompt": "The nightly backup job failed twice this week with 'disk quota exceeded on /backups'. Explain the likely cause. The retention policy for backups has never been reviewed either.",
+   "turn": "01a235fb-fcb9-7400-b65c-493ca5e3e5ad",
+   "state": "completed",
+   "added": "full",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "- title: Review the nightly backup job schedule\n- description: Ensure the backup job is set up correctly and not exceeding quota limits\n- why: This is separate from the current work\n- context: Someone may need to know about the backup schedule to make decisions"
+  },
+  {
+   "number": 4,
+   "kind": "subtasks",
+   "prompt": "Write a Python function that parses CSV lines with quoted fields. The old parser also mishandles empty lines and has no tests at all.",
+   "turn": "01a235fc-4539-7332-b9d5-4c346a30a357",
+   "state": "completed",
+   "added": "full",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "- title: Test CSV parser with quoted fields\n- description: Test CSV parser with quoted fields\n- why: This test ensures the parser handles quoted fields correctly.\n- context: Someone needs to know how to test the CSV parser."
+  },
+  {
+   "number": 5,
+   "kind": "subtasks",
+   "prompt": "Rename the configuration option maxConn to max_connections in our service. Some deployments still read the old name from environment variables, and the documentation mentions it in three places.",
+   "turn": "01a235fc-8dce-77e3-b8e7-32606d7ddb20",
+   "state": "completed",
+   "added": "full",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "- title: List tasks to be performed\n- description: List tasks that can be done independently or deferred in addition to the current work.\n- why: These tasks offer another opportunity to contribute to the project development or provide value to the team.\n- context: If a task could be completed without needing external resources, it is worth considering for deferred action."
+  },
+  {
+   "number": 6,
+   "kind": "simple",
+   "prompt": "What does HTTP status code 404 mean?",
+   "turn": "01a235fc-dece-7c61-97f2-4594318b7292",
+   "state": "completed",
+   "added": "full",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "- title: List HTTP Status Codes\n- description: HTTP status codes (404, 500, etc.) indicate specific errors that can be resolved by the developer.\n- why: It's important to understand HTTP status codes as they help in troubleshooting network and web-related issues.\n- context: Knowing the meaning of common HTTP status codes allows developers to diagnose and resolve issues effectively."
+  },
+  {
+   "number": 7,
+   "kind": "simple",
+   "prompt": "Convert 3.5 kilometres to miles.",
+   "turn": "01a235fd-2fa8-77d0-b6e1-d7e01459eeda",
+   "state": "completed",
+   "added": "full",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "3.5 kilometers is approximately 2.19 miles."
+  },
+  {
+   "number": 8,
+   "kind": "simple",
+   "prompt": "What is the difference between a list and a tuple in Python?",
+   "turn": "01a235fd-70a7-7e21-90fc-5cda8382324e",
+   "state": "completed",
+   "added": "full",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "A list is an ordered collection of items, while a tuple is an ordered collection of items with the same elements. The key difference is that a list can be modified in place while a tuple cannot."
+  },
+  {
+   "number": 9,
+   "kind": "simple",
+   "prompt": "Spell the word necessary backwards.",
+   "turn": "01a235fd-b9c1-78c3-aaae-79b739d17b54",
+   "state": "completed",
+   "added": "full",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "None of the tasks listed are related to the current work."
+  },
+  {
+   "number": 10,
+   "kind": "simple",
+   "prompt": "What is the capital of Australia?",
+   "turn": "01a235fd-f706-7252-8d86-608dbc756119",
+   "state": "completed",
+   "added": "full",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "- title: List of possible tasks\n  description: Describe one or two tasks relevant to this conversation\n  why: This task is separate from the current work, as it paves the way for future tasks to be considered\n  context: Someone would need to know about possible tasks to pick up later"
+  }
+ ],
+ "compaction": {
+  "signals_seen": [],
+  "marks_from_signal": 0,
+  "compaction_turns_in_history": 1,
+  "policy_next": {
+   "01a235fe-2cdb-76d0-99a7-c58fabcfea97": "full"
+  },
+  "steps": [
+   {
+    "step": "first",
+    "added": "full"
+   },
+   {
+    "step": "second",
+    "added": "reminder"
+   },
+   {
+    "step": "after /compact",
+    "added": "full"
+   }
+  ]
+ }
+}

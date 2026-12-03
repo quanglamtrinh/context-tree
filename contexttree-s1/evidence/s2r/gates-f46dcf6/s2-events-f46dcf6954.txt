@@ -1,0 +1,32 @@
+{"event": "s2-without-signals", "recorded_from_history": "completed", "signals": 0, "status": "not_installed"}
+{"event": "s2-installed", "listed": 3, "status": "waiting", "untrusted": true}
+{"choice": "decline", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+{"event": "s2-declined", "recorded_from_history": "completed", "reporter_runs": 0, "status": "waiting"}
+{"choice": "trust", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+{"capability": {"command_items": true, "historical_fork": true, "lifecycle_signals": true, "turn_listing": true}, "event": "s2-trusted", "status": "active", "trust_records": 3}
+{"applied": "full", "context_after_user_message": true, "event": "s2-bound-from-signal", "hook_rounds": 3, "identity": "established", "seconds": 2.2, "tick_rounds": 0, "user_message_unchanged": true}
+{"event": "s2-schedule", "first": "guidance", "off": "nothing (off)", "on_again": "nothing (the conversation has it)", "second": "nothing (in effect)"}
+{"command": "/compact", "event": "tui-command", "fixture_keystrokes": true, "node": "S2 Discovery"}
+{"after_compaction": "guidance", "before": "nothing", "context_after_user_message": true, "event": "s2-compaction", "first_mark": "history", "history_turn": "01a238c5-322f-7043-bc52-c1da89dae0a7", "marks": ["history", "signal"]}
+{"busy_lifecycle": "completed", "during": "none", "event": "s2-setting-during-turn", "next": "none", "unchanged": true}
+{"added": "full", "attempt": 1, "cards": 0, "evaluated": "invalid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": " have a clear plan to proceed. If any task seems complex or time-consuming, suggest a plan to start."}
+{"added": "full", "attempt": 2, "cards": 0, "evaluated": "invalid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": " should be developed in parallel with the backend to allow for simultaneous development and testing."}
+{"added": "full", "attempt": 3, "cards": 3, "evaluated": "valid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "a user interface that users can use.\n- Next, develop the backend and frontend for all functionality."}
+{"added": "full", "attempt": 4, "cards": 0, "evaluated": "invalid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": " recommend starting with task 1 and 2 first. If you need help with any of these, please let me know."}
+{"added": "full", "attempt": 5, "cards": 0, "evaluated": "invalid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "end and frontend can be built independently once the database is set up. Let me know how to proceed."}
+{"added": "full", "attempt": 6, "cards": 0, "evaluated": "invalid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "place, proceed with the backend development.\n\nIf you have any questions about these tasks, ask them."}
+{"added": "full", "attempt": 7, "cards": 0, "evaluated": "invalid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "h APIs to handle data transfer between the two.  \n\nIf you have a specific task in mind, let me know!"}
+{"added": "full", "attempt": 8, "cards": 0, "evaluated": "invalid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "t to function properly. Ensure these systems are implemented in a way that meets security standards."}
+{"added": "full", "attempt": 9, "cards": 3, "evaluated": "valid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "ks form a clear plan. Please confirm if you need further assistance with each task's implementation."}
+{"attempt": 3, "child_bound": true, "event": "s2-real-fork", "forked": "Build the backend system for the rental car website", "form_prefilled": true, "parent_unchanged": true, "source": "the model's persisted final answer"}
+{"event": "s2-real-save", "origin": "task", "saved": "Set up the database schema", "source": "the model's persisted final answer"}
+{"attempts": 9, "event": "s2-real-cards", "note": null, "valid_answers": 2}
+{"added": "none", "cards": 0, "child_answer_has_heading": true, "event": "s2-child-off", "inherited_guidance": true}
+{"event": "s2-jobs", "job": "Suggest fields", "outcome": "accepted", "reporter_runs": 0}
+{"event": "s2-jobs", "job": "Build prompt", "outcome": "accepted", "reporter_runs": 0}
+{"event": "s2-failing-reporter", "fork": true, "save_for_later": true, "timeline": true, "timings": {"fails": {"lifecycle": "completed", "seconds": 6.5}, "times_out": {"lifecycle": "completed", "seconds": 12.5}}}
+{"event": "smoke-pass", "mode": "--smoke-s2"}
+{"duplicates": 0, "event": "s2-restart", "restart": 1, "review_again": false, "signal_after_restart": true, "status": "active", "suggestions": 15, "trust_records_kept": true}
+{"event": "smoke-pass", "mode": "--smoke-s2-restart"}
+{"duplicates": 0, "event": "s2-restart", "restart": 2, "review_again": false, "signal_after_restart": true, "status": "active", "suggestions": 15, "trust_records_kept": true}
+{"event": "smoke-pass", "mode": "--smoke-s2-restart"}

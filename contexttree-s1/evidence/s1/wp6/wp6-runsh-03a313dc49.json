@@ -1,0 +1,95 @@
+{
+ "launcher_exit": 101,
+ "attempts": [
+  {
+   "attempt": 1,
+   "turn": "01a2310c-87a5-7412-a270-9430e4c5e871",
+   "approval_requested_unanswered": false,
+   "live_command_items": []
+  },
+  {
+   "attempt": 2,
+   "turn": "01a2310d-0ed3-78c1-ac4f-b5bea2cd1c63",
+   "approval_requested_unanswered": false,
+   "live_command_items": []
+  },
+  {
+   "attempt": 3,
+   "turn": "01a2310d-4629-7662-9fd1-b7c133350127",
+   "approval_requested_unanswered": false,
+   "live_command_items": []
+  },
+  {
+   "attempt": 4,
+   "turn": "01a2310d-74ad-78b2-9a50-c3f7a57b282a",
+   "approval_requested_unanswered": false,
+   "live_command_items": []
+  },
+  {
+   "attempt": 5,
+   "turn": "01a2310d-8328-7b52-9804-d5b9ebbf88bc",
+   "approval_requested_unanswered": false,
+   "live_command_items": []
+  },
+  {
+   "attempt": 6,
+   "turn": "01a2310d-a440-7cf0-81a4-fe945212273e",
+   "approval_requested_unanswered": false,
+   "live_command_items": [
+    {
+     "event": "item/started",
+     "source": "unifiedExecStartup",
+     "status": "inProgress",
+     "exit_code": null,
+     "bubblewrap_unavailable": false
+    },
+    {
+     "event": "item/completed",
+     "source": "unifiedExecStartup",
+     "status": "failed",
+     "exit_code": 101,
+     "bubblewrap_unavailable": true
+    }
+   ]
+  }
+ ],
+ "persisted": [
+  {
+   "turn": "01a2310c-87a5-7412-a270-9430e4c5e871",
+   "kind": "conversation",
+   "commands": []
+  },
+  {
+   "turn": "01a2310d-0ed3-78c1-ac4f-b5bea2cd1c63",
+   "kind": "conversation",
+   "commands": []
+  },
+  {
+   "turn": "01a2310d-4629-7662-9fd1-b7c133350127",
+   "kind": "conversation",
+   "commands": []
+  },
+  {
+   "turn": "01a2310d-74ad-78b2-9a50-c3f7a57b282a",
+   "kind": "conversation",
+   "commands": []
+  },
+  {
+   "turn": "01a2310d-8328-7b52-9804-d5b9ebbf88bc",
+   "kind": "conversation",
+   "commands": []
+  },
+  {
+   "turn": "01a2310d-a440-7cf0-81a4-fe945212273e",
+   "kind": "conversation",
+   "commands": [
+    {
+     "origin": "agent_session_start",
+     "state": "failed",
+     "exit_code": 101
+    }
+   ]
+  }
+ ],
+ "read_complete": true
+}

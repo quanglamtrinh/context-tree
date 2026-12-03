@@ -1,0 +1,24 @@
+test_empty_invalid_or_terminal_control_output_is_not_accepted (test_composer.ComposerTest) ... ok
+test_field_suggestions_do_not_overwrite_existing_or_disabled_values (test_composer.ComposerTest) ... ok
+test_paths_distinguish_node_and_completed_boundary (test_composer.ComposerTest) ... ok
+test_prepared_prompt_preserves_the_contract_and_survives_reload (test_composer.ComposerTest) ... ok
+test_binding_does_not_replace_or_alias_an_exact_session (test_project.ProjectTest) ... ok
+test_compiler_rejects_terminal_controls (test_project.ProjectTest) ... ok
+test_duplicate_completion_publish_and_conflict_resolution (test_project.ProjectTest) ... ok
+test_fresh_child_copies_only_explicit_accepted_context (test_project.ProjectTest) ... ok
+test_inheritance_override_disable_and_scope_isolation (test_project.ProjectTest) ... ok
+test_reopening_makes_unpublished_handoff_stale (test_project.ProjectTest) ... ok
+test_state_roundtrip_and_interrupted_job_no_retry (test_project.ProjectTest) ... ok
+test_only_the_unpaired_codex_goal_is_adapted (test_responses_bridge.ResponsesAdapterTest) ... ok
+test_pinned_server_error_and_streaming_response (test_responses_bridge.ResponsesAdapterTest) ... Local model: adapted 1 unpaired goal context item(s).
+ok
+test_text_and_supported_history_remain_byte_identical (test_responses_bridge.ResponsesAdapterTest) ... ok
+test_reads_text_in_its_exact_directory (test_runtime.ArtifactScopeTest) ... ok
+test_rejects_escape_symlinks_nonregular_and_large_files (test_runtime.ArtifactScopeTest) ... ok
+test_requires_content_not_just_the_right_keys (test_runtime.CheckpointDecodeTest) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.519s
+
+OK
+exit=0

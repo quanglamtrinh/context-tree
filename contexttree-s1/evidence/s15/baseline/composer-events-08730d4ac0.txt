@@ -1,0 +1,11 @@
+{"event": "composer-real-outcome", "fields_added": 0, "message": "Drafting failed: The local model did not return valid draft JSON: the output stopped before the JSON was complete.", "outcome": "invalid-or-truncated-handled", "step": "fresh-suggest-fields"}
+{"event": "composer-real-outcome", "message": "Prompt prepared for Chess website. Review the preview before copying.", "outcome": "prepared", "step": "fresh-prepare-prompt"}
+{"event": "fresh-composer-draft", "fields": 0, "native_sessions_created": 0, "reused": true}
+{"assistant_item": "msg_3gCwgSdbLw7Elc6Jm9DUCUcQ1GP1SZoD", "event": "native-typed-turn", "node": "Chess website", "prepared": false, "thread": "01a23522-6a23-7722-a571-a0a333f5a39e", "turn": "01a23522-709b-7b70-9d2b-1e4d345c4ddb", "user_item": "01a23522-7221-7571-a3e2-58083e09c23c"}
+{"event": "composer-fixture-output", "fixture": true, "mode": "fields", "real_output": "valid-json"}
+{"event": "composer-fixture-output", "fixture": true, "mode": "prompt", "real_output": "valid-json"}
+{"event": "retained-composer-fork", "hidden_from_list": true, "manually_copied": true, "native_unchanged": true, "reused": true}
+{"event": "smoke-pass", "mode": "--smoke-composer"}
+{"event": "composer-fixture-output", "fixture": true, "mode": "prompt", "real_output": "valid-json"}
+{"event": "composer-restart", "native_unchanged": true, "prepared_restored": true, "same_archived_fork": true, "stale_copy_blocked": true}
+{"event": "smoke-pass", "mode": "--smoke-composer-restart"}

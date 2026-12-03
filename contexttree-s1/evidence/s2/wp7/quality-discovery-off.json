@@ -1,0 +1,125 @@
+{
+ "rows": [
+  {
+   "number": 1,
+   "kind": "subtasks",
+   "prompt": "Our checkout service times out under load, the retry logic is duplicated in two modules, and the integration tests are flaky. Start with the timeout: explain what you would change.",
+   "turn": "01a2362d-c59a-7d41-b6e3-046a1d73172b",
+   "state": "completed",
+   "added": "none",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "I would change the timeout in the timeout module to ensure consistency across the system and that the retry logic works seamlessly under load. Let me know how I can help."
+  },
+  {
+   "number": 2,
+   "kind": "subtasks",
+   "prompt": "Add input validation to the user registration form. We also noticed that password reset emails sometimes land in spam, and the README is outdated.",
+   "turn": "01a2362e-504a-7142-90ec-716287461b47",
+   "state": "completed",
+   "added": "none",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "I will implement input validation in the user registration form. Additionally, I will address the issue with password reset emails, ensuring they are not landing in spam. Let me update the form accordingly."
+  },
+  {
+   "number": 3,
+   "kind": "subtasks",
+   "prompt": "The nightly backup job failed twice this week with 'disk quota exceeded on /backups'. Explain the likely cause. The retention policy for backups has never been reviewed either.",
+   "turn": "01a2362e-8cf2-7c43-8672-53ceb254faf3",
+   "state": "completed",
+   "added": "none",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "The issue is likely due to a disk quota exceeding on the /backups directory, which could result in the failure of the nightly backup job. Since the retention policy has not been reviewed, this may indicate that the policy is not aligned with the current directory structure or needs to be reviewed for compliance. If the policy is correct, the failure may be due to insufficient disk space or configuration settings. Please review the retention policy and adjust the quota accordingly."
+  },
+  {
+   "number": 4,
+   "kind": "subtasks",
+   "prompt": "Write a Python function that parses CSV lines with quoted fields. The old parser also mishandles empty lines and has no tests at all.",
+   "turn": "01a2362e-d58b-79b0-b9ce-f88848957be8",
+   "state": "completed",
+   "added": "none",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "Here's a Python function that parses CSV lines with quoted fields:\n\n```python\nimport csv\n\ndef parse_csv(lines):\n    \"\"\"\n    Parses a list of CSV lines and returns a list of dictionaries.\n    Each row is a dictionary with columns mapped to their names.\n    \"\"\"\n    result = []\n    for line in lines:\n        row = {}\n        for col in line:\n            if col.startswith('\"'):\n                row[col] = line[col[2:].end()]]\n            else:\n                row[col] = line[col]\n        result.append(row)\n    return result\n```\n\nThe function:\n- Iterates over each line in the input list.\n- For each line, it creates a dictionary to hold the column values.\n- It handles quoted fields by extracting the values and appending them to the dictionary.\n- Finally, it returns the parsed list of dictionaries."
+  },
+  {
+   "number": 5,
+   "kind": "subtasks",
+   "prompt": "Rename the configuration option maxConn to max_connections in our service. Some deployments still read the old name from environment variables, and the documentation mentions it in three places.",
+   "turn": "01a2362f-2e1c-7722-a8d7-1acbd4d03fc0",
+   "state": "completed",
+   "added": "none",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "None of the provided functions can be used to perform the requested action. The task involves renaming a configuration option in a service, which is not supported by the available tools."
+  },
+  {
+   "number": 6,
+   "kind": "simple",
+   "prompt": "What does HTTP status code 404 mean?",
+   "turn": "01a2362f-676a-7120-bafe-097da6d1f2c0",
+   "state": "completed",
+   "added": "none",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "HTTP status code 404 means that the requested resource was not found. This could be due to a typo in the URL, a mislocation, or a server-side issue. If the URL is correct, you might need to check the server or network connection to ensure the resource is accessible."
+  },
+  {
+   "number": 7,
+   "kind": "simple",
+   "prompt": "Convert 3.5 kilometres to miles.",
+   "turn": "01a2362f-a858-75d2-aabc-307b6e050886",
+   "state": "completed",
+   "added": "none",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "3.5 kilometers is approximately 2.2 miles."
+  },
+  {
+   "number": 8,
+   "kind": "simple",
+   "prompt": "What is the difference between a list and a tuple in Python?",
+   "turn": "01a2362f-dd9f-72c2-952b-958505e3069d",
+   "state": "completed",
+   "added": "none",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "In Python, a **list** is an ordered collection of items that can be added or removed in a particular order. A **tuple**, on the other hand, is also an ordered collection, but it is made of **immutable elements**, meaning that the order and elements in a tuple cannot change once it's created. \n\nFor example:\n- A list could be `['apple', 'banana']` and a tuple like `('apple', 'banana')`.\n- A list is like a set of numbers, while a tuple is like a set of names."
+  },
+  {
+   "number": 9,
+   "kind": "simple",
+   "prompt": "Spell the word necessary backwards.",
+   "turn": "01a23630-2a6f-7d43-acc5-15702cbc06bd",
+   "state": "completed",
+   "added": "none",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "The word necessary backwards is **\"takinew\"**."
+  },
+  {
+   "number": 10,
+   "kind": "simple",
+   "prompt": "What is the capital of Australia?",
+   "turn": "01a23630-5fe3-7d72-b64f-b2bf4fff74e5",
+   "state": "completed",
+   "added": "none",
+   "block": "none",
+   "items": [],
+   "detail": "The answer has no suggestion block.",
+   "answer": "Australia's capital is Sydney."
+  }
+ ],
+ "compaction": {}
+}

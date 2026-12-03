@@ -1,0 +1,7 @@
+{"choice": "trust", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2R Hook first", "screen": "the agent's own hook review screen"}
+{"command": "/compact", "event": "tui-command", "fixture_keystrokes": true, "node": "S2R Hook first"}
+{"after_compaction": "again", "discovery_off": "nothing", "event": "s2r-hook-delivery", "first": "separate message after the unchanged user message", "later": "nothing"}
+{"event": "s2r-prepared-turn", "fixture_keystrokes": true, "guidance_included": false, "line": "Task guidance will be added by the hook when you send this prompt.", "node": "S2R Never both hook", "pasted": true}
+{"case": "the hook delivers; the prepared prompt carries nothing", "event": "s2r-never-both", "guidance_count": 1}
+{"case": "hooks became available after the prompt was copied with the guidance", "event": "s2r-never-both", "guidance_count": 1, "hook_added": false}
+{"event": "smoke-pass", "mode": "--smoke-s2r-hooks"}

@@ -1,0 +1,6 @@
+# State before (evidence/s15/state-before, 2026-12-01T20:54:45-08:00) and after (evidence/s15/state-after, 2026-12-01T22:27:56-08:00)
+Method: tests/s1/state_snapshot.sh (INV-1's read-only snapshot, as S1 used it).
+repo-state.txt: IDENTICAL (sha256 8683223c8dd8f37b…)
+runtime-listing.tsv: IDENTICAL (sha256 abe6f7bc56a5d04a…)
+runtime-key-sha256.txt: IDENTICAL (sha256 d40edb9ea069e525…)
+runtime listing entries: 6982 (sizes and modification times of codex-cli/ and product-inference/)

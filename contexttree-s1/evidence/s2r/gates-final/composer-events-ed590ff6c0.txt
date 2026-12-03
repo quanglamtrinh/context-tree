@@ -1,0 +1,8 @@
+{"event": "composer-real-outcome", "message": "4 suggestion(s) for Chess website are shown below the fields. None is used until you add it.", "outcome": "accepted", "step": "fresh-suggest-fields"}
+{"event": "composer-real-outcome", "message": "The model's text was not used: it contains text that belongs to ContextTree rather than to your request (undecided aspect). Nothing was changed. Retry, or use Assemble without AI.", "outcome": "rejected", "step": "fresh-build-prompt"}
+{"event": "fresh-jobs-leave-nothing", "fields_added": 0, "native_sessions": 0, "private_sessions": 0}
+{"assistant_item": "msg_8C203E6umgP5OPRnwbi5ENWJzEr3HWB5", "event": "native-typed-turn", "node": "Chess website", "prepared": false, "thread": "01a238ea-966b-7a92-b96f-3dc51aae6263", "turn": "01a238ea-9d42-77e1-90e9-e75bb4c77013", "user_item": "01a238ea-9ed1-7b21-b402-0add559ce1a2"}
+{"classified": "accepted", "event": "retained-composer-fork", "hidden_from_list": true, "mechanism": "fork", "native_unchanged": true, "output_tokens": 72, "reused": true}
+{"event": "smoke-pass", "mode": "--smoke-composer"}
+{"event": "composer-restart", "native_unchanged": true, "same_archived_fork": true}
+{"event": "smoke-pass", "mode": "--smoke-composer-restart"}

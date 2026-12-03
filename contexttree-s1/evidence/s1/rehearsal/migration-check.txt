@@ -1,0 +1,8 @@
+# Migration launch in the rehearsal clone after step 3 (S1 tip 7797d8d)
+Command: cd .smoke-rehearsal && CT_LAB_RUNTIME=~/contexttree-lab/agent-integration-poc/sandbox/runtime CT_LAUNCH_STATE=.smoke-migrate CT_LAUNCH_FRESH=0 bash tests/s1/launch-check.sh <out>
+Window title: ContextTree | Native Codex workspace
+Exit code after SIGTERM to its own tree: 0
+
+Backup project.json.schema1-backup-20261201T104258948001Z: mode 0o600, schema 1, sha256 efa994bf3151c4d4… equals the schema 1 file written by the pre-S1 code
+project.json: schema 2; node "Rehearsal root" bound to codex:native:5f01aa97-a164-459f-a025-6f8b4905945f with cwd /work/.sessions/fb2882c3-aa56-42d1-a23c-bcee02ee7339; origin fresh; backlog 0; operations 0
+ledger.json created: True

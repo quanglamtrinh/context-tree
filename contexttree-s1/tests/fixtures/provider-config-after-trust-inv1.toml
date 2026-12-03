@@ -1,0 +1,57 @@
+model = "ct-qwen3"
+model_provider = "ct_local"
+model_instructions_file = "/profile/instructions.txt"
+model_context_window = 12288
+model_reasoning_effort = "low"
+approval_policy = "on-request"
+sandbox_mode = "read-only"
+web_search = "disabled"
+check_for_update_on_startup = false
+
+[agents]
+enabled = false
+[analytics]
+enabled = false
+[features]
+shell_snapshot = false
+[model_providers.ct_local]
+name = "ContextTree local model"
+base_url = "http://127.0.0.1:38643/v1"
+wire_api = "responses"
+requires_openai_auth = false
+request_max_retries = 0
+stream_max_retries = 0
+[projects."/work"]
+trust_level = "trusted"
+
+[tui]
+screen_reader_detection_done = true
+
+[hooks.state]
+
+[hooks.state."/profile/codex/hooks.json:pre_compact:0:0"]
+trusted_hash = "sha256:a67d152caf3b3fa31b57f834a491031d8d00757dbd33a8ae5049e20a8633d523"
+
+[hooks.state."/profile/codex/hooks.json:post_compact:0:0"]
+trusted_hash = "sha256:6603bfef394c4bca330ca9f9a5cba9430011f2cfed1baf932fbe75689320faef"
+
+[hooks.state."/profile/codex/hooks.json:session_start:0:0"]
+trusted_hash = "sha256:ccdc5dd46ace0d67200e592577ad948b0c2b12b2c10b7dc8fa673406df6a2784"
+
+[hooks.state."/profile/codex/hooks.json:session_end:0:0"]
+trusted_hash = "sha256:9d531d960abd8a598465485810c4c818bc8564925e670e64b8923eb603ec2172"
+
+[hooks.state."/profile/codex/hooks.json:user_prompt_submit:0:0"]
+trusted_hash = "sha256:e6b7f49576600532d7c1c4d3a7a7d260e6cc49759f3b4e67b01ddc45a85f53af"
+
+[hooks.state."/profile/codex/hooks.json:user_prompt_submit:0:1"]
+trusted_hash = "sha256:627edc515270cbd9be57b945f94f23c6e81b7fc5c581daa6c585efeb290e0310"
+
+[hooks.state."/profile/codex/hooks.json:user_prompt_submit:0:2"]
+trusted_hash = "sha256:5a6bc1660b07c9c058bc6f2b37dc011cd36f6c3464ff75ad0cbd6a8a9078d6a7"
+
+[hooks.state."/profile/codex/hooks.json:stop:0:0"]
+trusted_hash = "sha256:0c9e79dc27228ec8ad449540fa7baaed734e19ebf19347bf2f16ec9498ac44a8"
+
+[hooks.state."/profile/codex/hooks.json:interrupt:0:0"]
+trusted_hash = "sha256:cb2ad4309d0f68be466a08004d02fdfb98372613449af4d3caef6183b075972b"

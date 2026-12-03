@@ -1,0 +1,20 @@
+{"event": "s2r-prepared-turn", "fixture_keystrokes": true, "guidance_included": true, "line": "Task guidance is the last part of this prompt.", "node": "S2R Prepared", "pasted": true}
+{"beside_it": 0, "delivered": "prompt", "event": "s2r-prepared-delivery", "guidance_in_user_message": 1, "in_effect": true, "receipt": "Observed", "recorded_from": "observed"}
+{"event": "s2r-prepared-turn", "fixture_keystrokes": true, "guidance_included": false, "line": "This conversation already has the task guidance.", "node": "S2R Prepared", "pasted": true}
+{"event": "s2r-prepared-second", "guidance_included": false, "reason": "This conversation already has the task guidance."}
+{"event": "s2r-prepared-turn", "fixture_keystrokes": true, "guidance_included": true, "line": "Task guidance is the last part of this prompt.", "node": "S2R Plan 1", "pasted": true}
+{"attempt": 1, "cards": 0, "detail": "A task in the section has a title but no description.", "evaluated": "invalid", "event": "s2r-section-attempt", "guidance_included": true, "in_effect": true, "lifecycle": "completed"}
+{"event": "s2r-prepared-turn", "fixture_keystrokes": true, "guidance_included": true, "line": "Task guidance is the last part of this prompt.", "node": "S2R Plan 2", "pasted": true}
+{"attempt": 2, "cards": 0, "detail": "A task in the section has a title but no description.", "evaluated": "invalid", "event": "s2r-section-attempt", "guidance_included": true, "in_effect": true, "lifecycle": "completed"}
+{"event": "s2r-prepared-turn", "fixture_keystrokes": true, "guidance_included": true, "line": "Task guidance is the last part of this prompt.", "node": "S2R Plan 3", "pasted": true}
+{"attempt": 3, "cards": 3, "detail": "", "evaluated": "valid", "event": "s2r-section-attempt", "guidance_included": true, "in_effect": true, "lifecycle": "completed"}
+{"attempts": 3, "cards": 3, "event": "s2r-real-task-section", "note": null, "valid": true}
+{"attempt": 1, "event": "s2r-read-attempt", "in_effect": false, "lifecycle": "completed", "lists": [3]}
+{"attempts": 1, "cards": 3, "event": "s2r-read-tasks", "first_readable_attempt": 1, "read": true, "titles": ["Create the User Authentication System", "Build the Backend Service Integration", "Design the Frontend Layout"]}
+{"boundary": "source turn", "child_bound": true, "done": true, "event": "s2r-real-task-actions", "fork_at_save": false, "forked": "Build the Backend Service Integration", "parent_unchanged": true, "saved": "Design the Frontend Layout", "sent": false}
+{"discovery": "off", "event": "s2r-manual-actions", "fork": true, "hooks": "not installed", "read_tasks": true, "save_for_later": true}
+{"event": "smoke-pass", "mode": "--smoke-s2r"}
+{"duplicates": 0, "event": "s2r-restart", "restart": 1, "started": "Design the Frontend Layout", "tasks": 6}
+{"event": "smoke-pass", "mode": "--smoke-s2r-restart"}
+{"duplicates": 0, "event": "s2r-restart", "restart": 2, "started": null, "tasks": 6}
+{"event": "smoke-pass", "mode": "--smoke-s2r-restart"}

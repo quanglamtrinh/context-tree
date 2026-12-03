@@ -1,0 +1,272 @@
+[
+ {
+  "variant": "slash",
+  "run": 1,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "slash",
+  "run": 2,
+  "finish": "stop",
+  "tokens": 152,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "/RetryConfig and sync/RetryConfig hold the same three values"
+ },
+ {
+  "variant": "slash",
+  "run": 3,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "slash",
+  "run": 4,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "slash",
+  "run": 5,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "slash",
+  "run": 6,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "slash",
+  "run": 7,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "slash",
+  "run": 8,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "slash",
+  "run": 9,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "slash",
+  "run": 10,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "end_word",
+  "run": 1,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "end_word",
+  "run": 2,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "end_word",
+  "run": 3,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "end_word",
+  "run": 4,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "end_word",
+  "run": 5,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "end_word",
+  "run": 6,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "end_word",
+  "run": 7,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "end_word",
+  "run": 8,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "end_word",
+  "run": 9,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "end_word",
+  "run": 10,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "rule",
+  "run": 1,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "rule",
+  "run": 2,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "rule",
+  "run": 3,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "rule",
+  "run": 4,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "rule",
+  "run": 5,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "rule",
+  "run": 6,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "rule",
+  "run": 7,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "rule",
+  "run": 8,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "rule",
+  "run": 9,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ },
+ {
+  "variant": "rule",
+  "run": 10,
+  "finish": "stop",
+  "tokens": 24,
+  "ends_with_closing": false,
+  "exact": false,
+  "tail": "the clock, so I fixed the fixture to give each test its own."
+ }
+]

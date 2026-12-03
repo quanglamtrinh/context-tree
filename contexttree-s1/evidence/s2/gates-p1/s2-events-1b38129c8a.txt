@@ -1,0 +1,7 @@
+{"event": "s2-without-signals", "recorded_from_history": "completed", "signals": 0, "status": "not_installed"}
+{"event": "s2-installed", "listed": 3, "status": "waiting", "untrusted": true}
+{"choice": "decline", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+{"event": "s2-declined", "recorded_from_history": "completed", "reporter_runs": 0, "status": "waiting"}
+{"choice": "trust", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+{"capability": {"command_items": true, "historical_fork": true, "lifecycle_signals": true, "turn_listing": true}, "event": "s2-trusted", "status": "active", "trust_records": 3}
+{"applied": "full", "context_after_user_message": true, "event": "s2-bound-from-signal", "hook_rounds": 3, "identity": "established", "seconds": 2.2, "tick_rounds": 0, "user_message_unchanged": true}

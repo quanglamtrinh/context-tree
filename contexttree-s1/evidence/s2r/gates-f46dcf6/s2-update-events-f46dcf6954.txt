@@ -1,0 +1,7 @@
+{"child_keeps_working": true, "event": "s2-update-published", "in_parent_timeline": true, "parent_session_file_unchanged": true, "parent_turns_unchanged": true}
+{"contains_update": true, "event": "prompt-sent", "fixture_keystrokes": true, "node": "S2 Parent"}
+{"delivery": "observed unchanged", "event": "s2-update-sent", "receipt": "Observed", "sent_in": ["050adf7729a6"]}
+{"currency": "superseded", "delivery": "observed unchanged", "event": "s2-update-replaced", "kept": true, "provenance": true, "status": "superseded after it was sent"}
+{"event": "smoke-pass", "mode": "--smoke-s2-update"}
+{"currency": "superseded", "delivery": "observed", "event": "s2-update-restart", "intact": true, "status": "superseded after it was sent"}
+{"event": "smoke-pass", "mode": "--smoke-s2-update-restart"}

@@ -1,0 +1,21 @@
+
+## 0. Disposable clone of the original, reproducing its uncommitted work
+/home/lam.trinh/contexttree-lab/contexttree-prototype diff-HEAD sha256 70e51617e82c3e5401d6774210744e7d5ff3b973222d03a89c702818476bf4c0
+/home/lam.trinh/contexttree-lab/contexttree-s1/.smoke-rehearsal diff-HEAD sha256 70e51617e82c3e5401d6774210744e7d5ff3b973222d03a89c702818476bf4c0
+status identical
+
+## 0b. A genuine schema 1 state written by the clone's pre-S1 code (synthetic; not the original's .lab-state)
+schema 1 state written: 1 marker
+
+## 1. Fetch the S1 branch from the working copy as a local branch (no remote is added)
+7797d8d S1 Timeline: markers wrap, so a long title never widens a card
+
+## 2. Read-only check: the uncommitted work equals the snapshot commit
+IDENTICAL: 27 files in the working tree equal snapshot f2b66caf7f1adcf62a3357a69e953726b79a41c8
+
+## 3. Stage the uncommitted work (proven identical to the snapshot), then switch to the S1 branch
+Switched to branch 's1/implementation'
+## s1/implementation
+HEAD equals the S1 tip
+working tree clean (ignored state kept)
+ignored state untouched by the switch

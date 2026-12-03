@@ -1,0 +1,14 @@
+# Final gates, repeated runs at c2f149a82f47e8e6b45b2c7b8d26de277ce3b98a (task S2), run on 2026-12-02
+Run sequentially with tests/s15/gates.sh (git archive export, tests/s1/smoke-at.sh, xvfb-run -a, disposable state) and tests/s1/launch-check.sh. Raw logs: evidence/s2/raw/gates-final-rerun (not committed).
+
+## exits and durations
+    s2-nav exit=0 seconds=138
+    s2 exit=0 seconds=491
+
+## s2
+    {"event": "smoke-pass", "mode": "--smoke-s2"}
+    {"event": "smoke-pass", "mode": "--smoke-s2-restart"}
+    {"event": "smoke-pass", "mode": "--smoke-s2-restart"}
+
+## s2-nav
+    {"event": "smoke-pass", "mode": "--smoke-s2-nav"}

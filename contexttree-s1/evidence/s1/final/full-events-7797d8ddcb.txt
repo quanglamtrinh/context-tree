@@ -1,0 +1,17 @@
+{"assistant_item": "msg_UNy3JSXcP3fUBexQ3ENpS1wzxt3Dnjck", "event": "native-typed-turn", "node": "Parent", "prepared": false, "thread": "01a2312e-2315-7783-8a5b-d285b2dcc550", "turn": "01a2312e-2ae8-7a53-bd76-6b7b70c7d606", "user_item": "01a2312e-2d68-7802-b7c4-a7cc1a03f07b"}
+{"assistant_item": "msg_jbtW6jSFp1la8vZigX31mVSHfwQrHhTZ", "event": "native-typed-turn", "node": "Research", "prepared": false, "thread": "01a2312e-925f-7401-bbff-8a8c565c649c", "turn": "01a2312e-990d-7010-8b4b-994549db54ca", "user_item": "01a2312e-99e2-7bb2-9c72-b32bf3a49d7b"}
+{"event": "native-switch-and-resize", "native_height": 661, "native_width": 816, "same_processes": true}
+{"assistant_item": "msg_cOFpMCs8m4GyDhr6cXfHpicHXHfJ3m5A", "event": "native-typed-turn", "node": "Research", "prepared": false, "thread": "01a2312e-925f-7401-bbff-8a8c565c649c", "turn": "01a2312e-c2ca-7dc2-829f-0e73eab036a5", "user_item": "01a2312e-c467-7553-97ae-7d937585b1a6"}
+{"draft_summary": "The expiry time for CT_R4_RESEARCH is 45 seconds, as per the standard policy.", "event": "restricted-checkpoint-draft", "source": "01a2312e-990d-7010-8b4b-994549db54ca", "unchanged": true, "usage": {"cacheWriteInputTokens": 0, "cachedInputTokens": 66, "inputTokens": 3179, "outputTokens": 105, "reasoningOutputTokens": 0, "totalTokens": 3284}}
+{"event": "checkpoint-cancelled", "no_draft": true, "status": "Cancelled"}
+{"accepted": "45 seconds", "event": "local-publication", "native_parent_unchanged": true}
+{"assistant_item": "msg_OEc7twDRAIy9iSvvUpjGCL3oI9UIBy13", "event": "native-typed-turn", "node": "Implementation", "prepared": true, "thread": "01a2312f-5893-71e3-a65f-4a5bba209728", "turn": "01a2312f-617e-7233-9e94-0989e9d57803", "user_item": "01a2312f-6287-74a3-a0e6-31e00d8edefd"}
+{"artifact_hash": "fb9952f2da8bf53b2f73f4539e7edeb23ce6dec1c7cf1161ee262d29c118e9da", "conflict": "30 seconds", "event": "artifact-and-conflict", "retained": "45 seconds"}
+{"assistant_item": "msg_Aeug9fecUN3VugvoJJo1FyfetVTEauSt", "event": "native-typed-turn", "node": "Historical alternative", "prepared": false, "thread": "01a2312f-7f20-7401-8bb9-3701c518b2c8", "turn": "01a2312f-91af-77e0-9c45-ac13d2f82d16", "user_item": "01a2312f-9382-7651-ac26-4729f3e6efc8"}
+{"event": "resource-sample", "shared_memory_can_be_counted_multiple_times": true, "summed_rss_kib": {"codex": 709232, "llama-server": 2578748, "python3": 167948, "xterm": 64548}, "terminals": 4}
+{"cutoff": "01a2312e-990d-7010-8b4b-994549db54ca", "event": "historical-fork", "fork": "01a2312f-7f20-7401-8bb9-3701c518b2c8", "later_excluded": true, "original": "01a2312e-925f-7401-bbff-8a8c565c649c"}
+{"assistant_item": "msg_PRD4F8GTkGa9mWUjJqosA7Gc3y65meYB", "event": "native-typed-turn", "node": "Parent", "prepared": true, "thread": "01a2312e-2315-7783-8a5b-d285b2dcc550", "turn": "01a2312f-c5c0-7401-af20-54b3fc05ba80", "user_item": "01a2312f-c6cf-78d2-a550-f4b4e4027c53"}
+{"event": "smoke-pass", "mode": "--smoke-full"}
+{"artifact": true, "checkpoints": true, "event": "restart-recovered", "exact_mappings": 4, "governance": true}
+{"draft_retained": true, "event": "missing-exact-session", "no_replacement_launched": true, "shown_unavailable": true}
+{"event": "smoke-pass", "mode": "--smoke-restart"}

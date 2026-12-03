@@ -1,0 +1,6 @@
+{"1_launcher_starts": {"bubblewrap_unavailable": false, "exit_code": 0, "stderr": ""}, "2_read_only_command": {"exit_code": 0, "stderr": "", "stdout": [".", ".."]}, "3_write_denied": {"exit_code": 1, "file_created": false, "mount_writable_without_sandbox": true, "stderr": "/usr/bin/sh: line 1: ct-sandbox-write-probe: Read-only file system\n"}, "event": "wp6-mechanism"}
+{"approval_requested_unanswered": true, "attempt": 1, "commands": [], "event": "wp6-attempt", "turn": "01a2361c-4472-7771-942b-0013124585e3"}
+{"approval_requested_unanswered": true, "attempt": 2, "commands": [], "event": "wp6-attempt", "turn": "01a2361c-c1a0-73e3-99c1-df7797675373"}
+{"approval_requested_unanswered": false, "attempt": 3, "commands": [{"command": "/usr/bin/bash -lc 'ls -a'", "exit_code": 0, "source": "unifiedExecStartup", "status": "completed"}], "event": "wp6-attempt", "turn": "01a2361c-d0c7-71a0-b5e3-c2f5b4d62bac"}
+{"event": "wp6-model", "model_command": {"attempt": 3, "prompts": 3, "reason": null, "verified": true}, "recorded": {"output_fetched": true, "recorded_commands": [{"command": "/usr/bin/bash -lc 'ls -a'", "exit_code": 0, "origin": "agent_session_start"}], "turn_details_lists_it": true, "verified": true}}
+{"event": "smoke-pass", "mode": "--smoke-wp6"}

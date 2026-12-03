@@ -1,0 +1,7 @@
+{"choice": "trust", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Nav A", "screen": "the agent's own hook review screen"}
+{"command": "/new", "event": "tui-command", "fixture_keystrokes": true, "node": "S2 Nav A"}
+{"choice": "Use current Git worktree", "dialog": "Where should the new conversation run?", "event": "provider-dialog-answered", "fixture_keystrokes": true}
+{"confirmed": true, "copy_paused": true, "event": "nav-new-same-folder", "names": "01a23643-0ef8-7161-afe4-77ce74348251", "rebound": false}
+{"adopted": "Adopted \u00b7 CT_NAV_NEW Reply with exactly: ct_nav_new. No tools.", "event": "nav-adopt-keep-terminal", "original_kept": true, "terminal_moved": true}
+{"command": "/new", "event": "tui-command", "fixture_keystrokes": true, "node": "Adopted \u00b7 CT_NAV_NEW Reply with exactly: ct_nav_new. No tools."}
+{"choice": "Create new Git worktree", "dialog": "Where should the new conversation run?", "event": "provider-dialog-answered", "fixture_keystrokes": true}

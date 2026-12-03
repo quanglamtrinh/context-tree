@@ -1,0 +1,14 @@
+{
+ "backup": "project.json.schema3-backup-20261202T095445955703Z",
+ "backup_identical": true,
+ "schema": [
+  3,
+  4
+ ],
+ "nodes": 12,
+ "node_fields_unchanged": true,
+ "discovery": "off, no consent",
+ "saved_tasks": 6,
+ "operations": 7,
+ "provider_config_changed_lines": 1
+}

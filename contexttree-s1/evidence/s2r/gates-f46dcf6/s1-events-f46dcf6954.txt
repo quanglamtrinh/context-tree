@@ -1,0 +1,21 @@
+{"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Root", "ordinal": 1, "pasted": false, "text_sha": "5955024eaad95285"}
+{"cards": 1, "event": "single-question-one-card", "intelligence": false, "jobs": 0, "node": "Root", "other_user_actions": 0}
+{"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Root", "ordinal": 2, "pasted": false, "text_sha": "869df82c4a7bdaf8"}
+{"event": "saved-for-later", "inference": false, "item": "3dd59bfd-4e6f-4cb3-a8d6-e3e2c29f66ed", "nodes_created": 0, "operations": 0, "ordinal": 2}
+{"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Root", "ordinal": 3, "pasted": true, "text_sha": "8cbb71596f6b422f"}
+{"event": "user-command-turn", "exit_code": 0, "ordinal": 4, "origin": "user", "short": "ls -a"}
+{"agent_working": true, "event": "quick-capture-while-working", "fixture_input": true, "inference": false, "last_finished_turn": true, "nodes_created": 0, "operations": 0, "ordinal": 3, "origin": "node_level", "precision": "approximate"}
+{"agent_result": false, "event": "running-then-interrupted", "fixture_keystrokes": true, "lifecycle": "interrupted", "ordinal": 5, "working_seen": true}
+{"boundary_state": "completed", "detail": null, "event": "wp6-check1-fork-while-busy", "later_turn_state_at_call": "running", "outcome": "completed", "provider": "forked", "reason": null}
+{"completed_while_selected": "Busy fork", "event": "unselected-live-node-reconciled", "lifecycle": "completed", "node": "Root"}
+{"child": "01a238b6-8189-7ae3-b5d8-2ee9a34fc2c8", "event": "fork-at-turn-3", "fixture_keystrokes": true, "inherited": 3, "marker": true, "own": 1, "own_lifecycle": "completed", "parent_unchanged": true, "receipt": "Observed"}
+{"event": "s1-turn", "fixture_keystrokes": true, "kind": "conversation", "lifecycle": "completed", "node": "Second", "ordinal": 1, "pasted": false, "text_sha": "d242fea46c7818ed"}
+{"event": "unselected-live-node-reconciled", "lifecycle": "completed", "node": "Root", "selected": "Second"}
+{"event": "two-nodes-complete", "root_turns": 7, "second_turns": 1}
+{"event": "harness-unbound-session-in-folder", "fixture": true, "node": "Second", "session": "01a238b6-f310-73b0-8a74-b5fe6bbda4a7", "stands_in_for": "/new + first prompt"}
+{"candidates": 1, "copy_paused": true, "event": "possible-mismatch", "rebound": false, "records_unchanged": true, "terminal_live": true}
+{"answer": "yes", "event": "confirmation-answered", "fixture": true, "title": "Close the terminal?"}
+{"bound": true, "candidate_state": "kept", "event": "mismatch-reopen"}
+{"event": "harness-unbound-session-in-folder", "fixture": true, "node": "Second", "session": "01a238b7-318e-7ea1-a711-068b0227c27e", "stands_in_for": "/new + first prompt"}
+{"answer": "yes", "event": "confirmation-answered", "fixture": true, "title": "Close the terminal?"}
+{"adopted": "01a238b7-318e-7ea1-a711-068b0227c27e", "event": "mismatch-adopt", "kept_candidates": 1, "original_bound": true, "placement": "sibling"}

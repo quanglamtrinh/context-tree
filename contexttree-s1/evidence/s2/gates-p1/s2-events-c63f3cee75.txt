@@ -1,0 +1,24 @@
+{"event": "s2-without-signals", "recorded_from_history": "completed", "signals": 0, "status": "not_installed"}
+{"event": "s2-installed", "listed": 3, "status": "waiting", "untrusted": true}
+{"choice": "decline", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+{"event": "s2-declined", "recorded_from_history": "completed", "reporter_runs": 0, "status": "waiting"}
+{"choice": "trust", "commands_exactly_contexttree": true, "event": "provider-review-answered", "fixture_keystrokes": true, "listed": 3, "node": "S2 Root", "screen": "the agent's own hook review screen"}
+{"capability": {"command_items": true, "historical_fork": true, "lifecycle_signals": true, "turn_listing": true}, "event": "s2-trusted", "status": "active", "trust_records": 3}
+{"applied": "full", "context_after_user_message": true, "event": "s2-bound-from-signal", "hook_rounds": 3, "identity": "established", "seconds": 2.2, "tick_rounds": 0, "user_message_unchanged": true}
+{"event": "s2-schedule", "first": "full", "off": "none", "on_again": "full", "second": "reminder"}
+{"command": "/compact", "event": "tui-command", "fixture_keystrokes": true, "node": "S2 Discovery"}
+{"after_compaction": "full", "before": "reminder", "context_after_user_message": true, "event": "s2-compaction", "first_mark": "history", "history_turn": "01a2361f-9d2f-7813-81b8-367e68dcd31d", "marks": ["history", "signal"]}
+{"busy_lifecycle": "completed", "during": "reminder", "event": "s2-setting-during-turn", "next": "none", "unchanged": true}
+{"added": "full", "attempt": 1, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "istency across different systems.\n- context: Someone needs to know this detail to confirm alignment."}
+{"added": "full", "attempt": 2, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "alysis later.  \n  context: Someone needs to know that the logs are in the correct format to proceed."}
+{"added": "full", "attempt": 3, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "for debugging\n  context: Someone needs to know about the logging format to continue with the project"}
+{"added": "full", "attempt": 4, "cards": 0, "evaluated": "incomplete", "event": "s2-block-attempt", "lifecycle": "completed", "tail": " A log format check ensures that all systems operate with consistent and predictable log structures."}
+{"added": "full", "attempt": 5, "cards": 1, "evaluated": "valid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "\n  context: Someone would need to know to know if the log is correct for the task\n[/suggested-tasks]"}
+{"added": "full", "attempt": 6, "cards": 1, "evaluated": "valid", "event": "s2-block-attempt", "lifecycle": "completed", "tail": "he current work>\n  context: <what someone would need to know to pick it up later>\n[/suggested-tasks]"}
+{"attempt": 5, "child_bound": true, "event": "s2-real-fork", "forked": "Check the log format", "form_prefilled": true, "parent_unchanged": true, "source": "the model's persisted final answer"}
+{"event": "s2-real-save", "origin": "suggested", "saved": "<short name for the task>", "source": "the model's persisted final answer"}
+{"attempts": 6, "event": "s2-real-cards", "note": null, "valid_answers": 2}
+{"added": "none", "cards": 0, "child_answer_has_block": true, "event": "s2-child-off", "inherited_instruction": true}
+{"event": "s2-jobs", "job": "Suggest fields", "reporter_runs": 0}
+{"event": "s2-failing-reporter", "save_for_later": true, "timeline": true, "timings": {"fails": {"lifecycle": "completed", "seconds": 4.0}, "times_out": {"lifecycle": "completed", "seconds": 13.1}}}
+{"event": "smoke-pass", "mode": "--smoke-s2"}

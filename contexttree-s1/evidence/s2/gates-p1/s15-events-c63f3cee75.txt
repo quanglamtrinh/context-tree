@@ -1,0 +1,14 @@
+{"event": "s15-native-turn", "fixture_keystrokes": true, "lifecycle": "completed"}
+{"error": null, "event": "s15-suggest-real", "input_tokens": 794, "kind": "suggest", "limit": 1024, "message": "2 suggestion(s) for Fix API validation are shown below the fields. None is used until you add it.", "output_tokens": 125, "result": "accepted", "seconds": 7.6, "session": "01a2361b-569c-72c1-a050-2652408a7fe0"}
+{"error": null, "event": "s15-build-real", "input_tokens": 910, "kind": "build", "limit": 1024, "message": "Prompt built for Fix API validation: an AI-written draft. Review it before you copy it. 3 suggestion(s) were added below the fields; none is applied until you add it.", "output_tokens": 175, "result": "accepted", "seconds": 9.0, "session": "01a2361b-7601-7113-b2b1-608880a8f407"}
+{"error": null, "event": "s15-build-real", "input_tokens": 912, "kind": "build", "limit": 1024, "message": "Prompt built for Fix API validation: an AI-written draft. Review it before you copy it. 4 suggestion(s) were added below the fields; none is applied until you add it.", "output_tokens": 204, "result": "accepted", "seconds": 9.9, "session": "01a2361b-9b1f-7620-874d-3e58ae46b579"}
+{"event": "s15-second-job-clean", "input_tokens": [910, 912], "same_request": true, "sessions_differ": true}
+{"applied": false, "event": "s15-cancel", "result": "cancelled", "seconds_to_stop": 0.2}
+{"event": "s15-isolation", "job_requests": 4, "native_sessions": 1, "native_turns_unchanged": true, "new_sessions": 0, "output_budget": 1024, "private_sessions": 0, "session_tree_unchanged": true, "tools_declared": 0}
+{"error": null, "event": "s15-build-real", "input_tokens": 809, "kind": "build", "limit": 1024, "message": "Prompt built for Send check: an AI-written draft. Review it before you copy it. 1 suggestion(s) were added below the fields; none is applied until you add it.", "output_tokens": 63, "result": "accepted", "seconds": 6.5, "session": "01a2361b-cdbb-7ef2-b859-72ca3b1f0e3f"}
+{"event": "s15-copy-submit", "fixture_keystrokes": true, "kind": "built", "receipt": "Observed", "right_node": true, "right_revision": true, "turn": "completed"}
+{"added": {"Business model": ["One-off purchases", "example"], "Pages in scope": ["Home and catalogue", "user"], "Target audience": ["", null]}, "dismissed": ["payments"], "event": "s15-suggestions-ui", "fixture_suggestions": true, "undecided": ["Target audience"]}
+{"event": "s15-quit-while-pending", "job_running": true, "kind": "fields"}
+{"event": "smoke-pass", "mode": "--smoke-s15"}
+{"event": "s15-restart-intact", "inputs": true, "pending_suggestions": 10, "preview_restored": true, "revisions": 4}
+{"event": "smoke-pass", "mode": "--smoke-s15-restart"}
