@@ -36,6 +36,22 @@ def finding(key: str, value: str) -> Finding:
 
 
 class NewNodeObjectiveTest(Stage2TestCase):
+    def test_new_root_uses_final_title_only_on_create(self):
+        from unittest.mock import patch
+
+        def fill(dialog):
+            title = dialog.findChild(ui.QtWidgets.QLineEdit)
+            objective = dialog.findChild(ui.QtWidgets.QPlainTextEdit)
+            title.setText("First title")
+            self.assertEqual(objective.toPlainText(), "")
+            title.setText("Final title")
+            self.assertEqual(objective.toPlainText(), "")
+            return ui.QtWidgets.QDialog.Accepted
+
+        with patch.object(ui.QtWidgets.QDialog, "exec_", fill):
+            self.window.node_dialog(False)
+        self.assertEqual(self.window.active().task, "Final title")
+
     def test_prepare_uses_title_when_the_new_objective_is_blank(self):
         root = self.window.create_node("  Review checkout  ", None, " \n\t")
         self.assertEqual(root.task, "Review checkout")

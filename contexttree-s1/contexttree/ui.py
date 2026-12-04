@@ -2794,7 +2794,7 @@ class Workspace(QtWidgets.QMainWindow):
         dialog = QtWidgets.QDialog(self)
         dialog.setWindowTitle("Fresh child" if parent else "New root")
         layout = QtWidgets.QFormLayout(dialog)
-        name, objective = QtWidgets.QLineEdit(), editor("Leave blank to use the title as the objective.", 95)
+        name, objective = QtWidgets.QLineEdit(), editor("", 95)
         layout.addRow("Title", name)
         layout.addRow("Objective", objective)
         choices = QtWidgets.QListWidget()
