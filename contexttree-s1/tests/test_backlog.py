@@ -136,7 +136,7 @@ class ReceiptTest(unittest.TestCase):
     def test_receipts_are_bound_to_node_session_and_revision(self):
         # CW Section 4.4: a revision is observed only once it was copied, from a message sent after its Copy.
         project, ledger = Project(), Ledger()
-        node = project.create("Fork", task="Work only on this task here.")
+        node = project.create("Fork", objective="Work only on this task here.")
         receipt = project.prepare_receipt(node, started=False)
         self.assertIsNone(receipt.session, "prepared before the node is bound")
         session = new_id()
@@ -148,12 +148,12 @@ class ReceiptTest(unittest.TestCase):
         self.observe(ledger, session, new_id(), receipt.text + "\n  ", receipt.copied_at + 5000)
         self.assertTrue(project.observe_receipts(node, ledger))
         self.assertEqual((receipt.state, receipt.source.thread), ("Observed", session))
-        uncopied = project.create("Uncopied", task="Another exact text.")
+        uncopied = project.create("Uncopied", objective="Another exact text.")
         project.bind(uncopied, new_id())
         never = project.prepare_receipt(uncopied, started=False)
         self.observe(ledger, uncopied.thread, new_id(), never.text, never.prepared_at + 5000)
         self.assertFalse(project.observe_receipts(uncopied, ledger), "a revision never copied is never observed")
-        other = project.create("Other", task="Work only on this task here.")
+        other = project.create("Other", objective="Work only on this task here.")
         project.bind(other, new_id())
         moved = project.prepare_receipt(other, started=False)
         project.record_copy(other, moved, moved.text, False)
@@ -166,7 +166,7 @@ class ReceiptTest(unittest.TestCase):
 
     def test_no_observed_claim_without_a_complete_read(self):
         project, ledger = Project(), Ledger()
-        node = project.create("Root", task="Exact text.")
+        node = project.create("Root", objective="Exact text.")
         session = new_id()
         project.bind(node, session)
         receipt = project.prepare_receipt(node, started=False)

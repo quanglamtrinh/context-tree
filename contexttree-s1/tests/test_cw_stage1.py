@@ -98,7 +98,7 @@ class TitlesAndDuplicatesTest(Stage1TestCase):
                                                              "website"))
         self.assertTrue(child.intent.startswith("Create a customer review system for the book store website\n\nThis "
                                                 "conversation continues"), "no description is invented")
-        self.assertEqual(child.task, child.title)
+        self.assertEqual(child.objective, child.title)
         card = self.cards(record)
         next(c for c in card.suggestion_cards.values() if c.suggestion.position == 2).save_button.click()
         card.form_submit.click()

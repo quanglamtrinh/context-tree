@@ -4,7 +4,7 @@
 # pending suggestions, selected context and receipts), opened once by the starting commit's own launcher so that it
 # holds everything a person's state holds. A copy of it is then launched with the build of <commit> exactly as a person
 # would (bash run.sh, via tests/s1/launch-check.sh). Disposable copies only; nothing else is touched.
-# Checks: an identical backup is written before migration; project.json becomes schema 6 with additions only (every
+# Checks: an identical backup is written before migration; project.json becomes schema 7 with the Objective rename and CW additions (every
 # field, description, suggestion, selection and receipt kept; receipts kept as snapshots without inputs); the provider
 # configuration keeps everything but ContextTree's own changing entries; the window appears.
 # Usage: tests/cw/migration-check.sh <commit> <outdir>
@@ -65,7 +65,9 @@ def contains(new, old):
     return new == old
 
 
-assert (before["schema"], after["schema"]) == (5, 6)
+assert (before["schema"], after["schema"]) == (5, 7)
+for row in before["nodes"].values():
+    row["objective"] = row.pop("task")
 assert set(after) == set(before)
 for key in set(before) - {"schema"}:
     assert contains(after[key], before[key]), key
@@ -81,7 +83,7 @@ changed = [(a, b) for a, b in zip(config_before, config_after) if a != b]
 assert all(a.startswith("base_url = ") and b.startswith("base_url = ") for a, b in changed), changed
 assert len(config_after) == len(config_before), "the provider configuration lost or gained entries"
 nodes = after["nodes"].values()
-summary = {"backup": backups[0].name, "backup_identical": True, "backup_mode": "0600", "schema": [5, 6],
+summary = {"backup": backups[0].name, "backup_identical": True, "backup_mode": "0600", "schema": [5, 7],
            "earlier_content_unchanged": True, "added_to_nodes": ["intent"],
            "added_to_receipts": ["copied_at", "snapshot"], "nodes": len(after["nodes"]),
            "project_fields": len(after["fields"]), "node_fields": sum(len(n["fields"]) for n in nodes),

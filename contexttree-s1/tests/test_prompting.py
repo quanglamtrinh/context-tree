@@ -51,7 +51,7 @@ class AssembleTest(unittest.TestCase):
 
     def test_deterministic_and_only_what_was_added(self):
         project = Project(fields=[Field("Constraints", "No network.")])
-        grand = project.create("Shop", task="Run an online shop.")
+        grand = project.create("Shop", objective="Run an online shop.")
         grand.fields = [Field("Audience", "Adults")]
         node = project.create("Checkout", grand.id, "Build the checkout page.")
         node.fields = [Field("Earlier", "never sent by itself")]
@@ -81,7 +81,7 @@ class AssembleTest(unittest.TestCase):
 
     def test_the_objective_is_the_request_only_while_the_intent_is_empty_and_no_turn_is_its_own(self):
         project = Project()
-        node = project.create("Bookstore", task="Build the product catalogue with search.")
+        node = project.create("Bookstore", objective="Build the product catalogue with search.")
         self.assertEqual(project.compile(node, False)[1], "Build the product catalogue with search.")
         with self.assertRaisesRegex(ValueError, re.escape(NO_REQUEST_STARTED)):
             project.compile(node, True)
@@ -89,7 +89,7 @@ class AssembleTest(unittest.TestCase):
         self.assertEqual(project.compile(node, True)[1], "Now add paging to the search results.")
         empty = project.create("Empty")
         self.assertEqual(project.compile(empty, False)[1], "Empty")
-        empty.task = ""  # An objective can be cleared after creation.
+        empty.objective = ""  # An objective can be cleared after creation.
         with self.assertRaisesRegex(ValueError, re.escape(NO_REQUEST)):
             project.compile(empty, False)
 
@@ -97,7 +97,7 @@ class AssembleTest(unittest.TestCase):
 class OutputContractTest(unittest.TestCase):
     def test_every_prepared_text_is_free_of_internal_text(self):
         project = Project(fields=[Field("Constraints", "No network.")])
-        root = project.create("Root", task="Investigate expiry handling.")
+        root = project.create("Root", objective="Investigate expiry handling.")
         cases = {
             "assembled": "Investigate expiry handling.",
             "fork": fork_instruction("Try 30 s", "Compare with 45 s.", "Root", 3),
@@ -171,7 +171,7 @@ class RevisionTest(unittest.TestCase):
 
     def test_an_assembled_objective_is_not_copyable_once_the_conversation_has_a_turn_of_its_own(self):
         project = Project()
-        node = project.create("Bookstore", task="Build the product catalogue.")
+        node = project.create("Bookstore", objective="Build the product catalogue.")
         receipt = project.prepare_receipt(node, started=False)
         self.assertIs(project.prepared_receipt(node, False), receipt)
         self.assertIsNone(project.prepared_receipt(node, True), "the objective is never sent again")
@@ -207,7 +207,7 @@ class RevisionTest(unittest.TestCase):
 class InputsTest(unittest.TestCase):
     def test_empty_and_switched_off_fields(self):
         project = Project(fields=[Field("Tone", "Formal")])
-        node = project.create("Site", task="Create a site.")
+        node = project.create("Site", objective="Create a site.")
         node.fields = [Field("Earlier", "x")]
         node.prompt_fields = [Field("Payments", ""), Field("Audience", "Adults"), Field("Tone", "Casual", False)]
         inputs = project.prompt_inputs(node, False)
@@ -221,14 +221,14 @@ class InputsTest(unittest.TestCase):
         self.assertEqual(normalize_name("  Target_audience: "), normalize_name("target-Audience"))
         self.assertNotEqual(normalize_name("Scope"), normalize_name("Scope of work"))
         project = Project(fields=[Field("Target audience", "Adults")])
-        node = project.create("Site", task="Create a site.")
+        node = project.create("Site", objective="Create a site.")
         node.fields = [Field("Earlier", "")]
         node.prompt_fields = [Field("Pages", ""), Field("Tone", "x", False)]
         self.assertEqual(project.field_names(node), {"pages", "tone"}, "only the fields added to this prompt")
 
     def test_defaults_and_earlier_fields_are_added_by_choice_as_copies(self):
         project = Project(fields=[Field("Constraints", "No network.")])
-        node = project.create("Site", task="Create a site.")
+        node = project.create("Site", objective="Create a site.")
         node.fields = [Field("Audience", "Adults")]
         default = project.add_to_draft(node, project.fields[0], "default")
         earlier = project.add_to_draft(node, node.fields[0], "earlier")

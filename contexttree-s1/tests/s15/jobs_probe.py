@@ -61,7 +61,7 @@ def tap() -> None:
 def job(runtime: Runtime, kind: str, name: str, number: int) -> dict:
     title, description, fields = INPUTS[name]
     project = Project()
-    node = project.create(title, task=description)
+    node = project.create(title, objective=description)
     node.fields = [Field(n, v) for n, v in fields]
     with lock:
         requests.clear()

@@ -4,6 +4,12 @@ ContextTree is a Linux desktop workspace for organizing real Codex sessions. Sel
 
 ## Run Codex with a hosted OpenAI model
 
+CW-F1 is implemented and pending user acceptance. New nodes initialize Objective from the trimmed supplied text, or
+from Title when it is blank. Title, Objective and Intent can then be edited independently.
+The persisted node field is now `objective`. On first opening schema 1–6 state, the existing migration mechanism
+writes a mode-0600 backup before updating to schema 7. Old Objective values, including empty text and whitespace,
+are preserved exactly. See [CW-F1 implementation and acceptance](reports/cw-f1-report.md).
+
 ContextTree can start the native Codex terminal and App Server with the built-in OpenAI provider. Codex handles model selection, sign-in, tool approvals and streaming. The hosted launcher uses a dedicated profile. The offline Qwen launcher remains the default.
 
 On this Windows workspace, open Ubuntu with `wsl -d Ubuntu-24.04`, then run these commands in the Linux shell:

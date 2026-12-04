@@ -147,7 +147,7 @@ def run_case(runtime: Runtime, name: str) -> dict:
     global current
     (title, task, fields), mode, fork = CASES[name]
     project = Project()
-    node = project.create(title, task=task)
+    node = project.create(title, objective=task)
     node.fields = [Field(n, v) for n, v in fields]
     cwd = runtime.prepare(node.id)
     source, native = None, None

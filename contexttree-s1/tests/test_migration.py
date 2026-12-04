@@ -21,6 +21,13 @@ S2R_NODE = {"guidance_copied", "guidance_left_out"}
 CW_NODE = {"intent"}
 
 
+def expected_objectives(data):
+    """Express legacy node fields using their current name for preservation comparisons."""
+    for row in data["nodes"].values():
+        row["objective"] = row.pop("task")
+    return data
+
+
 def contains(new, old) -> bool:
     """``new`` holds everything ``old`` holds, unchanged; dictionaries, also nested ones, may only have gained keys."""
     if isinstance(old, dict):
@@ -72,7 +79,7 @@ class MigrationTest(unittest.TestCase):
         [backup] = self.backups()
         self.assertEqual(backup.read_bytes(), raw)
         self.assertEqual(stat.S_IMODE(backup.stat().st_mode), 0o600)
-        self.assertEqual(json.loads(self.path.read_text())["schema"], 6)  # CW: schema 1 now migrates to 6
+        self.assertEqual(json.loads(self.path.read_text())["schema"], 7)  # Supported schemas now migrate to 7
         parent, child = project.nodes[PARENT], project.nodes[CHILD]
         self.assertEqual((parent.thread, parent.cwd), (THREAD, f"/work/.sessions/{PARENT}"))
         self.assertEqual((child.origin.kind, child.kind), ("fork", "Historical fork"))
@@ -100,7 +107,7 @@ class MigrationTest(unittest.TestCase):
         self.assertEqual(self.path.read_bytes(), raw)
 
     def test_unknown_future_schema_is_refused(self):
-        raw = self.write({**schema1(), "schema": 7})  # CW: 6 is the current schema, so 7 is the unknown one
+        raw = self.write({**schema1(), "schema": 8})  # The next schema is unsupported.
         with self.assertRaisesRegex(ValueError, "Unsupported ContextTree state version"):
             load(self.path)
         self.assertEqual((self.path.read_bytes(), self.backups()), (raw, []))
@@ -125,12 +132,12 @@ class SchemaTwoMigrationTest(unittest.TestCase):
                     old.unlink()
                 raw = (FIXTURES / name).read_bytes()
                 self.path.write_bytes(raw)
-                before = json.loads(raw)
+                before = expected_objectives(json.loads(raw))
                 project = load(self.path)
                 [backup] = self.backups()
                 self.assertEqual(backup.read_bytes(), raw)
                 self.assertEqual(stat.S_IMODE(backup.stat().st_mode), 0o600)
-                self.assertEqual(json.loads(self.path.read_text())["schema"], 6)  # CW: 2 now migrates to 6
+                self.assertEqual(json.loads(self.path.read_text())["schema"], 7)  # Supported schemas now migrate to 7
                 self.assertEqual([(f.name, f.value, f.enabled, f.origin) for f in project.fields],
                                  [(f["name"], f["value"], f["enabled"], None) for f in before["fields"]])
                 self.assertEqual(set(project.nodes), set(before["nodes"]))
@@ -167,7 +174,7 @@ class SchemaTwoMigrationTest(unittest.TestCase):
             node["receipts"][0].pop("text")
         raw = (json.dumps(data, indent=2) + "\n").encode()
         self.path.write_bytes(raw)
-        with self.assertRaisesRegex(MigrationError, "could not be migrated to schema 6"):  # CW: current is 6
+        with self.assertRaisesRegex(MigrationError, "could not be migrated to schema 7"):  # Current schema is 7
             load(self.path)
         self.assertEqual(self.path.read_bytes(), raw)
         [backup] = self.backups()
@@ -194,13 +201,13 @@ class SchemaThreeMigrationTest(unittest.TestCase):
                     old.unlink()
                 raw = (FIXTURES / name).read_bytes()
                 self.path.write_bytes(raw)
-                before = json.loads(raw)
+                before = expected_objectives(json.loads(raw))
                 project = load(self.path)
                 [backup] = self.backups()
                 self.assertEqual(backup.read_bytes(), raw)
                 self.assertEqual(stat.S_IMODE(backup.stat().st_mode), 0o600)
                 after = json.loads(self.path.read_text())
-                self.assertEqual(after["schema"], 6)  # CW: 3 now migrates to 6
+                self.assertEqual(after["schema"], 7)  # Supported schemas now migrate to 7
                 added_project = {"discovery_consent", "applied", "task_suggestions", "compactions", "updates"}
                 added_node = {"discovery", "discovery_epoch", "update_context", "job_running", "interrupted"}
                 self.assertEqual(set(after) - set(before), added_project | S2R_PROJECT)
@@ -227,7 +234,7 @@ class SchemaThreeMigrationTest(unittest.TestCase):
         data["backlog"][0]["source_node"] = new_id()
         raw = (json.dumps(data, indent=2) + "\n").encode()
         self.path.write_bytes(raw)
-        with self.assertRaisesRegex(MigrationError, "could not be migrated to schema 6"):  # CW: current is 6
+        with self.assertRaisesRegex(MigrationError, "could not be migrated to schema 7"):  # Current schema is 7
             load(self.path)
         self.assertEqual(self.path.read_bytes(), raw)
         [backup] = self.backups()
@@ -267,13 +274,13 @@ class SchemaFourMigrationTest(unittest.TestCase):
                     old.unlink()
                 raw = (FIXTURES / name).read_bytes()
                 self.path.write_bytes(raw)
-                before = json.loads(raw)
+                before = expected_objectives(json.loads(raw))
                 project = load(self.path)
                 [backup] = self.backups()
                 self.assertEqual(backup.read_bytes(), raw)
                 self.assertEqual(stat.S_IMODE(backup.stat().st_mode), 0o600)
                 after = json.loads(self.path.read_text())
-                self.assertEqual((before["schema"], after["schema"]), (4, 6))
+                self.assertEqual((before["schema"], after["schema"]), (4, 7))
                 self.assertEqual(set(after) - set(before), S2R_PROJECT)
                 for key in set(before) - {"schema"}:
                     self.assertTrue(contains(after[key], before[key]), key)
@@ -326,7 +333,7 @@ class SchemaFourMigrationTest(unittest.TestCase):
         data["applied"][0].pop("added")
         raw = (json.dumps(data, indent=2) + "\n").encode()
         self.path.write_bytes(raw)
-        with self.assertRaisesRegex(MigrationError, "could not be migrated to schema 6"):
+        with self.assertRaisesRegex(MigrationError, "could not be migrated to schema 7"):
             load(self.path)
         self.assertEqual(self.path.read_bytes(), raw)
         [backup] = self.backups()
@@ -362,13 +369,13 @@ class SchemaFiveMigrationTest(unittest.TestCase):
         return sorted(Path(self.work.name).glob("project.json.schema5-backup-*"))
 
     def test_backup_first_then_only_additions(self):
-        before = json.loads(self.raw)
+        before = expected_objectives(json.loads(self.raw))
         project = load(self.path)
         [backup] = self.backups()
         self.assertEqual(backup.read_bytes(), self.raw)
         self.assertEqual(stat.S_IMODE(backup.stat().st_mode), 0o600)
         after = json.loads(self.path.read_text())
-        self.assertEqual((before["schema"], after["schema"]), (5, 6))
+        self.assertEqual((before["schema"], after["schema"]), (5, 7))
         self.assertEqual(set(after) - set(before), set())
         for key in set(before) - {"schema"}:
             self.assertTrue(contains(after[key], before[key]), key)
@@ -386,7 +393,7 @@ class SchemaFiveMigrationTest(unittest.TestCase):
         project = load(self.path)
         root = next(n for n in project.nodes.values() if n.title == "Bookstore")
         child = next(n for n in project.nodes.values() if n.title == "Catalogue")
-        self.assertEqual(root.task, "Build an online bookstore with a catalogue and a cart.", "the objective text")
+        self.assertEqual(root.objective, "Build an online bookstore with a catalogue and a cart.", "the objective text")
         self.assertIn("Book lovers", child.receipts[0].text, "the fixture's child prompt carried the parent's field")
         for node in (root, child):
             for started in (True, False):
@@ -416,11 +423,49 @@ class SchemaFiveMigrationTest(unittest.TestCase):
         next(iter(data["nodes"].values()))["receipts"][0].pop("text")
         raw = (json.dumps(data, indent=2) + "\n").encode()
         self.path.write_bytes(raw)
-        with self.assertRaisesRegex(MigrationError, "could not be migrated to schema 6"):
+        with self.assertRaisesRegex(MigrationError, "could not be migrated to schema 7"):
             load(self.path)
         self.assertEqual(self.path.read_bytes(), raw)
         [backup] = self.backups()
         self.assertEqual(backup.read_bytes(), raw)
+
+
+class SchemaSixMigrationTest(unittest.TestCase):
+    def test_rename_preserves_all_values_and_backup_and_roundtrips(self):
+        raw = (FIXTURES / "schema6-cw-f1.json").read_bytes()
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "project.json"
+            path.write_bytes(raw)
+            project = load(path)
+            expected = expected_objectives(json.loads(raw))
+            expected["schema"] = 7
+            self.assertEqual(json.loads(path.read_text()), expected)
+            [backup] = path.parent.glob("project.json.schema6-backup-*")
+            self.assertEqual(backup.read_bytes(), raw)
+            self.assertEqual(stat.S_IMODE(backup.stat().st_mode), 0o600)
+            self.assertEqual(load(path), project)
+            self.assertEqual(len(list(path.parent.glob("*backup-*"))), 1)
+            self.assertTrue(any(n.objective == "" for n in project.nodes.values()))
+
+    def test_missing_invalid_and_conflicting_objectives_refuse_without_replacing_state(self):
+        for issue in ("missing", "invalid", "conflict"):
+            with self.subTest(issue=issue), tempfile.TemporaryDirectory() as work:
+                data = json.loads((FIXTURES / "schema6-cw-f1.json").read_bytes())
+                row = next(iter(data["nodes"].values()))
+                if issue == "missing":
+                    row.pop("task")
+                elif issue == "invalid":
+                    row["task"] = None
+                else:
+                    row["objective"] = row["task"]
+                raw = json.dumps(data).encode()
+                path = Path(work) / "project.json"
+                path.write_bytes(raw)
+                with self.assertRaises(MigrationError):
+                    load(path)
+                self.assertEqual(path.read_bytes(), raw)
+                [backup] = path.parent.glob("*backup-*")
+                self.assertEqual(backup.read_bytes(), raw)
 
 
 class SchemaFourRecordsTest(unittest.TestCase):

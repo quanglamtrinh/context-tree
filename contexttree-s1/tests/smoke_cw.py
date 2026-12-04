@@ -72,7 +72,7 @@ def job(window, node, start, name: str):
 
 def state(project, node) -> dict:
     return json.loads(json.dumps({
-        "intent": node.intent, "task": node.task, "fields": [asdict(f) for f in node.fields],
+        "intent": node.intent, "objective": node.objective, "fields": [asdict(f) for f in node.fields],
         "draft": [asdict(f) for f in node.prompt_fields], "suggestions": [asdict(s) for s in node.suggestions],
         "dismissed": node.dismissed, "receipts": [asdict(r) for r in node.receipts], "revision": node.revision,
         "defaults": [asdict(f) for f in project.fields]}))

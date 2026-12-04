@@ -52,14 +52,14 @@ def output(data, tokens=150):
 def kept(project, node):
     """What no Suggest fields run may touch."""
     return copy.deepcopy((project.fields, node.fields, node.prompt_fields, node.dismissed, node.receipts,
-                          node.revision, node.intent, node.task))
+                          node.revision, node.intent, node.objective))
 
 
 class SuggestTest(unittest.TestCase):
     def setUp(self):
         self.project = Project()
-        self.site = self.project.create("Clothes website", task="Create a clothes website.")
-        self.fix = self.project.create("Fix API validation", task=A4_OBJECTIVE)
+        self.site = self.project.create("Clothes website", objective="Create a clothes website.")
+        self.fix = self.project.create("Fix API validation", objective=A4_OBJECTIVE)
 
     def suggest(self, node, data, tokens=150, *, cancelled=False, error=None):
         key = suggest_key(self.project.prompt_inputs(node, False))
@@ -180,7 +180,7 @@ class SuggestTest(unittest.TestCase):
         self.assertEqual(ground("Keep the public API unchanged.", A4_OBJECTIVE), "keep the public API unchanged")
         self.assertIsNone(ground("keep the API stable", A4_OBJECTIVE))
         self.assertIsNone(ground("...", A4_OBJECTIVE))
-        node = self.project.create("Payments", task="Add a checkout.")
+        node = self.project.create("Payments", objective="Add a checkout.")
         node.intent = "Take card payments in euros."
         node.context = [Finding(new_id(), node.id, new_id(), "Provider", "The shop uses Stripe for cards.",
                                 Source(new_id(), new_id(), "i", "Assistant", "x"), "Accepted")]
@@ -225,7 +225,7 @@ class SuggestTest(unittest.TestCase):
 
     def test_the_request_holds_only_the_allowed_inputs(self):
         project = Project(fields=[Field("Default", "CT_DEFAULT")])
-        parent = project.create("Shop", task="CT_PARENT_OBJECTIVE")
+        parent = project.create("Shop", objective="CT_PARENT_OBJECTIVE")
         parent.fields = [Field("Parent rule", "CT_PARENT_VALUE")]
         node = project.create("Site", parent.id, "Create a site.")
         node.intent = "Add the product page."

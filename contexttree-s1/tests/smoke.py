@@ -326,7 +326,7 @@ def restart(window):
     window.project.bind(unavailable, new_id())
     window.open_active(explicit=True)
     wait(lambda: unavailable.id in window.unavailable, "Unavailable state not shown", 18)
-    assert unavailable.id not in window.terminals and unavailable.task.startswith("Saved")
+    assert unavailable.id not in window.terminals and unavailable.objective.startswith("Saved")
     emit("missing-exact-session", shown_unavailable=True, no_replacement_launched=True, draft_retained=True)
 
 

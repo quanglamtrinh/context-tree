@@ -1,0 +1,310 @@
+{
+  "name": "CW migration fixture",
+  "fields": [
+    {
+      "name": "Constraints",
+      "value": "No network access.",
+      "enabled": true,
+      "origin": "user",
+      "basis": null,
+      "source": null
+    },
+    {
+      "name": "Tone",
+      "value": "Formal",
+      "enabled": false,
+      "origin": "user",
+      "basis": null,
+      "source": null
+    }
+  ],
+  "nodes": {
+    "3edea06c-30b4-4de1-8dff-7e433fedc809": {
+      "id": "3edea06c-30b4-4de1-8dff-7e433fedc809",
+      "title": "Bookstore",
+      "parent": null,
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "18eb800c-d3d6-4b53-8a61-8576f783da2a",
+        "cwd": "/work/.sessions/3edea06c-30b4-4de1-8dff-7e433fedc809"
+      },
+      "origin": {
+        "kind": "fresh",
+        "source_node": null,
+        "boundary": null,
+        "basis": null,
+        "item": null,
+        "suggestion": null
+      },
+      "archived": false,
+      "task": "  Preserve exact objective.\nSecond line.  ",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [
+        {
+          "name": "Audience",
+          "value": "Book lovers",
+          "enabled": true,
+          "origin": "user",
+          "basis": null,
+          "source": null
+        },
+        {
+          "name": "Budget",
+          "value": "",
+          "enabled": true,
+          "origin": "user",
+          "basis": null,
+          "source": null
+        }
+      ],
+      "prompt_fields": [
+        {
+          "name": "Format",
+          "value": "Numbered steps",
+          "enabled": true,
+          "origin": "user",
+          "basis": null,
+          "source": null
+        },
+        {
+          "name": "Deadline",
+          "value": "",
+          "enabled": true,
+          "origin": "user",
+          "basis": null,
+          "source": null
+        },
+        {
+          "name": "Testing",
+          "value": "Unit tests for the cart.",
+          "enabled": true,
+          "origin": "user",
+          "basis": null,
+          "source": null
+        }
+      ],
+      "context": [
+        {
+          "id": "35f7a4b4-cf9b-432a-80c6-2d3800d6b223",
+          "child": "3edea06c-30b4-4de1-8dff-7e433fedc809",
+          "checkpoint": "3220be76-c780-4751-b996-2d3fd08de85e",
+          "key": "Database",
+          "value": "Use PostgreSQL for the catalogue.",
+          "source": {
+            "thread": "18eb800c-d3d6-4b53-8a61-8576f783da2a",
+            "turn": "5b8f4649-a147-4053-ba10-1f1a61c03008",
+            "item": "item-1",
+            "role": "Assistant",
+            "excerpt": "Use PostgreSQL for the catalogue."
+          },
+          "state": "Accepted",
+          "completion_revision": 0,
+          "artifacts": [],
+          "outstanding": ""
+        }
+      ],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "be6c929f3f11",
+          "text": "Build an online bookstore with a catalogue and a cart.\n\nRequirements:\n- Constraints: No network access.\n- Audience: Book lovers\n- Format: Numbered steps\n\nBackground from earlier work:\n- Database: Use PostgreSQL for the catalogue.",
+          "state": "Observed",
+          "source": {
+            "thread": "18eb800c-d3d6-4b53-8a61-8576f783da2a",
+            "turn": "88ad9a91-7549-423f-a74d-efa38d24a2b6",
+            "item": "14b86573-b0bd-4b0a-878f-37aec514f080",
+            "role": "User",
+            "excerpt": "Build an online bookstore with a catalogue and a cart.\n\nRequirements:\n- Constraints: No network access.\n- Audience: Book lovers\n- Format: Numbered steps\n\nBackground from earlier work:\n- Database: Use PostgreSQL for the catalogue."
+          },
+          "composer_input": null,
+          "method": "Assembled without AI",
+          "session": "18eb800c-d3d6-4b53-8a61-8576f783da2a",
+          "prepared_at": 1796276504915,
+          "kind": "assembled",
+          "inputs": "assemble:259c7637191b71fd4ce54b08d4c37af358aca4224fd4e0e4ca7b5eed5fcc929f",
+          "copied": null,
+          "guidance": null,
+          "updates": [],
+          "copied_at": null,
+          "snapshot": {
+            "earlier": true
+          }
+        },
+        {
+          "version": "54d044dadb55",
+          "text": "Build an online bookstore with a catalogue and a cart.\n\nRequirements:\n- Constraints: No network access.\n- Audience: Book lovers\n- Format: Numbered steps\n- Testing: Unit tests for the cart.\n\nBackground from earlier work:\n- Database: Use PostgreSQL for the catalogue.",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": null,
+          "method": "Assembled without AI",
+          "session": "18eb800c-d3d6-4b53-8a61-8576f783da2a",
+          "prepared_at": 1796276504915,
+          "kind": "assembled",
+          "inputs": "assemble:2dd66c307f0680114c733f9b1b8a320e4983a938e1c3ee4204133e681d88aeae",
+          "copied": null,
+          "guidance": null,
+          "updates": [],
+          "copied_at": null,
+          "snapshot": {
+            "earlier": true
+          }
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null,
+      "suggestions": [
+        {
+          "name": "Payments",
+          "value": "Card payments",
+          "basis": "example",
+          "source": null,
+          "reason": "A shop needs to take money.",
+          "origin": "suggest"
+        },
+        {
+          "name": "Hosting",
+          "value": "",
+          "basis": "example",
+          "source": null,
+          "reason": "It decides the deployment.",
+          "origin": "suggest"
+        }
+      ],
+      "dismissed": [
+        "colour scheme"
+      ],
+      "revision": 1,
+      "previous": 0,
+      "discovery": false,
+      "discovery_epoch": 0,
+      "update_context": [
+        "60f2b6f7-d107-4872-861a-08c978219b8e"
+      ],
+      "job_running": null,
+      "interrupted": null,
+      "guidance_copied": null,
+      "guidance_left_out": null,
+      "intent": ""
+    },
+    "2f9cd5b0-51f6-44bd-b604-427729e849fa": {
+      "id": "2f9cd5b0-51f6-44bd-b604-427729e849fa",
+      "title": "Catalogue",
+      "parent": "3edea06c-30b4-4de1-8dff-7e433fedc809",
+      "session": {
+        "provider": "codex",
+        "profile": "native",
+        "id": "6770bbbc-497b-4cc6-aa9c-4c4d5c2ec6c0",
+        "cwd": "/work/.sessions/2f9cd5b0-51f6-44bd-b604-427729e849fa"
+      },
+      "origin": {
+        "kind": "fork",
+        "source_node": "3edea06c-30b4-4de1-8dff-7e433fedc809",
+        "boundary": {
+          "session": "codex:native:18eb800c-d3d6-4b53-8a61-8576f783da2a",
+          "anchor": "a9743fee-bfb5-4f8d-a547-244c5a6528ee",
+          "ordinal": 2,
+          "precision": "exact"
+        },
+        "basis": "codex-fork",
+        "item": null,
+        "suggestion": null
+      },
+      "archived": false,
+      "task": "",
+      "task_state": "Planned",
+      "verification": "Unverified",
+      "fields": [
+        {
+          "name": "Search",
+          "value": "By title and author",
+          "enabled": true,
+          "origin": "user",
+          "basis": null,
+          "source": null
+        }
+      ],
+      "prompt_fields": [],
+      "context": [],
+      "knowledge": [],
+      "handoffs": [],
+      "checkpoints": [],
+      "artifacts": [],
+      "receipts": [
+        {
+          "version": "1ac15732474b",
+          "text": "Catalogue\n\nList the books with search.\n\nThis conversation continues from \"Bookstore\" at the turn where this task was proposed (turn 2). Keep the work here on this task. Point out results or open questions that the work in \"Bookstore\" should know about.\n\nRequirements:\n- Constraints: No network access.\n- Audience: Book lovers\n- Search: By title and author",
+          "state": "Prepared",
+          "source": null,
+          "composer_input": null,
+          "method": "Assembled without AI",
+          "session": "6770bbbc-497b-4cc6-aa9c-4c4d5c2ec6c0",
+          "prepared_at": 1796276504916,
+          "kind": "assembled",
+          "inputs": "assemble:551e9594df9b61a98f0ac84af914401b4d606d01b63a96260493535a938c3ac4",
+          "copied": null,
+          "guidance": null,
+          "updates": [],
+          "copied_at": null,
+          "snapshot": {
+            "earlier": true
+          }
+        }
+      ],
+      "completion_revision": 0,
+      "on_completion": false,
+      "prepare_handoff": false,
+      "candidates": [],
+      "ready": null,
+      "suggestions": [],
+      "dismissed": [],
+      "revision": 0,
+      "previous": null,
+      "discovery": false,
+      "discovery_epoch": 0,
+      "update_context": [],
+      "job_running": null,
+      "interrupted": null,
+      "guidance_copied": null,
+      "guidance_left_out": null,
+      "intent": ""
+    }
+  },
+  "selected": "2f9cd5b0-51f6-44bd-b604-427729e849fa",
+  "intelligence": false,
+  "additional_usage": false,
+  "jobs": [],
+  "backlog": [],
+  "operations": [],
+  "discovery_consent": true,
+  "applied": [],
+  "task_suggestions": [],
+  "compactions": [],
+  "updates": [
+    {
+      "id": "60f2b6f7-d107-4872-861a-08c978219b8e",
+      "child": "2f9cd5b0-51f6-44bd-b604-427729e849fa",
+      "parent": "3edea06c-30b4-4de1-8dff-7e433fedc809",
+      "text": "The catalogue search works.",
+      "references": [],
+      "created": "2026-12-02T20:00:00+00:00",
+      "replaces": null,
+      "superseded_by": null,
+      "superseded_at": null,
+      "sent_in": [],
+      "marker_anchor": null,
+      "sent_before_superseded": false,
+      "included_in": []
+    }
+  ],
+  "consent_version": "guidance-1",
+  "guidance_since": 1796276504915,
+  "schema": 6
+}

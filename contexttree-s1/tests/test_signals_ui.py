@@ -414,7 +414,7 @@ class CardsTest(SignalsTestCase):
                                                                    [codex.observe_turn(t) for t in child_turns]))
         child = self.project.nodes[op.child]
         self.assertEqual((suggestion.state, suggestion.node, child.thread), ("forked", child.id, fork))
-        self.assertIn("Make the timeout test deterministic", child.task)
+        self.assertIn("Make the timeout test deterministic", child.objective)
         self.assertIn("tests/test_timeout.py sleeps 2 s", child.intent)
         from contexttree.prompting import internal_text
         self.assertEqual(internal_text(self.project.current(child).text), [])

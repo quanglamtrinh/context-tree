@@ -160,7 +160,7 @@ class WorkspaceTest(unittest.TestCase):
                                                                                 self.node.id))
         # CW: the child's objective is the task's description; its first draft's intent is the prepared first
         # instruction, unchanged.
-        self.assertEqual(child.task, "Clock skew.")
+        self.assertEqual(child.objective, "Clock skew.")
         self.assertTrue(child.intent.startswith("Edge cases"))
         self.assertIn("saved for later on", child.intent)
         self.assertEqual(self.window.ready_receipt(child).text, child.intent)
@@ -181,10 +181,19 @@ class WorkspaceTest(unittest.TestCase):
         self.assertTrue(self.window.op_fresh_button.isVisibleTo(self.window))
         child = self.window.start_fresh_child(self.node, self.record(1), item.boundary, item.title, item=item)
         self.assertEqual((child.origin.kind, child.session, item.state), ("fresh_child", None, "started"))
+        self.assertEqual(child.objective, item.title)
         self.assertIn("No earlier conversation history is available", child.intent)
         self.assertIn("> You: turn 2", child.intent)
         self.assertEqual(child.ready.case, "fresh_child")
         self.assertEqual(internal_text(self.window.ready_receipt(child).text), [], "S1.5 output contract")
+
+    def test_fresh_child_initializes_an_explicit_objective_without_replacing_its_intent(self):
+        child = self.window.start_fresh_child(
+            self.node, self.record(1), {"ordinal": 2}, "Edge cases", "  Inspect clock skew.  ")
+        self.assertEqual(child.objective, "Inspect clock skew.")
+        self.assertIn("No earlier conversation history is available", child.intent)
+        self.assertEqual(child.ready.case, "fresh_child")
+        self.assertEqual(self.project.current(child).text, child.intent)
 
     def test_unknown_outcome_is_reconciled_not_retried(self):
         source = self.session
@@ -234,7 +243,7 @@ class WorkspaceTest(unittest.TestCase):
         self.assertTrue(any(text.startswith("Saved here → From the card") for text in labels), labels)
 
     def test_a_build_attaches_to_its_node_after_a_switch_and_is_never_retried(self):
-        other = self.project.create("Other", task="Other task.")
+        other = self.project.create("Other", objective="Other task.")
         self.node.intent = "Fix incorrect support status for unsupported methods."
         release, calls = threading.Event(), []
         built = json.dumps({"prompt": "Trace the support-status calculation, find the failure mechanism, then fix "

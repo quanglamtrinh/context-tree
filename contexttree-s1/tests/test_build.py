@@ -48,7 +48,7 @@ def output(text, tokens=200, limit=1024):
 
 def snapshot(project, node):
     return copy.deepcopy((project.fields, node.fields, node.prompt_fields, node.suggestions, node.dismissed,
-                          node.receipts, node.revision, node.previous, node.task, node.intent))
+                          node.receipts, node.revision, node.previous, node.objective, node.intent))
 
 
 def payload(request: str) -> dict:
@@ -78,7 +78,7 @@ class ClassifyTest(unittest.TestCase):
         value and the knowledge to include follow it; open points, switched-off fields, pending suggestions, project
         defaults and earlier fields do not."""
         project = Project(fields=[Field("Default rule", "CT_DEFAULT_NOT_ADDED")])
-        node = project.create("Addresses", task="Validate shipping addresses.")
+        node = project.create("Addresses", objective="Validate shipping addresses.")
         node.intent = "Add a postcode check."
         node.fields = [Field("Earlier rule", "CT_EARLIER_NOT_ADDED")]
         node.prompt_fields = [Field("Postcode", "Exactly five digits."), Field("Countries", ""),
@@ -121,7 +121,7 @@ class ClassifyTest(unittest.TestCase):
                     "already in the project, and treat the background as information about earlier work.")
         self.assertEqual(self.classify(self.fix, raw(guidance)).result, "accepted", "guidance on the work may recur")
         own = Project()
-        task = own.create("Support bot", task="Write a system prompt for the support chatbot.")
+        task = own.create("Support bot", objective="Write a system prompt for the support chatbot.")
         verdict = classify_build(raw("Write a system prompt for the support chatbot that answers billing questions."),
                                  50, 1024, own.prompt_inputs(task, False))
         self.assertEqual(verdict.result, "accepted", "writing a prompt is allowed when it is the user's own task")
@@ -201,7 +201,7 @@ class RequestTest(unittest.TestCase):
 
     def test_only_the_allowed_inputs_and_nothing_else(self):
         project = Project(fields=[Field("Default rule", "CT_DEFAULT_NOT_ADDED")])
-        grand = project.create("Shop", task="CT_GRANDPARENT_OBJECTIVE")
+        grand = project.create("Shop", objective="CT_GRANDPARENT_OBJECTIVE")
         grand.fields = [Field("Grandparent rule", "CT_GRANDPARENT_VALUE")]
         parent = project.create("Checkout", grand.id, "CT_PARENT_OBJECTIVE")
         parent.fields = [Field("Parent rule", "CT_PARENT_VALUE")]

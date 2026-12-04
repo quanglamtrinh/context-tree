@@ -19,7 +19,7 @@ from .prompting import (
 )
 
 
-SCHEMA_VERSION = 6
+SCHEMA_VERSION = 7
 TASK_STATES = ("Planned", "In progress", "Blocked", "Completed")
 VERIFICATION_STATES = ("Unverified", "Reviewed", "Accepted")
 UUID = re.compile(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}\Z")
@@ -316,7 +316,7 @@ class Node:
     session: Binding | None = None
     origin: Origin = field(default_factory=Origin)
     archived: bool = False
-    task: str = ""
+    objective: str = ""
     task_state: str = "Planned"
     verification: str = "Unverified"
     fields: list[Field] = field(default_factory=list)
@@ -418,7 +418,7 @@ class Project:
         self.discovery_consent = given
         self.consent_version = guidance.VERSION if given else None
 
-    def create(self, title: str, parent: str | None = None, task: str = "",
+    def create(self, title: str, parent: str | None = None, objective: str = "",
                selected: Iterable[Finding] = (), *, node_id: str | None = None,
                origin: Origin | None = None) -> Node:
         title = title.strip()
@@ -432,8 +432,9 @@ class Project:
         if any(f.state != "Accepted" for f in chosen):
             raise ValueError("Only explicitly selected accepted findings can initialize a fresh child.")
         copies = [Finding(**{**vars(f), "artifacts": list(f.artifacts)}) for f in chosen]
-        objective = task if task.strip() else title
-        node = Node(node_id or new_id(), title, parent, task=objective, context=copies, origin=origin or Origin())
+        objective = objective.strip() or title
+        node = Node(id=node_id or new_id(), title=title, parent=parent, objective=objective,
+                    context=copies, origin=origin or Origin())
         if self.consented:
             node.discovery, node.discovery_epoch = True, 1
         self.nodes[node.id] = node
@@ -487,7 +488,7 @@ class Project:
         listed = tuple((f.name.strip(), ("value" if f.value.strip() else "open point") if f.enabled
                         else "switched off") for f in draft)
         knowledge = tuple((topic, detail) for _, topic, detail in self.knowledge(node))
-        return PromptInputs(node.title.strip(), node.task.strip(), node.intent.strip(), fields, open_points, knowledge,
+        return PromptInputs(node.title.strip(), node.objective.strip(), node.intent.strip(), fields, open_points, knowledge,
                             listed, started)
 
     def draft_key(self, node: Node) -> str:
@@ -873,7 +874,20 @@ def migrate_v5(data: dict) -> dict:
     return data
 
 
-MIGRATIONS = {1: migrate_v1, 2: migrate_v2, 3: migrate_v3, 4: migrate_v4, 5: migrate_v5}
+def migrate_v6(data: dict) -> dict:
+    """Rename the stored node objective, preserving its exact value and every unrelated record."""
+    data = json.loads(json.dumps(data))
+    if data.get("schema") != 6:
+        raise ValueError("Not a schema 6 state file.")
+    for row in data["nodes"].values():
+        if "objective" in row or not isinstance(row.get("task"), str):
+            raise ValueError("A schema 6 node has a missing, invalid or conflicting objective.")
+        row["objective"] = row.pop("task")
+    data["schema"] = 7
+    return data
+
+
+MIGRATIONS = {1: migrate_v1, 2: migrate_v2, 3: migrate_v3, 4: migrate_v4, 5: migrate_v5, 6: migrate_v6}
 
 
 def load(path: Path) -> Project:
@@ -924,6 +938,8 @@ def _from_current(data: dict) -> Project:
         row = dict(row)
         if row["id"] != key:
             raise ValueError("A persisted ContextTree node key does not match its node.")
+        if not isinstance(row.get("objective"), str):
+            raise ValueError("A persisted node has a missing or invalid objective.")
         if row["session"] is not None:
             row["session"] = Binding(**row["session"])
             require_id(row["session"].id)

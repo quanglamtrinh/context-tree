@@ -1780,7 +1780,8 @@ class Workspace(QtWidgets.QMainWindow):
                         task.id if task is not None and task.origin in TASK_ORIGINS else None)
         # CW: the child's objective is its title and the description it was created with (for a task, the task's
         # own); its first draft starts with the existing prepared first instruction as the intent.
-        child = self.project.create(op.title, parent, op.description.strip(), origin=origin, node_id=op.child)
+        child = self.project.create(title=op.title, parent=parent, objective=op.description,
+                                    origin=origin, node_id=op.child)
         source_title = source.title if source else "the source"
         ordinal = op.boundary.get("ordinal")
         precision = op.boundary.get("precision", "exact")
@@ -1969,12 +1970,14 @@ class Workspace(QtWidgets.QMainWindow):
         text = fresh_instruction(title, description, node.title, boundary.get("ordinal"), you, agent, gaps,
                                  boundary.get("precision", "exact"))
         try:
-            child = self.project.create(title, node.id if not node.archived else None, origin=Origin(
-                "fresh_child", node.id, boundary, None, item.id if item else None))
+            child = self.project.create(
+                title=title, parent=node.id if not node.archived else None, objective=description,
+                origin=Origin(kind="fresh_child", source_node=node.id, boundary=boundary,
+                              item=item.id if item else None))
         except ValueError as error:
             self.notify(str(error))
             return None
-        child.task, child.intent = description.strip(), text
+        child.intent = text
         receipt = self.project.prepare_receipt(child, started=False)
         child.ready = Ready("fresh_child", receipt.version)
         if item is not None:
@@ -2813,8 +2816,9 @@ class Workspace(QtWidgets.QMainWindow):
             except ValueError as error:
                 self.notify(str(error))
 
-    def create_node(self, title: str, parent: Node | None, task: str = "", selected=()) -> Node:
-        node = self.project.create(title, parent.id if parent else None, task, selected)
+    def create_node(self, title: str, parent: Node | None, objective: str = "", selected=()) -> Node:
+        node = self.project.create(title=title, parent=parent.id if parent else None,
+                                   objective=objective, selected=selected)
         self.choose(node.id)
         self.rebuild_tree()
         return node
@@ -2877,7 +2881,7 @@ class Workspace(QtWidgets.QMainWindow):
     def load_draft(self, node: Node) -> None:
         """Show the node's objective and working draft in the Prompt tab (the caller guards with ``loading``)."""
         self.objective_title.setText(node.title)
-        self.objective.setPlainText(node.task)
+        self.objective.setPlainText(node.objective)
         self.objective.setReadOnly(True)
         self.intent.setPlainText(node.intent)
         self.prompt_fields.populate(node.prompt_fields)
@@ -2907,7 +2911,7 @@ class Workspace(QtWidgets.QMainWindow):
         except ValueError as error:
             self.notify(str(error))
             return
-        node.task = text
+        node.objective = text
         self.objective.setReadOnly(True)
         self.persist()
         self.refresh_prompt()
@@ -2916,7 +2920,7 @@ class Workspace(QtWidgets.QMainWindow):
     def cancel_objective(self) -> None:
         node = self.active()
         if node is not None:
-            self.objective.setPlainText(node.task)
+            self.objective.setPlainText(node.objective)
         self.objective.setReadOnly(True)
         self.refresh_prompt()
 

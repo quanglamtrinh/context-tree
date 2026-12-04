@@ -195,7 +195,7 @@ class TaskCardsTest(S2RTestCase):
         self.assertEqual((task.state, task.node), ("forked", child.id))
         # CW: the objective is the task's title and description; the first draft's intent is the prepared first
         # instruction, unchanged.
-        self.assertEqual(child.task, task.description)
+        self.assertEqual(child.objective, task.description)
         self.assertTrue(child.intent.startswith("Accounts and sign-in\n\nAdd registration"))
         self.assertIn("at the turn where this task was proposed", child.intent)
         self.assertEqual(self.project.current(child).text, child.intent)
@@ -432,7 +432,7 @@ class PreparedPromptTest(S2RTestCase):
         self.window.signal_state = "not_installed"
         child = self.window.create_node("Child", self.node)
         self.assertTrue(child.discovery, "a new node after consent")
-        child.task = "Do the child task."
+        child.objective = "Do the child task."
         self.window.paint()
         self.window.assemble_manually()
         from contexttree.project import Ready

@@ -36,6 +36,22 @@ def finding(key: str, value: str) -> Finding:
 
 
 class NewNodeObjectiveTest(Stage2TestCase):
+    def test_renaming_and_objective_editing_preserve_identity_and_intent(self):
+        from unittest.mock import patch
+
+        node = self.window.create_node("Authentication", None)
+        self.window.intent.setPlainText("Inspect middleware.")
+        identity = node.id
+        with patch.object(ui.QtWidgets.QInputDialog, "getText", return_value=("JWT", True)):
+            self.window.rename()
+        self.assertEqual((node.id, node.title, node.objective, node.intent),
+                         (identity, "JWT", "Authentication", "Inspect middleware."))
+        self.window.edit_objective()
+        self.window.objective.setPlainText("Validate expiry.")
+        self.window.save_objective()
+        self.assertEqual((node.id, node.title, node.objective, node.intent),
+                         (identity, "JWT", "Validate expiry.", "Inspect middleware."))
+
     def test_new_root_uses_final_title_only_on_create(self):
         from unittest.mock import patch
 
@@ -50,17 +66,17 @@ class NewNodeObjectiveTest(Stage2TestCase):
 
         with patch.object(ui.QtWidgets.QDialog, "exec_", fill):
             self.window.node_dialog(False)
-        self.assertEqual(self.window.active().task, "Final title")
+        self.assertEqual(self.window.active().objective, "Final title")
 
     def test_prepare_uses_title_when_the_new_objective_is_blank(self):
         root = self.window.create_node("  Review checkout  ", None, " \n\t")
-        self.assertEqual(root.task, "Review checkout")
-        self.assertEqual(self.window.objective.toPlainText(), root.task)
+        self.assertEqual(root.objective, "Review checkout")
+        self.assertEqual(self.window.objective.toPlainText(), root.objective)
         self.assertEqual(self.window.intent.toPlainText(), "")
         self.assertTrue(self.window.build_prompt_button.isEnabled())
         detail = "Review checkout.\nCover the refund flow."
         child = self.window.create_node("Refunds", root, detail)
-        self.assertEqual(child.task, detail)
+        self.assertEqual(child.objective, detail)
         self.assertEqual(self.window.objective.toPlainText(), detail)
 
 

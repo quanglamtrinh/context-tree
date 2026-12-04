@@ -435,7 +435,7 @@ def app_server_checks(runtime: Runtime, store: SignalStore, cwd: str, first: str
     from contexttree.project import Project
     from contexttree.prompting import SUGGEST_SCHEMA, suggest_request
     project = Project()
-    job_node = project.create("Probe job", task="Write a short greeting function.")
+    job_node = project.create("Probe job", objective="Write a short greeting function.")
     before = len(store.pending())
     description = runtime.description
     output = run_job(runtime, job_node.id, suggest_request(project.prompt_inputs(job_node, False), []), SUGGEST_SCHEMA,

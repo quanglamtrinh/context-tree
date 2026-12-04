@@ -6,6 +6,19 @@ from contexttree.project import Checkpoint, Field, Finding, Job, Project, Receip
 
 
 class ProjectTest(unittest.TestCase):
+    def test_objective_initialization_and_independence(self):
+        project = Project()
+        for text, expected in (("", "Authentication"), ("  ", "Authentication"),
+                               ("  Implement JWT.  ", "Implement JWT.")):
+            node = project.create("  Authentication  ", objective=text)
+            self.assertEqual((node.title, node.objective, node.intent), ("Authentication", expected, ""))
+            node.title = "JWT"
+            self.assertEqual(node.objective, expected)
+            node.intent = "Inspect middleware."
+            node.objective = "Validate expiry."
+            self.assertEqual(node.intent, "Inspect middleware.")
+        self.assertEqual(len(project.nodes), 3)
+
     def setUp(self):
         self.project = Project(fields=[Field("Tone", "Concise"), Field("Output", "Two bullets")])
         self.parent = self.project.create("Root")
@@ -45,7 +58,7 @@ class ProjectTest(unittest.TestCase):
         self.project.bind(self.child, self.child.thread)
 
     def test_compiler_rejects_terminal_controls(self):
-        self.child.task = "Proposed value\033[2J"
+        self.child.objective = "Proposed value\033[2J"
         with self.assertRaisesRegex(ValueError, "control characters"):
             self.project.compile(self.child)
 
