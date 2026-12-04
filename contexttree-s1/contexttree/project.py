@@ -432,7 +432,8 @@ class Project:
         if any(f.state != "Accepted" for f in chosen):
             raise ValueError("Only explicitly selected accepted findings can initialize a fresh child.")
         copies = [Finding(**{**vars(f), "artifacts": list(f.artifacts)}) for f in chosen]
-        node = Node(node_id or new_id(), title, parent, task=task, context=copies, origin=origin or Origin())
+        objective = task if task.strip() else title
+        node = Node(node_id or new_id(), title, parent, task=objective, context=copies, origin=origin or Origin())
         if self.consented:
             node.discovery, node.discovery_epoch = True, 1
         self.nodes[node.id] = node

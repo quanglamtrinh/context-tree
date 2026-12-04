@@ -35,6 +35,19 @@ def finding(key: str, value: str) -> Finding:
                    "Accepted")
 
 
+class NewNodeObjectiveTest(Stage2TestCase):
+    def test_prepare_uses_title_when_the_new_objective_is_blank(self):
+        root = self.window.create_node("  Review checkout  ", None, " \n\t")
+        self.assertEqual(root.task, "Review checkout")
+        self.assertEqual(self.window.objective.toPlainText(), root.task)
+        self.assertEqual(self.window.intent.toPlainText(), "")
+        self.assertTrue(self.window.build_prompt_button.isEnabled())
+        detail = "Review checkout.\nCover the refund flow."
+        child = self.window.create_node("Refunds", root, detail)
+        self.assertEqual(child.task, detail)
+        self.assertEqual(self.window.objective.toPlainText(), detail)
+
+
 class SnapshotTest(Stage2TestCase):
     def test_never_matched_with_a_message_from_before_the_copy(self):
         self.assertIn("turn 1", [m.text for _, r in self.window.ledger.timeline(self.node.session.key)

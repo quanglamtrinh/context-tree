@@ -18,7 +18,7 @@ bash run.sh
 
 `--login` prints a device sign-in URL and code. Complete that flow in your browser, then run the last command. If using an OpenAI API key, use `printenv OPENAI_API_KEY | bash run.sh --login --with-api-key` in place of device sign-in. `bash run.sh --login-status` reports the signed-in state. Close the GUI before managing the login because the launcher holds a lock on its state directory.
 
-Create a **New root**, select **Open / resume**, and enter a message in Codex. Use its `/model` command to switch models. To set a starting model for new terminals, pass a model ID available to your account:
+Create a **New root**. Leaving **Objective** blank copies the node title into it, so **Build prompt** can use the title for the first request. Select **Open / resume** to enter a message in Codex. Use its `/model` command to switch models. To set a starting model for new terminals, pass a model ID available to your account:
 
 ```bash
 CT_HOSTED_MODEL="<model-id>" bash run.sh

@@ -88,6 +88,8 @@ class AssembleTest(unittest.TestCase):
         node.intent = "Now add paging to the search results."
         self.assertEqual(project.compile(node, True)[1], "Now add paging to the search results.")
         empty = project.create("Empty")
+        self.assertEqual(project.compile(empty, False)[1], "Empty")
+        empty.task = ""  # An objective can be cleared after creation.
         with self.assertRaisesRegex(ValueError, re.escape(NO_REQUEST)):
             project.compile(empty, False)
 

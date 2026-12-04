@@ -326,7 +326,7 @@ def s2r(window):
         assert [t for t, _ in inherited] == [t for t, _ in before][:len(inherited)] and \
             inherited[-1][0] == record.anchor, "the child ends at the source turn: nothing was sent"
         assert child.ready.case == "fork" and project.current(child).state == "Prepared"
-        assert child.intent.startswith(task.title) and child.task == task.description
+        assert child.intent.startswith(task.title) and child.task == (task.description or child.title)
         assert no_parent_field(project.current(child).text), "a field of the parent reached the child's prompt"
         assert (holder.fields, holder.prompt_fields) == parent_fields, "the parent's fields are unchanged"
         card, third = task_card(window, holder, record, 3)
